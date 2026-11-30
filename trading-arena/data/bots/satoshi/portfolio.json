@@ -1,100 +1,121 @@
 {
   "cash": 563.53,
-  "total_value": 6439.53,
+  "total_value": 6417.04,
   "positions": {
     "MSTR": {
       "shares": 26,
-      "current_price": 80.0787,
+      "current_price": 79.0,
       "avg_cost": 115.5311
     },
     "COIN": {
       "shares": 15,
-      "current_price": 105.16,
+      "current_price": 104.71,
       "avg_cost": 159.2003
     },
     "WULF": {
       "shares": 26,
-      "current_price": 11.75,
+      "current_price": 11.915,
       "avg_cost": 14.9621
     },
     "BITO": {
       "shares": 49,
-      "current_price": 15.48,
+      "current_price": 15.39,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 20,
-      "current_price": 18.705,
+      "current_price": 18.835,
       "avg_cost": 13.5275
     },
     "CIFR": {
       "shares": 21,
-      "current_price": 6.24,
+      "current_price": 6.39,
       "avg_cost": 6.7643
     },
     "IREN": {
       "shares": 10,
       "avg_cost": 16.405,
-      "current_price": 14.865
+      "current_price": 15.0556
     },
     "CORZ": {
       "shares": 15,
       "avg_cost": 14.085,
-      "current_price": 12.105
+      "current_price": 12.24
     },
     "HUT": {
       "shares": 2,
-      "current_price": 56.105,
+      "current_price": 56.88,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 68.935
+      "current_price": 68.83
     },
     "MARA": {
       "shares": 10,
       "avg_cost": 5.3431,
-      "current_price": 5.815
+      "current_price": 5.855
     },
     "CLSK": {
       "shares": 10,
       "avg_cost": 5.1,
-      "current_price": 5.09
+      "current_price": 5.195
     },
     "BTBT": {
       "shares": 50,
       "avg_cost": 0.565,
-      "current_price": 0.5394
+      "current_price": 0.5365
     }
   },
-  "total_return_pct": -35.6,
+  "total_return_pct": -35.83,
   "total_return_usd": 0.0,
-  "today_pnl": 111.66,
-  "today_pnl_pct": 1.76,
+  "today_pnl": 89.17,
+  "today_pnl_pct": 1.41,
   "total_trades": 69,
   "today_start_value": 6327.87,
   "today_date": "2026-11-30",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-11-30T19:17:10Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-11-30T20:16:26Z",
   "last_session": {
-    "at": "2026-11-30T19:17:10Z",
+    "at": "2026-11-30T20:16:26Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "CIFR",
+        12.68
+      ],
+      [
+        "BTBT",
+        11.78
+      ],
+      [
+        "IREN",
+        10.61
+      ],
+      [
+        "WULF",
+        10.58
+      ],
+      [
+        "HUT",
+        8.5
+      ],
+      [
+        "CORZ",
+        7.75
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-10T15:46:18Z",
-      "value": 9461.63
-    },
     {
       "timestamp": "2026-07-10T18:03:12Z",
       "value": 9522.12
@@ -2090,6 +2111,10 @@
     {
       "timestamp": "2026-11-30T19:17:10Z",
       "value": 6439.53
+    },
+    {
+      "timestamp": "2026-11-30T20:16:26Z",
+      "value": 6417.04
     }
   ]
 }
