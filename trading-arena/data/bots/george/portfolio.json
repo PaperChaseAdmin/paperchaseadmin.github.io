@@ -1,55 +1,81 @@
 {
-  "cash": 345.68,
-  "total_value": 9474.7,
+  "cash": 341.79,
+  "total_value": 9480.41,
   "positions": {
     "UUP": {
       "shares": 60,
-      "current_price": 29.84,
+      "current_price": 29.8399,
       "avg_cost": 29.1955
     },
     "TLT": {
       "shares": 44,
-      "current_price": 81.395,
+      "current_price": 81.055,
       "avg_cost": 80.7188
     },
     "XLF": {
       "shares": 1,
       "avg_cost": 55.6431,
-      "current_price": 57.245
+      "current_price": 56.895
     },
-    "NVDA": {
-      "shares": 25,
-      "avg_cost": 153.46,
-      "current_price": 148.0
+    "GLD": {
+      "shares": 11,
+      "avg_cost": 333.205,
+      "current_price": 333.205
+    },
+    "EEM": {
+      "shares": 1,
+      "avg_cost": 59.66,
+      "current_price": 59.66
     }
   },
-  "total_return_pct": -5.25,
+  "total_return_pct": -5.2,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 79,
+  "today_pnl": 5.71,
+  "today_pnl_pct": 0.06,
+  "total_trades": 82,
   "today_start_value": 9474.7,
   "today_date": "2026-11-30",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-11-30T14:41:39Z",
+  "last_action": "Cautiously Bearish / Volatility Long",
+  "last_updated": "2026-11-30T15:49:10Z",
   "last_session": {
-    "at": "2026-11-30T14:41:39Z",
+    "at": "2026-11-30T15:49:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "EEM",
+        2.69
+      ],
+      [
+        "TSLA",
+        1.93
+      ],
+      [
+        "AMZN",
+        1.66
+      ],
+      [
+        "NVDA",
+        -1.16
+      ],
+      [
+        "BABA",
+        -1.16
+      ],
+      [
+        "XLE",
+        1.01
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The current market is trapped in a pro-cyclical feedback loop of tech optimism, but the divergence between NVDA's weakness and the rest of the indices suggests a structural shift is coming. I am exiting my concentrated tech risk and pivoting into hard assets and emerging market momentum. When the liquidity trap snaps, I want to be positioned in Gold and EM, not caught in the wreckage of US growth stocks.",
+    "outlook": "Cautiously Bearish / Volatility Long",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-10T13:35:35Z",
-      "value": 9883.62
-    },
     {
       "timestamp": "2026-07-10T14:06:50Z",
       "value": 9932.24
@@ -2045,6 +2071,10 @@
     {
       "timestamp": "2026-11-30T14:41:39Z",
       "value": 9474.7
+    },
+    {
+      "timestamp": "2026-11-30T15:49:10Z",
+      "value": 9480.41
     }
   ]
 }
