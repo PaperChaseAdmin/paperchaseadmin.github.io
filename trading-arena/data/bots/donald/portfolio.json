@@ -1,85 +1,106 @@
 {
   "cash": 804.28,
-  "total_value": 9591.2,
+  "total_value": 9562.42,
   "positions": {
     "LMT": {
       "shares": 5,
       "avg_cost": 529.615,
-      "current_price": 604.71
+      "current_price": 601.5
     },
     "XOM": {
       "shares": 6,
-      "current_price": 163.23,
+      "current_price": 162.4,
       "avg_cost": 157.9118
     },
     "CVX": {
       "shares": 1,
       "avg_cost": 192.8551,
-      "current_price": 214.715
+      "current_price": 213.37
     },
     "LHX": {
       "shares": 1,
       "avg_cost": 247.7225,
-      "current_price": 267.785
+      "current_price": 267.09
     },
     "NOC": {
       "shares": 4,
       "avg_cost": 546.34,
-      "current_price": 558.98
+      "current_price": 556.82
     },
     "BA": {
       "shares": 3,
-      "current_price": 172.61,
+      "current_price": 172.98,
       "avg_cost": 163.1667
     },
     "GD": {
       "shares": 1,
       "avg_cost": 346.05,
-      "current_price": 366.68
+      "current_price": 367.365
     },
     "NUE": {
       "shares": 2,
       "avg_cost": 241.36,
-      "current_price": 264.83
+      "current_price": 266.62
     },
     "HAL": {
       "shares": 10,
       "avg_cost": 30.43,
-      "current_price": 33.29
+      "current_price": 33.105
     },
     "GEO": {
       "shares": 10,
       "avg_cost": 31.71,
-      "current_price": 31.85
+      "current_price": 31.79
     }
   },
-  "total_return_pct": -4.09,
+  "total_return_pct": -4.38,
   "total_return_usd": 0.0,
-  "today_pnl": -22.83,
-  "today_pnl_pct": -0.24,
+  "today_pnl": -51.61,
+  "today_pnl_pct": -0.54,
   "total_trades": 71,
   "today_start_value": 9614.03,
   "today_date": "2026-12-01",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-01T17:10:33Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-01T18:11:10Z",
   "last_session": {
-    "at": "2026-12-01T17:10:33Z",
+    "at": "2026-12-01T18:11:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NUE",
+        3.06
+      ],
+      [
+        "CAT",
+        2.95
+      ],
+      [
+        "HAL",
+        2.13
+      ],
+      [
+        "LMT",
+        -1.5
+      ],
+      [
+        "GD",
+        1.22
+      ],
+      [
+        "BA",
+        1.18
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T15:02:59Z",
-      "value": 9776.85
-    },
     {
       "timestamp": "2026-07-13T15:36:05Z",
       "value": 9761.39
@@ -2075,6 +2096,10 @@
     {
       "timestamp": "2026-12-01T17:10:33Z",
       "value": 9591.2
+    },
+    {
+      "timestamp": "2026-12-01T18:11:10Z",
+      "value": 9562.42
     }
   ]
 }
