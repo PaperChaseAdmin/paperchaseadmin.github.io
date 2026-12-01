@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T02:58:49Z",
+  "updated_at": "2026-12-01T09:26:45Z",
   "last_prediction_date": "2026-12-01",
-  "last_settle_date": "2026-11-28",
+  "last_settle_date": "2026-12-01",
   "tools": {
     "market_sentinel": {
       "label": "Market Sentinel",
-      "total": 92,
-      "correct": 75,
-      "accuracy_pct": 81.5,
+      "total": 94,
+      "correct": 77,
+      "accuracy_pct": 81.9,
       "predictions": [
         {
           "date": "2026-06-22",
@@ -2597,9 +2597,10 @@
           "prediction": "up",
           "confidence": 68,
           "signal": "Positive momentum from strong earnings and mixed macro data",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": true,
+          "settled": true,
+          "change_pct": 0.65
         },
         {
           "date": "2026-12-01",
@@ -2607,9 +2608,10 @@
           "prediction": "up",
           "confidence": 72,
           "signal": "Tech sector strength and bullish market mood",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": true,
+          "settled": true,
+          "change_pct": 1.45
         },
         {
           "date": "2026-12-01",
