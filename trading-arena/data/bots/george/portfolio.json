@@ -1,60 +1,81 @@
 {
-  "cash": 341.79,
-  "total_value": 9453.71,
+  "cash": 4488.48,
+  "total_value": 9411.16,
   "positions": {
     "UUP": {
       "shares": 60,
-      "current_price": 29.83,
+      "current_price": 29.8703,
       "avg_cost": 29.1955
-    },
-    "TLT": {
-      "shares": 44,
-      "current_price": 80.465,
-      "avg_cost": 80.7188
     },
     "XLF": {
       "shares": 1,
       "avg_cost": 55.6431,
-      "current_price": 57.19
-    },
-    "GLD": {
-      "shares": 11,
-      "avg_cost": 333.205,
-      "current_price": 333.12
+      "current_price": 57.09
     },
     "EEM": {
       "shares": 1,
       "avg_cost": 59.66,
-      "current_price": 60.15
+      "current_price": 60.27
+    },
+    "NVDA": {
+      "shares": 15,
+      "avg_cost": 158.58,
+      "current_price": 158.58
+    },
+    "XLE": {
+      "shares": 10,
+      "avg_cost": 63.44,
+      "current_price": 63.44
     }
   },
-  "total_return_pct": -5.46,
+  "total_return_pct": -5.89,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 82,
+  "today_pnl": -42.55,
+  "today_pnl_pct": -0.45,
+  "total_trades": 86,
   "today_start_value": 9453.71,
   "today_date": "2026-12-01",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-01T14:42:17Z",
+  "last_action": "Bullish Momentum with underlying volatility in fixed income.",
+  "last_updated": "2026-12-01T16:04:11Z",
   "last_session": {
-    "at": "2026-12-01T14:42:17Z",
+    "at": "2026-12-01T16:04:11Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NVDA",
+        3.99
+      ],
+      [
+        "META",
+        2.31
+      ],
+      [
+        "XLE",
+        2.0
+      ],
+      [
+        "TLT",
+        -1.79
+      ],
+      [
+        "TSLA",
+        1.42
+      ],
+      [
+        "QQQ",
+        1.1
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is currently driven by a powerful tech-led feedback loop, evidenced by NVDA and META's massive gains. However, the sharp drop in TLT suggests a dislocation in the bond market that could eventually threaten equity multiples. I am pivoting from defensive postures (GLD/TLT) into high-conviction momentum (NVDA) and energy (XLE) to exploit the current trend while maintaining a cash buffer for the next major dislocation.",
+    "outlook": "Bullish Momentum with underlying volatility in fixed income.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T14:03:34Z",
-      "value": 9820.25
-    },
     {
       "timestamp": "2026-07-13T14:40:31Z",
       "value": 9769.35
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-01T14:42:17Z",
       "value": 9453.71
+    },
+    {
+      "timestamp": "2026-12-01T16:04:11Z",
+      "value": 9411.16
     }
   ]
 }
