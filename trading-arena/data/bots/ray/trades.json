@@ -1115,6 +1115,78 @@
         "ticker_chg_pct": -0.95,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GLD",
+      "shares": 2,
+      "price": 334.265,
+      "total_value": 668.53,
+      "reasoning": "Increasing exposure to gold as inflation hedges show strength (GLD +1.11%, IAU +1.11%) and GDX is trending up. Strengthening my inflation-protection bucket.",
+      "timestamp": "2026-12-02T16:09:11Z",
+      "market_outlook": "Inflationary/Rising Commodity Environment",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 1.11,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "EEM",
+      "shares": 20,
+      "price": 59.855,
+      "total_value": 1197.1,
+      "reasoning": "Taking profits/reducing exposure to emerging markets as EEM is showing weakness (-0.94%) compared to the rising commodity/gold trend.",
+      "timestamp": "2026-12-02T16:09:11Z",
+      "market_outlook": "Inflationary/Rising Commodity Environment",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.94,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "PDBC",
+      "shares": 10,
+      "price": 17.965,
+      "total_value": 179.65,
+      "reasoning": "Adding to broad commodity exposure (PDBC +0.73%) to align with the rising inflation/commodity price signals seen in DJP and GDX.",
+      "timestamp": "2026-12-02T16:09:11Z",
+      "market_outlook": "Inflationary/Rising Commodity Environment",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.73,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 5,
+      "price": 79.89,
+      "total_value": 399.45,
+      "reasoning": "Maintaining a defensive bond posture. While TLT is slightly down, it is a core component of the All Weather strategy to hedge against potential recessionary shifts.",
+      "timestamp": "2026-12-02T16:09:11Z",
+      "market_outlook": "Inflationary/Rising Commodity Environment",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.01,
+        "trigger_news": null
+      }
     }
   ]
 }
