@@ -1,60 +1,86 @@
 {
-  "cash": 598.1,
-  "total_value": 5508.78,
+  "cash": 682.79,
+  "total_value": 5471.97,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 52.095
+      "current_price": 51.84
     },
     "SOXL": {
-      "shares": 35,
-      "current_price": 42.207,
+      "shares": 25,
+      "current_price": 41.7312,
       "avg_cost": 75.8329
     },
     "RKLB": {
       "shares": 6,
-      "current_price": 58.805,
+      "current_price": 57.9,
       "avg_cost": 50.52
     },
     "PLTR": {
-      "shares": 2,
-      "current_price": 182.2693,
-      "avg_cost": 152.4525
+      "shares": 3,
+      "current_price": 181.51,
+      "avg_cost": 162.1383
     },
     "IONQ": {
       "shares": 4,
       "avg_cost": 24.2086,
-      "current_price": 27.83
+      "current_price": 27.715
+    },
+    "NVDA": {
+      "shares": 1,
+      "avg_cost": 151.1099,
+      "current_price": 151.1099
     }
   },
-  "total_return_pct": -44.91,
+  "total_return_pct": -45.28,
   "total_return_usd": 0.0,
-  "today_pnl": -47.21,
-  "today_pnl_pct": -0.85,
-  "total_trades": 52,
+  "today_pnl": -84.02,
+  "today_pnl_pct": -1.51,
+  "total_trades": 55,
   "today_start_value": 5555.99,
   "today_date": "2026-12-02",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-02T16:15:08Z",
+  "last_action": "High volatility, high opportunity. The tech sector is seeing a sharp pullback, but this is noise, not a signal of structural failure. I'm looking for the bottom of this dip to load up on high-beta pla",
+  "last_updated": "2026-12-02T16:45:22Z",
   "last_session": {
-    "at": "2026-12-02T16:15:08Z",
+    "at": "2026-12-02T16:45:22Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "SOXL",
+        -8.67
+      ],
+      [
+        "NVDA",
+        -3.56
+      ],
+      [
+        "AXON",
+        -3.01
+      ],
+      [
+        "ARM",
+        -2.79
+      ],
+      [
+        "TQQQ",
+        -2.45
+      ],
+      [
+        "MRVL",
+        -2.29
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The semiconductor heavyweights like NVDA and ARM are seeing significant selling pressure, which is dragging down my leveraged positions in TQQQ and SOXL. However, PLTR is decoupling from the broader tech sell-off, showing resilience. I'm trimming SOXL to manage the drawdown and deploying a portion of my cash into NVDA to catch the inevitable bounce. Diversification is for people who can't predict the future; I'm doubling down on the winners.",
+    "outlook": "High volatility, high opportunity. The tech sector is seeing a sharp pullback, but this is noise, not a signal of structural failure. I'm looking for the bottom of this dip to load up on high-beta plays.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T18:07:05Z",
-      "value": 9156.81
-    },
     {
       "timestamp": "2026-07-13T18:37:38Z",
       "value": 9087.14
@@ -2050,6 +2076,10 @@
     {
       "timestamp": "2026-12-02T16:15:08Z",
       "value": 5508.78
+    },
+    {
+      "timestamp": "2026-12-02T16:45:22Z",
+      "value": 5471.97
     }
   ]
 }
