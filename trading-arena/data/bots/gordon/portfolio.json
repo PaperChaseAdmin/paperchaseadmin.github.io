@@ -1,80 +1,96 @@
 {
-  "cash": 529.69,
-  "total_value": 9501.58,
+  "cash": 4512.11,
+  "total_value": 9461.56,
   "positions": {
-    "SBUX": {
-      "shares": 10,
-      "avg_cost": 101.66,
-      "current_price": 109.51
-    },
     "VFC": {
       "shares": 40,
       "avg_cost": 16.364,
-      "current_price": 20.67
+      "current_price": 20.64
     },
     "INTC": {
       "shares": 37,
-      "current_price": 62.49,
+      "current_price": 61.565,
       "avg_cost": 54.2741
-    },
-    "AAPL": {
-      "shares": 9,
-      "current_price": 351.07,
-      "avg_cost": 353.4794
     },
     "HPQ": {
       "shares": 15,
       "avg_cost": 29.36,
-      "current_price": 30.565
+      "current_price": 30.34
     },
     "CMCSA": {
       "shares": 20,
       "avg_cost": 24.629,
-      "current_price": 25.3158
+      "current_price": 25.46
     },
     "DIS": {
       "shares": 1,
       "avg_cost": 119.78,
-      "current_price": 130.815
+      "current_price": 130.45
     },
     "PYPL": {
       "shares": 5,
       "avg_cost": 55.01,
-      "current_price": 59.64
+      "current_price": 59.91
     },
     "F": {
       "shares": 15,
       "avg_cost": 11.515,
-      "current_price": 12.295
+      "current_price": 12.27
+    },
+    "BBWI": {
+      "shares": 15,
+      "avg_cost": 17.84,
+      "current_price": 17.84
     }
   },
-  "total_return_pct": -4.98,
+  "total_return_pct": -5.38,
   "total_return_usd": 0.0,
-  "today_pnl": 99.79,
-  "today_pnl_pct": 1.06,
-  "total_trades": 87,
-  "today_start_value": 9401.79,
-  "today_date": "2026-12-01",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-01T21:27:30Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 90,
+  "today_start_value": 9461.56,
+  "today_date": "2026-12-02",
+  "last_action": "Opportunistic. The market is providing the blood I need to feed. I'm looking for the cracks in the armor of these legacy brands.",
+  "last_updated": "2026-12-02T14:48:10Z",
   "last_session": {
-    "at": "2026-12-01T21:27:30Z",
+    "at": "2026-12-02T14:48:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "BBWI",
+        -1.92
+      ],
+      [
+        "NOK",
+        -1.9
+      ],
+      [
+        "INTC",
+        -1.52
+      ],
+      [
+        "T",
+        1.1
+      ],
+      [
+        "CVS",
+        1.09
+      ],
+      [
+        "HPQ",
+        -1.0
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The current portfolio is too stagnant. I'm trimming the slow-moving tech and consumer plays to pivot into undervalued assets like NKE and BBWI that are primed for corporate restructuring. Greed is the only driver here; if a company isn't being optimized for maximum shareholder value, it's a waste of my time.",
+    "outlook": "Opportunistic. The market is providing the blood I need to feed. I'm looking for the cracks in the armor of these legacy brands.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T16:41:42Z",
-      "value": 9683.19
-    },
     {
       "timestamp": "2026-07-13T17:07:30Z",
       "value": 9709.36
@@ -2070,6 +2086,10 @@
     {
       "timestamp": "2026-12-01T21:27:30Z",
       "value": 9501.58
+    },
+    {
+      "timestamp": "2026-12-02T14:48:10Z",
+      "value": 9461.56
     }
   ]
 }
