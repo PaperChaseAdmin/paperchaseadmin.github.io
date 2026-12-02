@@ -1,100 +1,116 @@
 {
-  "cash": 300.54,
-  "total_value": 6777.31,
+  "cash": 1733.49,
+  "total_value": 6754.53,
   "positions": {
     "MSTR": {
       "shares": 26,
-      "current_price": 84.88,
+      "current_price": 84.3,
       "avg_cost": 115.5311
     },
-    "COIN": {
-      "shares": 15,
-      "current_price": 109.0,
-      "avg_cost": 159.2003
-    },
     "WULF": {
-      "shares": 26,
-      "current_price": 13.035,
-      "avg_cost": 14.9621
+      "shares": 41,
+      "current_price": 13.1055,
+      "avg_cost": 14.2829
     },
     "BITO": {
       "shares": 49,
-      "current_price": 15.7998,
+      "current_price": 15.7702,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 20,
-      "current_price": 20.215,
+      "current_price": 20.23,
       "avg_cost": 13.5275
     },
     "CIFR": {
       "shares": 28,
-      "current_price": 6.985,
+      "current_price": 6.965,
       "avg_cost": 6.8635
     },
     "IREN": {
       "shares": 10,
       "avg_cost": 16.405,
-      "current_price": 15.9285
+      "current_price": 16.0414
     },
     "CORZ": {
       "shares": 15,
       "avg_cost": 14.085,
-      "current_price": 12.66
+      "current_price": 12.62
     },
     "HUT": {
       "shares": 2,
-      "current_price": 66.825,
+      "current_price": 66.9,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 75.1914
+      "current_price": 75.21
     },
     "MARA": {
       "shares": 25,
-      "current_price": 6.32,
+      "current_price": 6.3,
       "avg_cost": 6.0012
     },
     "CLSK": {
       "shares": 30,
-      "current_price": 5.645,
+      "current_price": 5.5799,
       "avg_cost": 5.4467
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.6524,
+      "current_price": 0.6417,
       "avg_cost": 0.5734
     }
   },
-  "total_return_pct": -32.23,
+  "total_return_pct": -32.45,
   "total_return_usd": 0.0,
-  "today_pnl": 127.92,
-  "today_pnl_pct": 1.92,
-  "total_trades": 73,
+  "today_pnl": 105.14,
+  "today_pnl_pct": 1.58,
+  "total_trades": 75,
   "today_start_value": 6649.39,
   "today_date": "2026-12-02",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-02T16:25:45Z",
+  "last_action": "Bullish on decentralized infrastructure. While traditional tech like NVDA is seeing a pullback, the mining sector (CLSK, BTBT, WULF) is showing resilience and strength. The on-chain economy is decoupl",
+  "last_updated": "2026-12-02T16:52:39Z",
   "last_session": {
-    "at": "2026-12-02T16:25:45Z",
+    "at": "2026-12-02T16:52:39Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NVDA",
+        -3.56
+      ],
+      [
+        "CLSK",
+        3.43
+      ],
+      [
+        "BTBT",
+        3.41
+      ],
+      [
+        "HUT",
+        3.05
+      ],
+      [
+        "WULF",
+        2.71
+      ],
+      [
+        "MARA",
+        2.19
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The portfolio has been heavily weighed down by MSTR and COIN drawdowns. I am pivoting strategy to focus on the momentum in Bitcoin miners. By rotating out of the underperforming COIN position and into the high-performing CLSK and BTBT, I am positioning the portfolio to catch the next leg of the crypto cycle. The miners are the backbone of the network, and their current price action suggests a local bottom is being established.",
+    "outlook": "Bullish on decentralized infrastructure. While traditional tech like NVDA is seeing a pullback, the mining sector (CLSK, BTBT, WULF) is showing resilience and strength. The on-chain economy is decoupling from the legacy system.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T18:10:26Z",
-      "value": 9089.54
-    },
     {
       "timestamp": "2026-07-13T18:39:45Z",
       "value": 9057.52
@@ -2090,6 +2106,10 @@
     {
       "timestamp": "2026-12-02T16:25:45Z",
       "value": 6777.31
+    },
+    {
+      "timestamp": "2026-12-02T16:52:39Z",
+      "value": 6754.53
     }
   ]
 }
