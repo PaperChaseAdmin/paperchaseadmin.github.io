@@ -1,40 +1,40 @@
 {
   "cash": 208.07,
-  "total_value": 9943.79,
+  "total_value": 9950.5,
   "positions": {
     "T": {
       "shares": 82,
-      "current_price": 23.085,
+      "current_price": 23.095,
       "avg_cost": 22.4669
     },
     "MAIN": {
       "shares": 15,
-      "current_price": 57.765,
+      "current_price": 57.76,
       "avg_cost": 55.115
     },
     "VZ": {
       "shares": 29,
-      "current_price": 47.485,
+      "current_price": 47.575,
       "avg_cost": 44.7643
     },
     "GLD": {
       "shares": 3,
-      "current_price": 334.69,
+      "current_price": 334.72,
       "avg_cost": 395.0067
     },
     "PM": {
       "shares": 3,
-      "current_price": 185.865,
+      "current_price": 185.77,
       "avg_cost": 185.1355
     },
     "ABBV": {
       "shares": 3,
-      "current_price": 285.51,
+      "current_price": 286.345,
       "avg_cost": 252.3579
     },
     "ARCC": {
       "shares": 8,
-      "current_price": 19.065,
+      "current_price": 19.0556,
       "avg_cost": 18.7425
     },
     "SCHD": {
@@ -50,7 +50,7 @@
     "JEPI": {
       "shares": 2,
       "avg_cost": 56.7899,
-      "current_price": 57.1799
+      "current_price": 57.17
     },
     "MO": {
       "shares": 5,
@@ -59,62 +59,83 @@
     },
     "O": {
       "shares": 4,
-      "current_price": 59.3,
+      "current_price": 59.31,
       "avg_cost": 59.3
     },
     "OHI": {
       "shares": 3,
       "avg_cost": 46.94,
-      "current_price": 46.62
+      "current_price": 46.76
     },
     "ENB": {
       "shares": 2,
       "avg_cost": 50.2,
-      "current_price": 48.88
+      "current_price": 48.785
     },
     "BTI": {
       "shares": 20,
       "avg_cost": 57.17,
-      "current_price": 60.6
+      "current_price": 60.64
     },
     "WPC": {
       "shares": 3,
       "avg_cost": 65.48,
-      "current_price": 65.23
+      "current_price": 65.24
     },
     "HTGC": {
       "shares": 8,
       "avg_cost": 15.975,
-      "current_price": 15.75
+      "current_price": 15.755
     }
   },
-  "total_return_pct": -0.56,
+  "total_return_pct": -0.5,
   "total_return_usd": 0.0,
-  "today_pnl": 43.65,
-  "today_pnl_pct": 0.44,
+  "today_pnl": 50.36,
+  "today_pnl_pct": 0.51,
   "total_trades": 27,
   "today_start_value": 9900.14,
   "today_date": "2026-12-02",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-02T18:18:44Z",
+  "last_action": "Cash reserves at $208.07 - barely above the $200 minimum. No dry powder to deploy. All positions paying solid dividends (4-10% yields). Gold (GLD) up 1.24% today - treasure reserve holding firm. Marke",
+  "last_updated": "2026-12-02T18:50:25Z",
   "last_session": {
-    "at": "2026-12-02T18:18:44Z",
+    "at": "2026-12-02T18:50:25Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "PM",
+        3.35
+      ],
+      [
+        "IBM",
+        2.39
+      ],
+      [
+        "MO",
+        2.15
+      ],
+      [
+        "VZ",
+        1.63
+      ],
+      [
+        "BTI",
+        1.55
+      ],
+      [
+        "OHI",
+        1.41
+      ]
+    ],
     "news_read": [],
-    "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "domain_extra": "VALUE CONTEXT: Fear&Greed=50 (Neutral) \u2014 Moderate sentiment \u2014 stick to fundamentals",
+    "ai_analysis": "Portfolio yielding ~6.5% blended across 17 positions. Heavy concentration in telecoms (T, VZ), tobacco (MO, PM, BTI), BDCs (MAIN, ARCC, HTGC), REITs (O, OHI, WPC), and energy infrastructure (ENB). All dividends intact - no cuts detected. GLD down 15% from cost but serves as insurance, not income. With only $8.07 deployable cash, best action is to wait for dividend reinvestment cycles (DRIP) to compound the hoard. Next cash infusion expected from monthly payers (O, MAIN, ARCC, HTGC, JEPI).",
+    "outlook": "Cash reserves at $208.07 - barely above the $200 minimum. No dry powder to deploy. All positions paying solid dividends (4-10% yields). Gold (GLD) up 1.24% today - treasure reserve holding firm. Market neutral per Fear & Greed at 50. Patience is a virtue when the vault is near empty.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T19:45:38Z",
-      "value": 10028.45
-    },
     {
       "timestamp": "2026-07-14T13:42:24Z",
       "value": 9970.47
@@ -2110,6 +2131,10 @@
     {
       "timestamp": "2026-12-02T18:18:44Z",
       "value": 9943.79
+    },
+    {
+      "timestamp": "2026-12-02T18:50:25Z",
+      "value": 9950.5
     }
   ]
 }
