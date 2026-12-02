@@ -1,70 +1,86 @@
 {
-  "cash": 2355.87,
-  "total_value": 9658.03,
+  "cash": 1563.4,
+  "total_value": 9673.84,
   "positions": {
     "AAPL": {
       "shares": 9,
-      "current_price": 351.15,
+      "current_price": 351.2,
       "avg_cost": 306.8858
     },
     "TPR": {
       "shares": 2,
       "avg_cost": 123.865,
-      "current_price": 132.39
+      "current_price": 132.995
     },
     "LULU": {
       "shares": 7,
       "avg_cost": 104.095,
-      "current_price": 104.5396
+      "current_price": 104.7
     },
     "EL": {
       "shares": 10,
       "avg_cost": 103.47,
-      "current_price": 117.47
-    },
-    "LVS": {
-      "shares": 12,
-      "avg_cost": 38.88,
-      "current_price": 36.78
+      "current_price": 118.47
     },
     "RL": {
-      "shares": 2,
-      "avg_cost": 391.0,
-      "current_price": 408.945
+      "shares": 5,
+      "current_price": 409.93,
+      "avg_cost": 402.358
     },
-    "NKE": {
-      "shares": 20,
-      "avg_cost": 35.01,
-      "current_price": 35.565
+    "CPRI": {
+      "shares": 40,
+      "avg_cost": 17.91,
+      "current_price": 17.91
     }
   },
-  "total_return_pct": -3.42,
+  "total_return_pct": -3.26,
   "total_return_usd": 0.0,
-  "today_pnl": 24.81,
-  "today_pnl_pct": 0.26,
-  "total_trades": 73,
+  "today_pnl": 40.62,
+  "today_pnl_pct": 0.42,
+  "total_trades": 77,
   "today_start_value": 9633.22,
   "today_date": "2026-12-02",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-02T18:17:28Z",
+  "last_action": "The market is currently lacking the refinement I expect, but there are pockets of luxury opportunity for those with the discipline to identify them.",
+  "last_updated": "2026-12-02T18:49:20Z",
   "last_session": {
-    "at": "2026-12-02T18:17:28Z",
+    "at": "2026-12-02T18:49:20Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "LVS",
+        -2.76
+      ],
+      [
+        "CAKE",
+        -2.32
+      ],
+      [
+        "MGM",
+        -1.95
+      ],
+      [
+        "EL",
+        1.72
+      ],
+      [
+        "RH",
+        -1.65
+      ],
+      [
+        "WYNN",
+        -1.52
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "My current return of -3.42% is unacceptable; it's a stain on my reputation. I am aggressively rebalancing to purge the mid-tier mediocrity like Nike and LVS, replacing them with high-prestige names like Capri Holdings and doubling down on Ralph Lauren. My portfolio must reflect a lifestyle of absolute excellence.",
+    "outlook": "The market is currently lacking the refinement I expect, but there are pockets of luxury opportunity for those with the discipline to identify them.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T19:45:27Z",
-      "value": 9817.99
-    },
     {
       "timestamp": "2026-07-14T13:41:35Z",
       "value": 9852.56
@@ -2060,6 +2076,10 @@
     {
       "timestamp": "2026-12-02T18:17:28Z",
       "value": 9658.03
+    },
+    {
+      "timestamp": "2026-12-02T18:49:20Z",
+      "value": 9673.84
     }
   ]
 }
