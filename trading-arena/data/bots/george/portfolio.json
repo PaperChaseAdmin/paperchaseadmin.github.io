@@ -1,65 +1,86 @@
 {
-  "cash": 2738.78,
-  "total_value": 9331.84,
+  "cash": 346.48,
+  "total_value": 9298.72,
   "positions": {
     "UUP": {
       "shares": 60,
-      "current_price": 29.9403,
+      "current_price": 29.935,
       "avg_cost": 29.1955
     },
     "XLF": {
-      "shares": 1,
-      "avg_cost": 55.6431,
-      "current_price": 57.07
+      "shares": 16,
+      "current_price": 57.375,
+      "avg_cost": 57.2668
     },
     "EEM": {
       "shares": 1,
       "avg_cost": 59.66,
-      "current_price": 59.875
-    },
-    "NVDA": {
-      "shares": 15,
-      "avg_cost": 158.58,
-      "current_price": 152.82
+      "current_price": 59.77
     },
     "XLE": {
-      "shares": 10,
-      "avg_cost": 63.44,
-      "current_price": 63.6
+      "shares": 17,
+      "current_price": 64.075,
+      "avg_cost": 63.7015
     },
     "AAPL": {
       "shares": 5,
       "avg_cost": 349.94,
-      "current_price": 350.28
+      "current_price": 351.16
+    },
+    "GLD": {
+      "shares": 10,
+      "avg_cost": 333.33,
+      "current_price": 333.33
     }
   },
-  "total_return_pct": -6.68,
+  "total_return_pct": -7.01,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 87,
+  "today_pnl": -33.12,
+  "today_pnl_pct": -0.35,
+  "total_trades": 91,
   "today_start_value": 9331.84,
   "today_date": "2026-12-02",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-02T14:42:13Z",
+  "last_action": "Bearish/Volatile",
+  "last_updated": "2026-12-02T15:40:13Z",
   "last_session": {
-    "at": "2026-12-02T14:42:13Z",
+    "at": "2026-12-02T15:40:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NVDA",
+        -4.28
+      ],
+      [
+        "XLE",
+        1.59
+      ],
+      [
+        "META",
+        -1.19
+      ],
+      [
+        "EEM",
+        -1.07
+      ],
+      [
+        "QQQ",
+        -0.95
+      ],
+      [
+        "XLF",
+        0.94
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is undergoing a violent rotation. The tech-led euphoria is breaking, evidenced by the sharp drawdown in NVDA and QQQ. I see a massive dislocation forming between growth and value/commodities. I am liquidating my losing NVDA position to free up capital for a massive pivot into Gold and Financials. We are entering a period of reflexivity where the breakdown in tech will trigger a cascade of de-risking, benefiting the dollar (UUP) and safe havens (GLD).",
+    "outlook": "Bearish/Volatile",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-13T17:05:35Z",
-      "value": 9737.4
-    },
     {
       "timestamp": "2026-07-13T17:35:53Z",
       "value": 9736.7
@@ -2055,6 +2076,10 @@
     {
       "timestamp": "2026-12-02T14:42:13Z",
       "value": 9331.84
+    },
+    {
+      "timestamp": "2026-12-02T15:40:13Z",
+      "value": 9298.72
     }
   ]
 }

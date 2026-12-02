@@ -1565,6 +1565,78 @@
         "ticker_chg_pct": -1.14,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "NVDA",
+      "shares": 15,
+      "price": 150.0101,
+      "total_value": 2250.15,
+      "reasoning": "The semiconductor momentum is fracturing. NVDA is down 4.3% and the feedback loop is turning negative. I refuse to hold a bleeding position when the macro regime is shifting toward volatility.",
+      "timestamp": "2026-12-02T15:40:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -4.28,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GLD",
+      "shares": 10,
+      "price": 333.33,
+      "total_value": 3333.3,
+      "reasoning": "Gold is showing strength (+0.82%) amidst tech weakness. I am positioning for a systemic flight to safety. This is the start of a reflexive move where fear drives gold higher, which in turn drives more fear.",
+      "timestamp": "2026-12-02T15:40:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.82,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLF",
+      "shares": 15,
+      "price": 57.375,
+      "total_value": 860.62,
+      "reasoning": "Financials are showing relative strength (+0.94%) while tech collapses. I am rotating out of growth and into the backbone of the credit system to capture the widening divergence.",
+      "timestamp": "2026-12-02T15:40:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.94,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLE",
+      "shares": 7,
+      "price": 64.075,
+      "total_value": 448.53,
+      "reasoning": "Energy is outperforming (+1.59%). In a regime of rising dollar strength and shifting macro dynamics, commodities and energy provide the necessary hedge against stagflationary shocks.",
+      "timestamp": "2026-12-02T15:40:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 1.59,
+        "trigger_news": null
+      }
     }
   ]
 }
