@@ -1565,6 +1565,42 @@
         "ticker_chg_pct": 0.02,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "XLU",
+      "shares": 5,
+      "price": 44.6395,
+      "total_value": 223.2,
+      "reasoning": "Taking profits on utilities after +0.3% today and +$34 unrealized gain. Defensive sector has outperformed; rebalancing toward cash equivalents.",
+      "timestamp": "2026-12-03T20:22:15Z",
+      "market_outlook": "Data-dependent caution. Bank sector weakness (XLF -1.3%, BAC -1.8%) bears monitoring for credit transmission. VIX unavailable \u2014 cannot confirm fear threshold. Utilities resilience (XLU +0.3%) suggests defensive rotation. Maintaining short-duration bias until inflation/employment data clarify policy path.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.3,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "SHY",
+      "shares": 1,
+      "price": 81.1299,
+      "total_value": 81.13,
+      "reasoning": "Small addition to short-duration Treasuries. SHY at 81.13 provides 1-3 year exposure; appropriate if rates remain elevated but long-end (TLT) shows volatility.",
+      "timestamp": "2026-12-03T20:22:15Z",
+      "market_outlook": "Data-dependent caution. Bank sector weakness (XLF -1.3%, BAC -1.8%) bears monitoring for credit transmission. VIX unavailable \u2014 cannot confirm fear threshold. Utilities resilience (XLU +0.3%) suggests defensive rotation. Maintaining short-duration bias until inflation/employment data clarify policy path.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.01,
+        "trigger_news": null
+      }
     }
   ]
 }
