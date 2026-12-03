@@ -1,85 +1,106 @@
 {
   "cash": 1261.56,
-  "total_value": 10143.71,
+  "total_value": 10142.06,
   "positions": {
     "MA": {
       "shares": 4,
-      "current_price": 663.7,
+      "current_price": 664.15,
       "avg_cost": 539.4013
     },
     "MET": {
       "shares": 1,
       "avg_cost": 90.02,
-      "current_price": 99.3
+      "current_price": 99.27
     },
     "PGR": {
       "shares": 5,
       "avg_cost": 209.88,
-      "current_price": 226.945
+      "current_price": 226.81
     },
     "V": {
       "shares": 2,
       "avg_cost": 366.48,
-      "current_price": 428.75
+      "current_price": 429.08
     },
     "BRK-B": {
       "shares": 1,
       "avg_cost": 517.34,
-      "current_price": 573.63
+      "current_price": 573.605
     },
     "TRV": {
       "shares": 1,
       "avg_cost": 380.16,
-      "current_price": 402.345
+      "current_price": 402.245
     },
     "AXP": {
       "shares": 1,
       "avg_cost": 306.4804,
-      "current_price": 313.28
+      "current_price": 312.46
     },
     "PRU": {
       "shares": 5,
       "avg_cost": 115.965,
-      "current_price": 118.82
+      "current_price": 118.77
     },
     "MS": {
       "shares": 1,
       "avg_cost": 188.93,
-      "current_price": 174.01
+      "current_price": 173.485
     },
     "AAPL": {
       "shares": 6,
-      "current_price": 346.41,
+      "current_price": 346.13,
       "avg_cost": 351.5617
     }
   },
-  "total_return_pct": 1.44,
+  "total_return_pct": 1.42,
   "total_return_usd": 0.0,
-  "today_pnl": -6.89,
-  "today_pnl_pct": -0.07,
+  "today_pnl": -8.54,
+  "today_pnl_pct": -0.08,
   "total_trades": 40,
   "today_start_value": 10150.6,
   "today_date": "2026-12-03",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-03T19:41:28Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-03T20:12:09Z",
   "last_session": {
-    "at": "2026-12-03T19:41:28Z",
+    "at": "2026-12-03T20:12:09Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AXP",
+        -2.48
+      ],
+      [
+        "COF",
+        -2.01
+      ],
+      [
+        "BAC",
+        -1.82
+      ],
+      [
+        "PRU",
+        -1.79
+      ],
+      [
+        "MET",
+        -1.63
+      ],
+      [
+        "TRV",
+        -1.41
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-14T19:06:10Z",
-      "value": 10208.93
-    },
     {
       "timestamp": "2026-07-14T19:39:27Z",
       "value": 10223.44
@@ -2075,6 +2096,10 @@
     {
       "timestamp": "2026-12-03T19:41:28Z",
       "value": 10143.71
+    },
+    {
+      "timestamp": "2026-12-03T20:12:09Z",
+      "value": 10142.06
     }
   ]
 }
