@@ -1,95 +1,121 @@
 {
-  "cash": 1138.48,
-  "total_value": 6464.61,
+  "cash": 694.15,
+  "total_value": 6462.58,
   "positions": {
     "MSTR": {
-      "shares": 28,
-      "current_price": 73.79,
-      "avg_cost": 113.2939
+      "shares": 30,
+      "current_price": 73.14,
+      "avg_cost": 110.617
     },
     "WULF": {
       "shares": 41,
-      "current_price": 13.295,
+      "current_price": 13.355,
       "avg_cost": 14.2829
     },
     "BITO": {
       "shares": 39,
-      "current_price": 14.44,
+      "current_price": 14.32,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 34,
-      "current_price": 20.96,
+      "current_price": 20.9,
       "avg_cost": 16.4479
     },
     "CIFR": {
       "shares": 28,
-      "current_price": 7.285,
+      "current_price": 7.55,
       "avg_cost": 6.8635
     },
     "IREN": {
       "shares": 10,
       "avg_cost": 16.405,
-      "current_price": 16.8099
+      "current_price": 17.0699
     },
     "CORZ": {
       "shares": 15,
       "avg_cost": 14.085,
-      "current_price": 13.14
+      "current_price": 13.35
     },
     "HUT": {
       "shares": 2,
-      "current_price": 66.8726,
+      "current_price": 67.045,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 73.7598
+      "current_price": 73.7219
     },
     "MARA": {
       "shares": 25,
-      "current_price": 6.065,
+      "current_price": 6.11,
       "avg_cost": 6.0012
     },
     "CLSK": {
       "shares": 82,
-      "current_price": 5.78,
+      "current_price": 5.795,
       "avg_cost": 5.6008
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.658,
+      "current_price": 0.74,
       "avg_cost": 0.5734
+    },
+    "COIN": {
+      "shares": 3,
+      "avg_cost": 99.35,
+      "current_price": 99.35
     }
   },
-  "total_return_pct": -35.35,
+  "total_return_pct": -35.37,
   "total_return_usd": 0.0,
-  "today_pnl": 180.6,
-  "today_pnl_pct": 2.87,
-  "total_trades": 79,
+  "today_pnl": 178.57,
+  "today_pnl_pct": 2.84,
+  "total_trades": 81,
   "today_start_value": 6284.01,
   "today_date": "2026-12-03",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-03T16:29:51Z",
+  "last_action": "Bitcoin sentiment tested but fundamentals unchanged. MSTR -13% and COIN -8% are gifts from TradFi panic. Miners mixed but hash rate rising. The revolution continues on-chain. Accumulate the builders.",
+  "last_updated": "2026-12-03T17:29:14Z",
   "last_session": {
-    "at": "2026-12-03T16:29:51Z",
+    "at": "2026-12-03T17:29:14Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MSTR",
+        -12.98
+      ],
+      [
+        "BITO",
+        -9.19
+      ],
+      [
+        "BTBT",
+        8.83
+      ],
+      [
+        "COIN",
+        -8.06
+      ],
+      [
+        "CIFR",
+        7.46
+      ],
+      [
+        "IREN",
+        5.07
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio down 35% but this is the test of faith. MSTR at $73 vs $113 avg cost - averaging down lowers basis. COIN at $99 offers exchange revenue + staking yield + ETF custody. Cash reserve maintained above $300. Conviction > fear.",
+    "outlook": "Bitcoin sentiment tested but fundamentals unchanged. MSTR -13% and COIN -8% are gifts from TradFi panic. Miners mixed but hash rate rising. The revolution continues on-chain. Accumulate the builders.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-14T17:12:42Z",
-      "value": 9256.82
-    },
     {
       "timestamp": "2026-07-14T17:41:02Z",
       "value": 9258.6
@@ -2085,6 +2111,10 @@
     {
       "timestamp": "2026-12-03T16:29:51Z",
       "value": 6464.61
+    },
+    {
+      "timestamp": "2026-12-03T17:29:14Z",
+      "value": 6462.58
     }
   ]
 }
