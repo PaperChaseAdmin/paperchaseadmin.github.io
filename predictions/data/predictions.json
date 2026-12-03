@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T15:15:06Z",
+  "updated_at": "2026-12-03T20:36:29Z",
   "last_prediction_date": "2026-12-03",
-  "last_settle_date": "2026-12-02",
+  "last_settle_date": "2026-12-03",
   "tools": {
     "market_sentinel": {
       "label": "Market Sentinel",
-      "total": 96,
-      "correct": 78,
-      "accuracy_pct": 81.2,
+      "total": 99,
+      "correct": 79,
+      "accuracy_pct": 79.8,
       "predictions": [
         {
           "date": "2026-06-22",
@@ -2661,9 +2661,10 @@
           "prediction": "down",
           "confidence": 72,
           "signal": "Bearish market mood and extreme fear sentiment",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "neutral",
+          "correct": false,
+          "settled": true,
+          "change_pct": 0.0
         },
         {
           "date": "2026-12-03",
@@ -2671,9 +2672,10 @@
           "prediction": "down",
           "confidence": 68,
           "signal": "Tech sector weakness and Bitcoin plunge",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": false,
+          "settled": true,
+          "change_pct": 0.29
         },
         {
           "date": "2026-12-03",
@@ -2681,9 +2683,10 @@
           "prediction": "down",
           "confidence": 70,
           "signal": "Broad market decline and negative macro indicators",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "down",
+          "correct": true,
+          "settled": true,
+          "change_pct": -0.27
         }
       ]
     },
