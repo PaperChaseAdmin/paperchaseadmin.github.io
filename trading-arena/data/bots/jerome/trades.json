@@ -1493,6 +1493,42 @@
         "ticker_chg_pct": -0.8,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "TLT",
+      "shares": 5,
+      "price": 79.72,
+      "total_value": 398.6,
+      "reasoning": "Long-duration Treasuries remain under pressure with uncertain rate path. Reducing exposure to duration risk until VIX and inflation data clarify. Position shows -$30 loss.",
+      "timestamp": "2026-12-03T18:23:20Z",
+      "market_outlook": "Data-dependent stance maintained. VIX and Fear & Greed indices unavailable - critical for Powell framework. Financial sector weakness (XLF -1.3%, BAC -1.8%) bears monitoring for credit stress signals. Bond portfolio underwater across durations. Awaiting clarity on inflation trajectory before committing to directional duration bets.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.09,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLU",
+      "shares": 3,
+      "price": 44.51,
+      "total_value": 133.53,
+      "reasoning": "Utilities showing relative strength (+0.03%) as defensive sector. Consistent with recession-risk positioning. Adding to winning position within 25% limit.",
+      "timestamp": "2026-12-03T18:23:20Z",
+      "market_outlook": "Data-dependent stance maintained. VIX and Fear & Greed indices unavailable - critical for Powell framework. Financial sector weakness (XLF -1.3%, BAC -1.8%) bears monitoring for credit stress signals. Bond portfolio underwater across durations. Awaiting clarity on inflation trajectory before committing to directional duration bets.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.03,
+        "trigger_news": null
+      }
     }
   ]
 }
