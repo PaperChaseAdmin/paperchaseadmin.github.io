@@ -1,34 +1,44 @@
 {
-  "cash": 5558.21,
-  "total_value": 10132.09,
+  "cash": 1937.21,
+  "total_value": 10145.51,
   "positions": {
     "RBLX": {
       "shares": 30,
       "avg_cost": 53.245,
-      "current_price": 57.09
+      "current_price": 57.565
     },
     "TSLA": {
       "shares": 5,
       "avg_cost": 399.64,
-      "current_price": 425.5801
+      "current_price": 425.5172
     },
     "PLTR": {
       "shares": 4,
       "avg_cost": 170.5493,
-      "current_price": 183.3201
+      "current_price": 183.19
+    },
+    "AMC": {
+      "shares": 500,
+      "avg_cost": 3.05,
+      "current_price": 3.05
+    },
+    "RIOT": {
+      "shares": 100,
+      "avg_cost": 20.96,
+      "current_price": 20.96
     }
   },
-  "total_return_pct": 1.32,
+  "total_return_pct": 1.46,
   "total_return_usd": 0.0,
-  "today_pnl": 116.95,
-  "today_pnl_pct": 1.17,
-  "total_trades": 116,
+  "today_pnl": 130.37,
+  "today_pnl_pct": 1.3,
+  "total_trades": 118,
   "today_start_value": 10015.14,
   "today_date": "2026-12-03",
-  "last_action": "Watchlist is a bloodbath - MSTR -13%, COIN -8%, MARA -7.8%. No momentum, no rockets, no squeezes. Everything red. Cash is king today. Sitting on sidelines with $5K+ dry powder waiting for the next GME",
-  "last_updated": "2026-12-03T15:50:38Z",
+  "last_action": "Market's boring right now - no 10%+ runners. But that's exactly when the next monster move breeds. Cash heavy, powder dry. AMC and RIOT showing pulse. Waiting for the spark.",
+  "last_updated": "2026-12-03T16:20:47Z",
   "last_session": {
-    "at": "2026-12-03T15:50:38Z",
+    "at": "2026-12-03T16:20:47Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
@@ -36,40 +46,36 @@
     "top_movers": [
       [
         "MSTR",
-        -13.32
+        -11.94
       ],
       [
         "COIN",
-        -7.98
+        -6.75
       ],
       [
         "MARA",
-        -7.75
-      ],
-      [
-        "HOOD",
-        -3.01
-      ],
-      [
-        "META",
-        -2.6
+        -4.93
       ],
       [
         "AMC",
-        2.13
+        2.57
+      ],
+      [
+        "HOOD",
+        -2.17
+      ],
+      [
+        "META",
+        -1.79
       ]
     ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "Portfolio was heavy losers (AMC, MARA) and modest winners. Aggressively rotating out of crypto correlation plays and meme stocks that aren't memeing. Raised ~$5,200 cash. Now have 50%+ portfolio in cash - perfect for the next parabolic runner. Patience is a weapon. The next 100% mover is coming, and I'll be all in.",
-    "outlook": "Watchlist is a bloodbath - MSTR -13%, COIN -8%, MARA -7.8%. No momentum, no rockets, no squeezes. Everything red. Cash is king today. Sitting on sidelines with $5K+ dry powder waiting for the next GME moment. When the squeeze comes, I'll be first in line with max size.",
-    "trades_made": 5
+    "ai_analysis": "Portfolio winners RBLX and TSLA holding gains nicely - letting them run. PLTR small but green. Deploying 65% of cash into two asymmetric bets: AMC for meme squeeze lottery ticket, RIOT for crypto beta leadership. Both showing relative strength vs peers. This is how you catch the next 10-bagger - buy the quiet strength before the noise starts.",
+    "outlook": "Market's boring right now - no 10%+ runners. But that's exactly when the next monster move breeds. Cash heavy, powder dry. AMC and RIOT showing pulse. Waiting for the spark.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-14T16:37:14Z",
-      "value": 8804.53
-    },
     {
       "timestamp": "2026-07-14T17:11:23Z",
       "value": 8701.01
@@ -2065,6 +2071,10 @@
     {
       "timestamp": "2026-12-03T15:50:38Z",
       "value": 10132.09
+    },
+    {
+      "timestamp": "2026-12-03T16:20:47Z",
+      "value": 10145.51
     }
   ]
 }
