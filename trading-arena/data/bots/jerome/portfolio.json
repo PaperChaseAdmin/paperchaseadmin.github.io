@@ -1,70 +1,91 @@
 {
-  "cash": 1558.3,
-  "total_value": 9646.5,
+  "cash": 1136.25,
+  "total_value": 9651.41,
   "positions": {
     "SHY": {
-      "shares": 19,
-      "current_price": 81.115,
-      "avg_cost": 81.7472
+      "shares": 22,
+      "current_price": 81.1294,
+      "avg_cost": 81.663
     },
     "XLU": {
-      "shares": 23,
-      "current_price": 44.6,
-      "avg_cost": 43.1392
+      "shares": 27,
+      "current_price": 44.665,
+      "avg_cost": 43.3652
     },
     "BIL": {
       "shares": 26,
-      "current_price": 91.41,
+      "current_price": 91.405,
       "avg_cost": 91.4361
     },
     "TLT": {
       "shares": 21,
-      "current_price": 79.785,
+      "current_price": 79.945,
       "avg_cost": 80.8749
     },
     "TIP": {
       "shares": 4,
       "avg_cost": 104.71,
-      "current_price": 103.925
+      "current_price": 104.0
     },
     "AAPL": {
       "shares": 2,
       "avg_cost": 347.915,
-      "current_price": 345.885
+      "current_price": 345.5319
     },
     "IEF": {
       "shares": 4,
       "avg_cost": 92.31,
-      "current_price": 90.3999
+      "current_price": 90.48
     }
   },
-  "total_return_pct": -3.54,
+  "total_return_pct": -3.49,
   "total_return_usd": 0.0,
-  "today_pnl": -10.37,
-  "today_pnl_pct": -0.11,
-  "total_trades": 85,
+  "today_pnl": -5.46,
+  "today_pnl_pct": -0.06,
+  "total_trades": 87,
   "today_start_value": 9656.87,
   "today_date": "2026-12-03",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-03T18:52:28Z",
+  "last_action": "Data-dependent stance maintained. Bank sector decline (-1.5% BAC, -1.2% XLF) warrants monitoring for credit stress signals. Absent VIX and Fear & Greed readings, policy remains restrictive on risk all",
+  "last_updated": "2026-12-03T19:24:29Z",
   "last_session": {
-    "at": "2026-12-03T18:52:28Z",
+    "at": "2026-12-03T19:24:29Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "BAC",
+        -1.53
+      ],
+      [
+        "XLF",
+        -1.16
+      ],
+      [
+        "JPM",
+        -0.96
+      ],
+      [
+        "PFF",
+        -0.72
+      ],
+      [
+        "XLU",
+        0.38
+      ],
+      [
+        "GS",
+        -0.21
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio carries duration risk via TLT (-19.53) and IEF (-7.32) in uncertain rate environment. BIL at 24.6% allocation nears concentration limit. XLU addition improves defensive posture. SHY addition enhances short-end quality. AAPL position (-4.77) remains non-core holding. Cash reserve of $1,136 post-trades satisfies $1,000 minimum.",
+    "outlook": "Data-dependent stance maintained. Bank sector decline (-1.5% BAC, -1.2% XLF) warrants monitoring for credit stress signals. Absent VIX and Fear & Greed readings, policy remains restrictive on risk allocation. Utilities outperformance suggests defensive rotation underway.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-14T18:10:50Z",
-      "value": 10000
-    },
     {
       "timestamp": "2026-07-14T18:37:33Z",
       "value": 10000
@@ -2060,6 +2081,10 @@
     {
       "timestamp": "2026-12-03T18:52:28Z",
       "value": 9646.5
+    },
+    {
+      "timestamp": "2026-12-03T19:24:29Z",
+      "value": 9651.41
     }
   ]
 }
