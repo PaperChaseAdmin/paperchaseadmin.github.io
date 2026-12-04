@@ -1,80 +1,101 @@
 {
   "cash": 1114.6,
-  "total_value": 9849.63,
+  "total_value": 9844.46,
   "positions": {
     "LMT": {
       "shares": 5,
       "avg_cost": 529.615,
-      "current_price": 625.3975
+      "current_price": 625.94
     },
     "XOM": {
       "shares": 8,
-      "current_price": 161.75,
+      "current_price": 161.577,
       "avg_cost": 159.4939
     },
     "CVX": {
       "shares": 1,
       "avg_cost": 192.8551,
-      "current_price": 211.655
+      "current_price": 211.265
     },
     "LHX": {
       "shares": 1,
       "avg_cost": 247.7225,
-      "current_price": 272.62
+      "current_price": 272.0733
     },
     "NOC": {
       "shares": 4,
       "avg_cost": 546.34,
-      "current_price": 593.275
+      "current_price": 592.04
     },
     "BA": {
       "shares": 3,
-      "current_price": 173.28,
+      "current_price": 173.36,
       "avg_cost": 163.1667
     },
     "GD": {
       "shares": 1,
       "avg_cost": 346.05,
-      "current_price": 380.25
+      "current_price": 382.06
     },
     "GEO": {
       "shares": 10,
       "avg_cost": 31.71,
-      "current_price": 34.76
+      "current_price": 34.5223
     },
     "RTX": {
       "shares": 1,
       "avg_cost": 201.0,
-      "current_price": 208.98
+      "current_price": 208.68
     }
   },
-  "total_return_pct": -1.5,
+  "total_return_pct": -1.56,
   "total_return_usd": 0.0,
-  "today_pnl": 13.2,
-  "today_pnl_pct": 0.13,
+  "today_pnl": 8.03,
+  "today_pnl_pct": 0.08,
   "total_trades": 75,
   "today_start_value": 9836.43,
   "today_date": "2026-12-04",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-04T15:05:19Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-04T15:34:32Z",
   "last_session": {
-    "at": "2026-12-04T15:05:19Z",
+    "at": "2026-12-04T15:34:32Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GM",
+        3.65
+      ],
+      [
+        "F",
+        3.31
+      ],
+      [
+        "GD",
+        2.11
+      ],
+      [
+        "RTX",
+        1.57
+      ],
+      [
+        "CAT",
+        -1.36
+      ],
+      [
+        "LMT",
+        1.32
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T14:35:38Z",
-      "value": 9689.91
-    },
     {
       "timestamp": "2026-07-15T15:03:47Z",
       "value": 9738.26
@@ -2070,6 +2091,10 @@
     {
       "timestamp": "2026-12-04T15:05:19Z",
       "value": 9849.63
+    },
+    {
+      "timestamp": "2026-12-04T15:34:32Z",
+      "value": 9844.46
     }
   ]
 }
