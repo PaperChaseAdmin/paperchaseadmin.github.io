@@ -1601,6 +1601,42 @@
         "ticker_chg_pct": 0.01,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "AAPL",
+      "shares": 2,
+      "price": 347.56,
+      "total_value": 695.12,
+      "reasoning": "Non-core speculative holding inconsistent with data-dependent framework; minimal position adds noise not signal",
+      "timestamp": "2026-12-04T15:50:23Z",
+      "market_outlook": "Equity weakness led by financials (-1.3% to -2.3%) alongside long-duration Treasury strength (TLT +1.0%) signals growing growth concerns. Absent VIX confirmation, maintaining defensive bias with short-duration cash equivalents and regulated utilities. Awaiting inflation and labor data for directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.18,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLU",
+      "shares": 3,
+      "price": 44.69,
+      "total_value": 134.07,
+      "reasoning": "Utilities provide defensive yield characteristics appropriate for uncertain macro backdrop; SPY -1.2% with banks leading lower suggests risk-off rotation",
+      "timestamp": "2026-12-04T15:50:23Z",
+      "market_outlook": "Equity weakness led by financials (-1.3% to -2.3%) alongside long-duration Treasury strength (TLT +1.0%) signals growing growth concerns. Absent VIX confirmation, maintaining defensive bias with short-duration cash equivalents and regulated utilities. Awaiting inflation and labor data for directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.13,
+        "trigger_news": null
+      }
     }
   ]
 }

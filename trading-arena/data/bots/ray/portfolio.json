@@ -1,75 +1,96 @@
 {
-  "cash": 1074.03,
-  "total_value": 9873.12,
+  "cash": 1228.37,
+  "total_value": 9856.21,
   "positions": {
     "DJP": {
-      "shares": 10,
-      "current_price": 46.39,
+      "shares": 5,
+      "current_price": 46.25,
       "avg_cost": 44.55
     },
     "PDBC": {
-      "shares": 71,
-      "current_price": 13.245,
+      "shares": 51,
+      "current_price": 13.2,
       "avg_cost": 17.0062
     },
     "TLT": {
       "shares": 15,
-      "current_price": 80.62,
+      "current_price": 80.661,
       "avg_cost": 81.1627
     },
     "IEF": {
       "shares": 5,
       "avg_cost": 89.255,
-      "current_price": 90.89
+      "current_price": 90.9403
     },
     "IAU": {
       "shares": 29,
-      "current_price": 69.99,
+      "current_price": 69.9,
       "avg_cost": 68.7055
     },
     "GDX": {
       "shares": 20,
-      "current_price": 81.89,
+      "current_price": 81.6,
       "avg_cost": 74.5059
     },
     "GLD": {
-      "shares": 4,
-      "current_price": 341.29,
-      "avg_cost": 335.4675
+      "shares": 5,
+      "current_price": 340.91,
+      "avg_cost": 336.556
     },
     "AAPL": {
       "shares": 2,
       "avg_cost": 351.305,
-      "current_price": 349.185
+      "current_price": 347.56
     }
   },
-  "total_return_pct": -1.27,
+  "total_return_pct": -1.44,
   "total_return_usd": 0.0,
-  "today_pnl": 4.98,
-  "today_pnl_pct": 0.05,
-  "total_trades": 67,
+  "today_pnl": -11.93,
+  "today_pnl_pct": -0.12,
+  "total_trades": 70,
   "today_start_value": 9868.14,
   "today_date": "2026-12-04",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-04T15:09:40Z",
+  "last_action": "Cautious/Defensive. The decline in SPY, EEM, and VWO suggests a shift away from risk assets. I am pivoting toward a defensive posture by increasing bond weightings.",
+  "last_updated": "2026-12-04T15:37:12Z",
   "last_session": {
-    "at": "2026-12-04T15:09:40Z",
+    "at": "2026-12-04T15:37:12Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "EEM",
+        -2.66
+      ],
+      [
+        "GSG",
+        -1.98
+      ],
+      [
+        "VWO",
+        -1.65
+      ],
+      [
+        "DJP",
+        -1.49
+      ],
+      [
+        "PDBC",
+        -1.38
+      ],
+      [
+        "SPY",
+        -1.18
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The current market environment shows broad-based weakness in equities and commodities. My portfolio has been dragged down by PDBC and AAPL. To adhere to the All Weather approach, I am rebalancing away from the losing commodity positions and into the bond sleeve (TLT/IEF) to prepare for a potential growth slowdown or recessionary signal.",
+    "outlook": "Cautious/Defensive. The decline in SPY, EEM, and VWO suggests a shift away from risk assets. I am pivoting toward a defensive posture by increasing bond weightings.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T14:36:37Z",
-      "value": 10021.33
-    },
     {
       "timestamp": "2026-07-15T15:05:50Z",
       "value": 10012.08
@@ -2065,6 +2086,10 @@
     {
       "timestamp": "2026-12-04T15:09:40Z",
       "value": 9873.12
+    },
+    {
+      "timestamp": "2026-12-04T15:37:12Z",
+      "value": 9856.21
     }
   ]
 }
