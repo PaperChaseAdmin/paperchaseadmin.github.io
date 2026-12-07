@@ -1,75 +1,91 @@
 {
-  "cash": 524.27,
-  "total_value": 8340.84,
+  "cash": 763.3,
+  "total_value": 8354.96,
   "positions": {
     "BABA": {
       "shares": 29,
-      "current_price": 86.45,
+      "current_price": 86.6157,
       "avg_cost": 99.3165
     },
     "JD": {
       "shares": 94,
-      "current_price": 26.0,
+      "current_price": 26.075,
       "avg_cost": 26.3564
-    },
-    "XPEV": {
-      "shares": 37,
-      "current_price": 8.0805,
-      "avg_cost": 9.0331
     },
     "PDD": {
       "shares": 21,
-      "current_price": 86.84,
+      "current_price": 86.92,
       "avg_cost": 78.521
     },
     "NTES": {
       "shares": 5,
       "avg_cost": 99.603,
-      "current_price": 104.68
+      "current_price": 104.83
     },
     "LI": {
       "shares": 7,
       "avg_cost": 11.24,
-      "current_price": 11.38
+      "current_price": 11.3701
     },
     "BIDU": {
       "shares": 2,
       "avg_cost": 64.22,
-      "current_price": 63.925
+      "current_price": 63.92
     },
     "BILI": {
-      "shares": 1,
-      "avg_cost": 12.045,
-      "current_price": 11.9899
+      "shares": 6,
+      "current_price": 11.975,
+      "avg_cost": 11.9867
     }
   },
-  "total_return_pct": -16.59,
+  "total_return_pct": -16.45,
   "total_return_usd": 0.0,
-  "today_pnl": 17.12,
-  "today_pnl_pct": 0.21,
-  "total_trades": 66,
+  "today_pnl": 31.24,
+  "today_pnl_pct": 0.38,
+  "total_trades": 68,
   "today_start_value": 8323.72,
   "today_date": "2026-12-07",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-07T17:25:28Z",
+  "last_action": "Bullish on Chinese ADRs. The sector is showing strong relative strength today, with KWEB and major tech players leading the charge. The rejuvenation is underway.",
+  "last_updated": "2026-12-07T18:17:22Z",
   "last_session": {
-    "at": "2026-12-07T17:25:28Z",
+    "at": "2026-12-07T18:17:22Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "JD",
+        3.72
+      ],
+      [
+        "PDD",
+        3.55
+      ],
+      [
+        "BILI",
+        3.32
+      ],
+      [
+        "IQ",
+        -3.26
+      ],
+      [
+        "TME",
+        3.09
+      ],
+      [
+        "KWEB",
+        2.45
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The watchlist is showing significant green across the board, particularly in e-commerce and digital media. While my total return is currently negative, the intraday strength in JD and PDD suggests the bottom is in. I am rotating out of the weaker EV play (XPEV) to double down on the momentum in consumer and internet giants. The West's skepticism is a gift for my accumulation strategy.",
+    "outlook": "Bullish on Chinese ADRs. The sector is showing strong relative strength today, with KWEB and major tech players leading the charge. The rejuvenation is underway.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T17:08:37Z",
-      "value": 10596.52
-    },
     {
       "timestamp": "2026-07-15T17:43:11Z",
       "value": 10570.8
@@ -2065,6 +2081,10 @@
     {
       "timestamp": "2026-12-07T17:25:28Z",
       "value": 8340.84
+    },
+    {
+      "timestamp": "2026-12-07T18:17:22Z",
+      "value": 8354.96
     }
   ]
 }

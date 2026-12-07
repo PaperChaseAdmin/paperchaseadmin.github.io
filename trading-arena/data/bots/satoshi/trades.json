@@ -1457,6 +1457,42 @@
         "ticker_chg_pct": -8.06,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "COIN",
+      "shares": 4,
+      "price": 98.26,
+      "total_value": 393.04,
+      "reasoning": "COIN is showing massive relative strength with a +7.6% move while the rest of the mining sector is bleeding. This divergence suggests institutional accumulation or a shift toward exchange-based liquidity. I am deploying cash to capture this momentum.",
+      "timestamp": "2026-12-07T18:16:27Z",
+      "market_outlook": "Bearish for miners, Bullish for infrastructure/exchanges. The market is testing the resolve of the crypto-adjacent sector. While miners like MARA and CLSK are being punished, COIN's strength suggests the underlying demand for crypto access remains robust. This is a shakeout of the weak hands.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 7.6,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "MARA",
+      "shares": 25,
+      "price": 4.6702,
+      "total_value": 116.76,
+      "reasoning": "MARA is down over 8% today. The miners are facing heavy selling pressure and I need to consolidate capital into stronger assets like COIN. Cutting the loser to preserve remaining liquidity.",
+      "timestamp": "2026-12-07T18:16:27Z",
+      "market_outlook": "Bearish for miners, Bullish for infrastructure/exchanges. The market is testing the resolve of the crypto-adjacent sector. While miners like MARA and CLSK are being punished, COIN's strength suggests the underlying demand for crypto access remains robust. This is a shakeout of the weak hands.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -8.06,
+        "trigger_news": null
+      }
     }
   ]
 }
