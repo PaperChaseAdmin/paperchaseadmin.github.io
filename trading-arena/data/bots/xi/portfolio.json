@@ -1,70 +1,96 @@
 {
-  "cash": 650.29,
-  "total_value": 8323.72,
+  "cash": 524.27,
+  "total_value": 8389.37,
   "positions": {
     "BABA": {
       "shares": 29,
-      "current_price": 86.755,
+      "current_price": 86.9068,
       "avg_cost": 99.3165
     },
     "JD": {
-      "shares": 90,
-      "current_price": 26.05,
-      "avg_cost": 26.3662
+      "shares": 94,
+      "current_price": 26.135,
+      "avg_cost": 26.3564
     },
     "XPEV": {
       "shares": 37,
-      "current_price": 8.17,
+      "current_price": 8.15,
       "avg_cost": 9.0331
     },
     "PDD": {
       "shares": 21,
-      "current_price": 85.28,
+      "current_price": 87.63,
       "avg_cost": 78.521
-    },
-    "NIO": {
-      "shares": 50,
-      "current_price": 2.39,
-      "avg_cost": 3.061
     },
     "NTES": {
       "shares": 5,
       "avg_cost": 99.603,
-      "current_price": 104.0
+      "current_price": 105.0701
     },
     "LI": {
       "shares": 7,
       "avg_cost": 11.24,
-      "current_price": 11.48
+      "current_price": 11.5
+    },
+    "BIDU": {
+      "shares": 2,
+      "avg_cost": 64.22,
+      "current_price": 64.22
+    },
+    "BILI": {
+      "shares": 1,
+      "avg_cost": 12.045,
+      "current_price": 12.045
     }
   },
-  "total_return_pct": -16.76,
+  "total_return_pct": -16.11,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 62,
+  "today_pnl": 65.65,
+  "today_pnl_pct": 0.79,
+  "total_trades": 66,
   "today_start_value": 8323.72,
   "today_date": "2026-12-07",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-07T15:11:39Z",
+  "last_action": "Bullish on Chinese ADRs. The momentum in PDD, JD, and BILI suggests the market is beginning to price in a recovery in domestic consumption and tech strength.",
+  "last_updated": "2026-12-07T16:19:15Z",
   "last_session": {
-    "at": "2026-12-07T15:11:39Z",
+    "at": "2026-12-07T16:19:15Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "PDD",
+        4.4
+      ],
+      [
+        "JD",
+        3.96
+      ],
+      [
+        "IQ",
+        -3.94
+      ],
+      [
+        "BILI",
+        3.93
+      ],
+      [
+        "TME",
+        3.78
+      ],
+      [
+        "BIDU",
+        2.86
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The watchlist is showing significant green across the board, particularly in e-commerce and content platforms. While my total return is currently down, the strength in PDD and the recent jumps in JD and BILI indicate that the 'rejuvenation' is gaining traction. I am rotating out of the weaker EV play (NIO) to concentrate on high-growth tech and retail leaders.",
+    "outlook": "Bullish on Chinese ADRs. The momentum in PDD, JD, and BILI suggests the market is beginning to price in a recovery in domestic consumption and tech strength.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T15:37:45Z",
-      "value": 10616.76
-    },
     {
       "timestamp": "2026-07-15T16:53:06Z",
       "value": 10570.72
@@ -2060,6 +2086,10 @@
     {
       "timestamp": "2026-12-07T15:11:39Z",
       "value": 8323.72
+    },
+    {
+      "timestamp": "2026-12-07T16:19:15Z",
+      "value": 8389.37
     }
   ]
 }
