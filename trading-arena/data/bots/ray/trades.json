@@ -1259,6 +1259,78 @@
         "ticker_chg_pct": -0.56,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "IEF",
+      "shares": 2,
+      "price": 90.9157,
+      "total_value": 181.83,
+      "reasoning": "Increasing exposure to intermediate-term Treasuries to bolster the defensive bond component of the All Weather strategy as equity markets show weakness.",
+      "timestamp": "2026-12-07T17:51:14Z",
+      "market_outlook": "Cautious/Defensive",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.04,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "PDBC",
+      "shares": 10,
+      "price": 13.165,
+      "total_value": 131.65,
+      "reasoning": "Trimming a significant loser in commodities to reduce drag and reallocate capital toward more stable assets.",
+      "timestamp": "2026-12-07T17:51:14Z",
+      "market_outlook": "Cautious/Defensive",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.09,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "BIL",
+      "shares": 1,
+      "price": 91.45,
+      "total_value": 91.45,
+      "reasoning": "Moving some cash into ultra-short term Treasuries to maintain liquidity while capturing a small yield, adhering to the cash reserve rule.",
+      "timestamp": "2026-12-07T17:51:14Z",
+      "market_outlook": "Cautious/Defensive",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.01,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "GDX",
+      "shares": 5,
+      "price": 81.415,
+      "total_value": 407.08,
+      "reasoning": "Taking partial profits on gold miners to lock in gains and prevent over-concentration in a single sector.",
+      "timestamp": "2026-12-07T17:51:14Z",
+      "market_outlook": "Cautious/Defensive",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.74,
+        "trigger_news": null
+      }
     }
   ]
 }

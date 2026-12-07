@@ -1,100 +1,116 @@
 {
-  "cash": 694.15,
-  "total_value": 5623.83,
+  "cash": 417.87,
+  "total_value": 5612.74,
   "positions": {
     "MSTR": {
       "shares": 30,
-      "current_price": 63.455,
+      "current_price": 63.764,
       "avg_cost": 110.617
     },
     "WULF": {
       "shares": 41,
-      "current_price": 10.405,
+      "current_price": 10.36,
       "avg_cost": 14.2829
     },
     "BITO": {
       "shares": 39,
-      "current_price": 12.541,
+      "current_price": 12.5851,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 34,
-      "current_price": 17.96,
+      "current_price": 17.595,
       "avg_cost": 16.4479
     },
     "CIFR": {
       "shares": 28,
-      "current_price": 6.765,
+      "current_price": 6.7012,
       "avg_cost": 6.8635
     },
     "IREN": {
       "shares": 10,
       "avg_cost": 16.405,
-      "current_price": 13.505
+      "current_price": 13.35
     },
     "CORZ": {
       "shares": 15,
       "avg_cost": 14.085,
-      "current_price": 11.2765
+      "current_price": 11.185
     },
     "HUT": {
       "shares": 2,
-      "current_price": 56.91,
+      "current_price": 56.61,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 68.1409
-    },
-    "MARA": {
-      "shares": 25,
-      "current_price": 4.74,
-      "avg_cost": 6.0012
+      "current_price": 68.5901
     },
     "CLSK": {
       "shares": 82,
-      "current_price": 4.65,
+      "current_price": 4.61,
       "avg_cost": 5.6008
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.5784,
+      "current_price": 0.564,
       "avg_cost": 0.5734
     },
     "COIN": {
-      "shares": 3,
-      "avg_cost": 99.35,
-      "current_price": 97.305
+      "shares": 7,
+      "current_price": 98.26,
+      "avg_cost": 98.7271
     }
   },
-  "total_return_pct": -43.76,
+  "total_return_pct": -43.87,
   "total_return_usd": 0.0,
-  "today_pnl": 31.29,
-  "today_pnl_pct": 0.56,
-  "total_trades": 81,
+  "today_pnl": 20.2,
+  "today_pnl_pct": 0.36,
+  "total_trades": 83,
   "today_start_value": 5592.54,
   "today_date": "2026-12-07",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-07T17:23:07Z",
+  "last_action": "Bearish for miners, Bullish for infrastructure/exchanges. The market is testing the resolve of the crypto-adjacent sector. While miners like MARA and CLSK are being punished, COIN's strength suggests ",
+  "last_updated": "2026-12-07T18:16:27Z",
   "last_session": {
-    "at": "2026-12-07T17:23:07Z",
+    "at": "2026-12-07T18:16:27Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MARA",
+        -8.06
+      ],
+      [
+        "IREN",
+        -7.8
+      ],
+      [
+        "COIN",
+        7.6
+      ],
+      [
+        "CLSK",
+        -7.24
+      ],
+      [
+        "NVDA",
+        -6.36
+      ],
+      [
+        "WULF",
+        -6.12
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The current market environment shows a decoupling between crypto exchanges and miners. Miners are highly sensitive to hash rate volatility and energy costs, leading to the heavy red seen in MARA, CLSK, and IREN. However, COIN's 7.6% surge indicates that the 'on-ramp' is still thriving. I am rotating out of the bleeding miners and into the exchange model to ride the strength. My portfolio is heavily underwater, but I view this as a necessary accumulation phase for the decentralized revolution.",
+    "outlook": "Bearish for miners, Bullish for infrastructure/exchanges. The market is testing the resolve of the crypto-adjacent sector. While miners like MARA and CLSK are being punished, COIN's strength suggests the underlying demand for crypto access remains robust. This is a shakeout of the weak hands.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T17:08:29Z",
-      "value": 9524.22
-    },
     {
       "timestamp": "2026-07-15T17:42:45Z",
       "value": 9579.23
@@ -2090,6 +2106,10 @@
     {
       "timestamp": "2026-12-07T17:23:07Z",
       "value": 5623.83
+    },
+    {
+      "timestamp": "2026-12-07T18:16:27Z",
+      "value": 5612.74
     }
   ]
 }
