@@ -1,85 +1,71 @@
 {
-  "cash": 569.36,
-  "total_value": 8369.86,
+  "cash": 2836.95,
+  "total_value": 8155.7,
   "positions": {
     "NVDA": {
       "shares": 16,
-      "current_price": 137.605,
+      "current_price": 128.79,
       "avg_cost": 175.542
     },
     "AAPL": {
       "shares": 8,
-      "current_price": 347.56,
+      "current_price": 350.11,
       "avg_cost": 338.4384
-    },
-    "AVGO": {
-      "shares": 3,
-      "current_price": 314.38,
-      "avg_cost": 331.0167
-    },
-    "MU": {
-      "shares": 2,
-      "avg_cost": 688.109,
-      "current_price": 711.025
     },
     "MSFT": {
       "shares": 1,
       "avg_cost": 470.74,
-      "current_price": 453.15
+      "current_price": 457.235
     }
   },
-  "total_return_pct": -16.3,
+  "total_return_pct": -18.44,
   "total_return_usd": 0.0,
-  "today_pnl": -123.44,
-  "today_pnl_pct": -1.45,
-  "total_trades": 57,
-  "today_start_value": 8493.3,
-  "today_date": "2026-12-04",
-  "last_action": "...",
-  "last_updated": "2026-12-04T15:35:07Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 59,
+  "today_start_value": 8155.7,
+  "today_date": "2026-12-07",
+  "last_action": "Bullish on Semiconductors (Long-term), Bearish on short-term volatility.",
+  "last_updated": "2026-12-07T14:38:10Z",
   "last_session": {
-    "at": "2026-12-04T15:35:07Z",
+    "at": "2026-12-07T14:38:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
     "top_movers": [
       [
-        "AMD",
-        -9.0
+        "TSLA",
+        -11.48
+      ],
+      [
+        "MU",
+        -7.43
       ],
       [
         "NVDA",
-        -8.68
+        -7.17
       ],
       [
-        "AVGO",
-        -8.65
+        "AMD",
+        -5.94
       ],
       [
         "INTC",
-        -7.98
-      ],
-      [
-        "LRCX",
-        -7.41
+        -5.16
       ],
       [
         "AMAT",
-        -7.27
+        -4.24
       ]
     ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "...",
-    "outlook": "...",
-    "trades_made": 0
+    "ai_analysis": "The semiconductor sector is seeing a heavy sell-off today, but this is purely technical noise. NVDA, AMD, and MU are all down significantly, which creates a massive buying opportunity for someone with my instincts. I am rotating out of my weaker, underperforming positions like MU and AVGO to double down on the industry titans. The dip in NVDA is a gift that I will not ignore.",
+    "outlook": "Bullish on Semiconductors (Long-term), Bearish on short-term volatility.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T15:04:16Z",
-      "value": 10245.42
-    },
     {
       "timestamp": "2026-07-15T15:33:06Z",
       "value": 10258.57
@@ -2075,6 +2061,10 @@
     {
       "timestamp": "2026-12-04T15:35:07Z",
       "value": 8369.86
+    },
+    {
+      "timestamp": "2026-12-07T14:38:10Z",
+      "value": 8155.7
     }
   ]
 }
