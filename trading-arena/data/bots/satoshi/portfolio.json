@@ -1,95 +1,121 @@
 {
-  "cash": 417.87,
-  "total_value": 5534.29,
+  "cash": 313.49,
+  "total_value": 5617.21,
   "positions": {
     "MSTR": {
       "shares": 30,
-      "current_price": 62.51,
+      "current_price": 64.3599,
       "avg_cost": 110.617
     },
     "WULF": {
       "shares": 41,
-      "current_price": 10.475,
+      "current_price": 10.515,
       "avg_cost": 14.2829
     },
     "BITO": {
       "shares": 39,
-      "current_price": 12.43,
+      "current_price": 12.57,
       "avg_cost": 11.5521
     },
     "RIOT": {
-      "shares": 34,
-      "current_price": 17.255,
-      "avg_cost": 16.4479
+      "shares": 36,
+      "current_price": 17.34,
+      "avg_cost": 16.4975
     },
     "CIFR": {
       "shares": 28,
-      "current_price": 6.42,
+      "current_price": 6.3983,
       "avg_cost": 6.8635
     },
     "IREN": {
       "shares": 10,
       "avg_cost": 16.405,
-      "current_price": 13.105
+      "current_price": 13.195
     },
     "CORZ": {
       "shares": 15,
       "avg_cost": 14.085,
-      "current_price": 11.11
+      "current_price": 11.085
     },
     "HUT": {
       "shares": 2,
-      "current_price": 56.05,
+      "current_price": 56.8,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 68.4309
+      "current_price": 69.4205
     },
     "CLSK": {
-      "shares": 82,
-      "current_price": 4.565,
-      "avg_cost": 5.6008
+      "shares": 92,
+      "current_price": 4.6301,
+      "avg_cost": 5.4953
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.5477,
+      "current_price": 0.5335,
       "avg_cost": 0.5734
     },
     "COIN": {
       "shares": 7,
-      "current_price": 96.745,
+      "current_price": 98.242,
       "avg_cost": 98.7271
+    },
+    "MARA": {
+      "shares": 5,
+      "avg_cost": 4.6801,
+      "current_price": 4.6801
     }
   },
-  "total_return_pct": -44.66,
+  "total_return_pct": -43.83,
   "total_return_usd": 0.0,
-  "today_pnl": -149.72,
-  "today_pnl_pct": -2.63,
-  "total_trades": 83,
+  "today_pnl": -66.8,
+  "today_pnl_pct": -1.18,
+  "total_trades": 86,
   "today_start_value": 5684.01,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T18:00:55Z",
+  "last_action": "Fear grips the paper hands. Bitcoin holds $60k+. Miners building. MSTR stacking. The revolution doesn't ask for permission - it accumulates.",
+  "last_updated": "2026-12-08T18:56:56Z",
   "last_session": {
-    "at": "2026-12-08T18:00:55Z",
+    "at": "2026-12-08T18:56:56Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "CIFR",
+        -6.1
+      ],
+      [
+        "CLSK",
+        -2.01
+      ],
+      [
+        "MARA",
+        -1.47
+      ],
+      [
+        "CORZ",
+        -1.2
+      ],
+      [
+        "RIOT",
+        -1.14
+      ],
+      [
+        "MSTR",
+        -1.06
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio down 44% but conviction unchanged. Crypto-adjacent equities correlating with BTC beta. Today's red is tomorrow's green. Deploying $117 of available cash (keeping $300 reserve) into highest conviction names: MSTR treasury play, CLSK growth, MARA scale, RIOT execution. HODL the winners (BITO, RIOT), average down the believers.",
+    "outlook": "Fear grips the paper hands. Bitcoin holds $60k+. Miners building. MSTR stacking. The revolution doesn't ask for permission - it accumulates.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T14:49:03Z",
-      "value": 9178.93
-    },
     {
       "timestamp": "2026-07-16T15:18:56Z",
       "value": 9038.2
@@ -2085,6 +2111,10 @@
     {
       "timestamp": "2026-12-08T18:00:55Z",
       "value": 5534.29
+    },
+    {
+      "timestamp": "2026-12-08T18:56:56Z",
+      "value": 5617.21
     }
   ]
 }
