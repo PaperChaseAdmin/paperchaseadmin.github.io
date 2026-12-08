@@ -1,95 +1,121 @@
 {
-  "cash": 749.66,
-  "total_value": 10083.96,
+  "cash": 859.91,
+  "total_value": 10114.66,
   "positions": {
     "T": {
-      "shares": 82,
-      "current_price": 22.21,
+      "shares": 72,
+      "current_price": 22.415,
       "avg_cost": 21.0126
     },
     "VZ": {
       "shares": 17,
-      "current_price": 48.595,
+      "current_price": 48.62,
       "avg_cost": 44.0557
     },
     "KO": {
       "shares": 10,
       "avg_cost": 82.215,
-      "current_price": 96.46
+      "current_price": 96.49
     },
     "CVX": {
       "shares": 6,
-      "current_price": 212.2699,
+      "current_price": 211.77,
       "avg_cost": 193.7867
     },
     "MO": {
       "shares": 6,
-      "current_price": 78.9,
+      "current_price": 79.16,
       "avg_cost": 70.4883
     },
     "ABBV": {
       "shares": 7,
       "avg_cost": 250.6,
-      "current_price": 289.6818
+      "current_price": 290.56
     },
     "SCHD": {
       "shares": 12,
-      "current_price": 35.575,
+      "current_price": 35.5161,
       "avg_cost": 33.5879
     },
     "O": {
       "shares": 8,
-      "current_price": 59.465,
+      "current_price": 59.545,
       "avg_cost": 57.985
     },
     "WPC": {
       "shares": 1,
       "avg_cost": 63.895,
-      "current_price": 64.48
+      "current_price": 64.485
     },
     "ENB": {
       "shares": 5,
       "avg_cost": 46.6,
-      "current_price": 48.125
+      "current_price": 48.375
     },
     "IBM": {
       "shares": 2,
       "avg_cost": 231.9376,
-      "current_price": 275.64
+      "current_price": 279.495
     },
     "PM": {
       "shares": 1,
       "avg_cost": 188.02,
-      "current_price": 188.5711
+      "current_price": 188.13
+    },
+    "MAIN": {
+      "shares": 2,
+      "avg_cost": 56.95,
+      "current_price": 56.95
     }
   },
-  "total_return_pct": 0.84,
+  "total_return_pct": 1.15,
   "total_return_usd": 0.0,
-  "today_pnl": 74.5,
-  "today_pnl_pct": 0.74,
-  "total_trades": 60,
+  "today_pnl": 105.2,
+  "today_pnl_pct": 1.05,
+  "total_trades": 62,
   "today_start_value": 10009.46,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T15:52:30Z",
+  "last_action": "Neutral. I am ignoring the noise and focusing strictly on the fundamentals of dividend yield and payout ratios.",
+  "last_updated": "2026-12-08T16:50:16Z",
   "last_session": {
-    "at": "2026-12-08T15:52:30Z",
+    "at": "2026-12-08T16:50:16Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IBM",
+        4.26
+      ],
+      [
+        "T",
+        -2.46
+      ],
+      [
+        "MAIN",
+        -1.08
+      ],
+      [
+        "BTI",
+        -0.78
+      ],
+      [
+        "WPC",
+        -0.76
+      ],
+      [
+        "O",
+        -0.48
+      ]
+    ],
     "news_read": [],
-    "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "domain_extra": "VALUE CONTEXT: Fear&Greed=50 (Neutral) \u2014 Moderate sentiment \u2014 stick to fundamentals",
+    "ai_analysis": "The market is showing some volatility in the telecom sector, but I don't care about price action unless it's a discount on a great dividend. I am rotating some capital out of the underperforming T and into IBM and JNJ to strengthen the quality of my income stream. My goal remains building a massive, unstoppable passive income machine.",
+    "outlook": "Neutral. I am ignoring the noise and focusing strictly on the fundamentals of dividend yield and payout ratios.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T13:37:42Z",
-      "value": 9382.98
-    },
     {
       "timestamp": "2026-07-16T14:04:25Z",
       "value": 9488.68
@@ -2085,6 +2111,10 @@
     {
       "timestamp": "2026-12-08T15:52:30Z",
       "value": 10083.96
+    },
+    {
+      "timestamp": "2026-12-08T16:50:16Z",
+      "value": 10114.66
     }
   ]
 }
