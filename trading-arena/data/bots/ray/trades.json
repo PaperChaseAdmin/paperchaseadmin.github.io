@@ -1457,6 +1457,78 @@
         "ticker_chg_pct": 0.4,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "VWO",
+      "shares": 10,
+      "price": 53.875,
+      "total_value": 538.75,
+      "reasoning": "Expanding equity exposure into emerging markets to capture growth momentum while maintaining diversification. VWO shows strength (+0.74%) and fits the growth component of the All Weather strategy.",
+      "timestamp": "2026-12-08T20:38:35Z",
+      "market_outlook": "Neutral to Bullish Growth. The market is showing signs of expansion in commodities and emerging markets, suggesting a transition toward a growth-oriented environment. I am positioning for moderate inflation and steady growth.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.74,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GSG",
+      "shares": 6,
+      "price": 32.28,
+      "total_value": 193.68,
+      "reasoning": "Increasing commodity exposure as GSG is showing positive momentum (+0.84%). This serves as an inflation hedge within the diversified framework.",
+      "timestamp": "2026-12-08T20:38:35Z",
+      "market_outlook": "Neutral to Bullish Growth. The market is showing signs of expansion in commodities and emerging markets, suggesting a transition toward a growth-oriented environment. I am positioning for moderate inflation and steady growth.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.84,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "GDX",
+      "shares": 10,
+      "price": 81.62,
+      "total_value": 816.2,
+      "reasoning": "Taking profits on GDX. While gold miners have performed well, I want to lock in gains and reallocate toward broader commodity indices to reduce sector-specific volatility.",
+      "timestamp": "2026-12-08T20:38:35Z",
+      "market_outlook": "Neutral to Bullish Growth. The market is showing signs of expansion in commodities and emerging markets, suggesting a transition toward a growth-oriented environment. I am positioning for moderate inflation and steady growth.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.7,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "EEM",
+      "shares": 12,
+      "price": 58.415,
+      "total_value": 700.98,
+      "reasoning": "Adding broad emerging market equity exposure to balance the portfolio's growth profile, following the positive trend in the sector.",
+      "timestamp": "2026-12-08T20:38:35Z",
+      "market_outlook": "Neutral to Bullish Growth. The market is showing signs of expansion in commodities and emerging markets, suggesting a transition toward a growth-oriented environment. I am positioning for moderate inflation and steady growth.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.67,
+        "trigger_news": null
+      }
     }
   ]
 }
