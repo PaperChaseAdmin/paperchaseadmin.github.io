@@ -1,80 +1,106 @@
 {
-  "cash": 1737.64,
-  "total_value": 9912.12,
+  "cash": 1120.43,
+  "total_value": 9901.45,
   "positions": {
     "DJP": {
       "shares": 5,
-      "current_price": 46.18,
+      "current_price": 46.1,
       "avg_cost": 44.55
     },
     "TLT": {
       "shares": 24,
-      "current_price": 80.635,
+      "current_price": 80.475,
       "avg_cost": 81.0542
     },
     "IEF": {
       "shares": 7,
-      "current_price": 90.975,
+      "current_price": 90.915,
       "avg_cost": 89.7295
     },
     "IAU": {
       "shares": 29,
-      "current_price": 70.775,
+      "current_price": 70.725,
       "avg_cost": 68.7055
-    },
-    "GDX": {
-      "shares": 10,
-      "current_price": 81.935,
-      "avg_cost": 74.5059
     },
     "GLD": {
       "shares": 5,
-      "current_price": 345.1,
+      "current_price": 344.91,
       "avg_cost": 336.556
     },
     "BIL": {
       "shares": 1,
       "avg_cost": 91.45,
-      "current_price": 91.455
+      "current_price": 91.46
     },
     "GSG": {
-      "shares": 15,
-      "avg_cost": 32.18,
-      "current_price": 32.3005
+      "shares": 21,
+      "current_price": 32.28,
+      "avg_cost": 32.2086
     },
     "PDBC": {
       "shares": 15,
       "avg_cost": 13.1537,
-      "current_price": 13.215
+      "current_price": 13.205
+    },
+    "VWO": {
+      "shares": 10,
+      "avg_cost": 53.875,
+      "current_price": 53.875
+    },
+    "EEM": {
+      "shares": 12,
+      "avg_cost": 58.415,
+      "current_price": 58.415
     }
   },
-  "total_return_pct": -0.88,
+  "total_return_pct": -0.99,
   "total_return_usd": 0.0,
-  "today_pnl": -25.54,
-  "today_pnl_pct": -0.26,
-  "total_trades": 81,
+  "today_pnl": -36.21,
+  "today_pnl_pct": -0.36,
+  "total_trades": 85,
   "today_start_value": 9937.66,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T19:39:27Z",
+  "last_action": "Neutral to Bullish Growth. The market is showing signs of expansion in commodities and emerging markets, suggesting a transition toward a growth-oriented environment. I am positioning for moderate inf",
+  "last_updated": "2026-12-08T20:38:35Z",
   "last_session": {
-    "at": "2026-12-08T19:39:27Z",
+    "at": "2026-12-08T20:38:35Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GSG",
+        0.84
+      ],
+      [
+        "VWO",
+        0.74
+      ],
+      [
+        "GDX",
+        -0.7
+      ],
+      [
+        "EEM",
+        0.67
+      ],
+      [
+        "DJP",
+        0.61
+      ],
+      [
+        "SPY",
+        0.5
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The portfolio currently has a slight drag from bond positions (TLT). I am rebalancing by trimming high-performing gold miners (GDX) to fund broader commodity (GSG) and emerging market (VWO/EEM) exposure. This maintains the All Weather balance between inflation protection and growth participation while keeping cash reserves above the $1000 threshold.",
+    "outlook": "Neutral to Bullish Growth. The market is showing signs of expansion in commodities and emerging markets, suggesting a transition toward a growth-oriented environment. I am positioning for moderate inflation and steady growth.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T16:03:35Z",
-      "value": 9951.47
-    },
     {
       "timestamp": "2026-07-16T17:03:53Z",
       "value": 9931.49
@@ -2070,6 +2096,10 @@
     {
       "timestamp": "2026-12-08T19:39:27Z",
       "value": 9912.12
+    },
+    {
+      "timestamp": "2026-12-08T20:38:35Z",
+      "value": 9901.45
     }
   ]
 }
