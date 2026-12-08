@@ -1637,6 +1637,78 @@
         "ticker_chg_pct": 1.59,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "XLF",
+      "shares": 16,
+      "price": 55.91,
+      "total_value": 894.56,
+      "reasoning": "Financials are showing weakness and the reflexivity loop is turning negative. I'm cutting this dead weight to free up capital for systemic hedges.",
+      "timestamp": "2026-12-08T17:46:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.6,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "XLE",
+      "shares": 17,
+      "price": 62.6,
+      "total_value": 1064.2,
+      "reasoning": "Energy is stagnant and doesn't fit my current macro thesis of rising systemic risk and dollar strength.",
+      "timestamp": "2026-12-08T17:46:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.17,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 15,
+      "price": 80.9201,
+      "total_value": 1213.8,
+      "reasoning": "I sense a dislocation forming in the long end of the curve. As volatility spikes, the flight to quality will trigger a massive feedback loop in bonds. I'm positioning for the crash.",
+      "timestamp": "2026-12-08T17:46:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.37,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GLD",
+      "shares": 2,
+      "price": 345.77,
+      "total_value": 691.54,
+      "reasoning": "Gold is my primary hedge against systemic instability. I am increasing my exposure to ride the momentum of the current macro uncertainty.",
+      "timestamp": "2026-12-08T17:46:13Z",
+      "market_outlook": "Bearish/Volatile",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.18,
+        "trigger_news": null
+      }
     }
   ]
 }

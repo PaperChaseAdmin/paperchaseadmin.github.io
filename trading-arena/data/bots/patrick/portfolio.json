@@ -1,65 +1,81 @@
 {
-  "cash": 1563.4,
-  "total_value": 9379.5,
+  "cash": 1027.31,
+  "total_value": 9382.65,
   "positions": {
     "AAPL": {
       "shares": 9,
-      "current_price": 350.4204,
+      "current_price": 351.92,
       "avg_cost": 306.8858
     },
     "TPR": {
       "shares": 2,
       "avg_cost": 123.865,
-      "current_price": 123.33
-    },
-    "LULU": {
-      "shares": 7,
-      "avg_cost": 104.095,
-      "current_price": 97.19
+      "current_price": 122.305
     },
     "EL": {
-      "shares": 10,
-      "avg_cost": 103.47,
-      "current_price": 114.925
+      "shares": 15,
+      "current_price": 114.59,
+      "avg_cost": 107.1767
     },
     "RL": {
       "shares": 5,
-      "current_price": 385.8543,
+      "current_price": 385.39,
       "avg_cost": 402.358
     },
-    "CPRI": {
-      "shares": 40,
-      "avg_cost": 17.91,
-      "current_price": 16.42
+    "AMZN": {
+      "shares": 5,
+      "avg_cost": 259.53,
+      "current_price": 259.53
     }
   },
-  "total_return_pct": -6.21,
+  "total_return_pct": -6.17,
   "total_return_usd": 0.0,
-  "today_pnl": 49.85,
-  "today_pnl_pct": 0.53,
-  "total_trades": 77,
+  "today_pnl": 53.0,
+  "today_pnl_pct": 0.57,
+  "total_trades": 81,
   "today_start_value": 9329.65,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T16:56:11Z",
+  "last_action": "Cautiously sophisticated. While some sectors are showing vulgar volatility, the luxury and prestige sectors remain the only true indicators of value.",
+  "last_updated": "2026-12-08T17:53:23Z",
   "last_session": {
-    "at": "2026-12-08T16:56:11Z",
+    "at": "2026-12-08T17:53:23Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "CAKE",
+        -5.05
+      ],
+      [
+        "RH",
+        -2.35
+      ],
+      [
+        "TPR",
+        -2.29
+      ],
+      [
+        "AMZN",
+        1.71
+      ],
+      [
+        "CPRI",
+        1.33
+      ],
+      [
+        "EL",
+        1.01
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "My current return of -6.21% is an embarrassment that I will not tolerate. I am purging the mid-tier mediocrity of LULU and CPRI to consolidate into assets that command respect. I am increasing my position in Est\u00e9e Lauder to capitalize on its upward momentum and adding Amazon to ensure my portfolio possesses the requisite scale to dwarf my peers. My business cards are better, and soon, my returns will be as well.",
+    "outlook": "Cautiously sophisticated. While some sectors are showing vulgar volatility, the luxury and prestige sectors remain the only true indicators of value.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T14:05:07Z",
-      "value": 10316.3
-    },
     {
       "timestamp": "2026-07-16T14:47:30Z",
       "value": 10321.07
@@ -2055,6 +2071,10 @@
     {
       "timestamp": "2026-12-08T16:56:11Z",
       "value": 9379.5
+    },
+    {
+      "timestamp": "2026-12-08T17:53:23Z",
+      "value": 9382.65
     }
   ]
 }
