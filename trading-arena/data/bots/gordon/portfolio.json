@@ -1,75 +1,96 @@
 {
   "cash": 1907.38,
-  "total_value": 9147.03,
+  "total_value": 9061.24,
   "positions": {
     "HPQ": {
       "shares": 15,
       "avg_cost": 29.36,
-      "current_price": 31.71
+      "current_price": 31.185
     },
     "CMCSA": {
       "shares": 20,
       "avg_cost": 24.629,
-      "current_price": 26.135
+      "current_price": 26.93
     },
     "DIS": {
       "shares": 1,
       "avg_cost": 119.78,
-      "current_price": 133.375
+      "current_price": 133.26
     },
     "PYPL": {
       "shares": 5,
       "avg_cost": 55.01,
-      "current_price": 57.77
+      "current_price": 58.54
     },
     "BBWI": {
       "shares": 15,
       "avg_cost": 17.84,
-      "current_price": 17.11
+      "current_price": 17.335
     },
     "SBUX": {
       "shares": 15,
       "avg_cost": 111.23,
-      "current_price": 108.775
+      "current_price": 108.95
     },
     "INTC": {
       "shares": 55,
-      "current_price": 56.16,
+      "current_price": 54.39,
       "avg_cost": 59.0488
     },
     "GM": {
       "shares": 10,
       "avg_cost": 84.5601,
-      "current_price": 84.2
+      "current_price": 83.58
     }
   },
-  "total_return_pct": -8.53,
+  "total_return_pct": -9.39,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
+  "today_pnl": -85.79,
+  "today_pnl_pct": -0.94,
   "total_trades": 101,
   "today_start_value": 9147.03,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T14:52:15Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-08T15:54:27Z",
   "last_session": {
-    "at": "2026-12-08T14:52:15Z",
+    "at": "2026-12-08T15:54:27Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "CMCSA",
+        7.02
+      ],
+      [
+        "T",
+        -3.39
+      ],
+      [
+        "F",
+        -2.68
+      ],
+      [
+        "INTC",
+        -2.25
+      ],
+      [
+        "BBWI",
+        1.79
+      ],
+      [
+        "PYPL",
+        1.21
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T19:53:42Z",
-      "value": 9619.75
-    },
     {
       "timestamp": "2026-07-16T13:37:57Z",
       "value": 9566.69
@@ -2065,6 +2086,10 @@
     {
       "timestamp": "2026-12-08T14:52:15Z",
       "value": 9147.03
+    },
+    {
+      "timestamp": "2026-12-08T15:54:27Z",
+      "value": 9061.24
     }
   ]
 }

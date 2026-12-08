@@ -1637,6 +1637,42 @@
         "ticker_chg_pct": 0.13,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "IEF",
+      "shares": 2,
+      "price": 91.035,
+      "total_value": 182.07,
+      "reasoning": "Cutting underperforming intermediate-term treasury position (-5.1% loss) as yield curve signals remain ambiguous without clear VIX data",
+      "timestamp": "2026-12-08T16:01:06Z",
+      "market_outlook": "Insufficient VIX and Fear & Greed data to form strong conviction. Bond portfolio showing modest losses across duration spectrum. Banks selling off but no catalyst identified. Maintaining defensive bias until inflation trajectory clarifies.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.07,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLU",
+      "shares": 3,
+      "price": 43.78,
+      "total_value": 131.34,
+      "reasoning": "Utilities down 0.8% today provide defensive entry; regulated returns and rate sensitivity align with data-dependent posture",
+      "timestamp": "2026-12-08T16:01:06Z",
+      "market_outlook": "Insufficient VIX and Fear & Greed data to form strong conviction. Bond portfolio showing modest losses across duration spectrum. Banks selling off but no catalyst identified. Maintaining defensive bias until inflation trajectory clarifies.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.84,
+        "trigger_news": null
+      }
     }
   ]
 }

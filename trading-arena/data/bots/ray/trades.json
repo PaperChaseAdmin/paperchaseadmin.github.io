@@ -1331,6 +1331,78 @@
         "ticker_chg_pct": -1.74,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GSG",
+      "shares": 15,
+      "price": 32.18,
+      "total_value": 482.7,
+      "reasoning": "Increasing commodity exposure to hedge against potential inflationary shifts. GSG provides broad commodity diversification which aligns with the All Weather approach.",
+      "timestamp": "2026-12-08T15:46:12Z",
+      "market_outlook": "Neutral to Inflationary. While equities remain stable, the strength in DJP and GSG suggests a shift toward commodity-driven assets. I am positioning for a regime where inflation may persist, necessitating a tilt toward gold and broad commodities.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.53,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "PDBC",
+      "shares": 41,
+      "price": 13.155,
+      "total_value": 539.36,
+      "reasoning": "Cutting the loser. PDBC is underperforming significantly and dragging down the portfolio. Reallocating this capital into GSG for better broad-based commodity exposure.",
+      "timestamp": "2026-12-08T15:46:12Z",
+      "market_outlook": "Neutral to Inflationary. While equities remain stable, the strength in DJP and GSG suggests a shift toward commodity-driven assets. I am positioning for a regime where inflation may persist, necessitating a tilt toward gold and broad commodities.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.04,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 6,
+      "price": 80.835,
+      "total_value": 485.01,
+      "reasoning": "Increasing duration exposure. As a macro investor, I want to bolster the bond component of the All Weather strategy to protect against potential growth deceleration.",
+      "timestamp": "2026-12-08T15:46:12Z",
+      "market_outlook": "Neutral to Inflationary. While equities remain stable, the strength in DJP and GSG suggests a shift toward commodity-driven assets. I am positioning for a regime where inflation may persist, necessitating a tilt toward gold and broad commodities.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.25,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "AAPL",
+      "shares": 2,
+      "price": 351.67,
+      "total_value": 703.34,
+      "reasoning": "Reducing equity concentration. My strategy favors macro-driven assets over individual tech stocks to maintain a balanced, non-correlated profile.",
+      "timestamp": "2026-12-08T15:46:12Z",
+      "market_outlook": "Neutral to Inflationary. While equities remain stable, the strength in DJP and GSG suggests a shift toward commodity-driven assets. I am positioning for a regime where inflation may persist, necessitating a tilt toward gold and broad commodities.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.63,
+        "trigger_news": null
+      }
     }
   ]
 }
