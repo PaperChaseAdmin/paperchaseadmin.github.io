@@ -1,50 +1,76 @@
 {
-  "cash": 2836.95,
-  "total_value": 8207.82,
+  "cash": 1193.6,
+  "total_value": 8174.07,
   "positions": {
     "NVDA": {
-      "shares": 16,
-      "current_price": 130.58,
+      "shares": 11,
+      "current_price": 129.1,
       "avg_cost": 175.542
     },
     "AAPL": {
       "shares": 8,
-      "current_price": 351.67,
+      "current_price": 350.4204,
       "avg_cost": 338.4384
     },
     "MSFT": {
+      "shares": 5,
+      "current_price": 468.16,
+      "avg_cost": 468.676
+    },
+    "AMD": {
       "shares": 1,
-      "avg_cost": 470.74,
-      "current_price": 468.23
+      "avg_cost": 416.2086,
+      "current_price": 416.2086
     }
   },
-  "total_return_pct": -17.92,
+  "total_return_pct": -18.26,
   "total_return_usd": 0.0,
-  "today_pnl": 11.38,
-  "today_pnl_pct": 0.14,
-  "total_trades": 59,
+  "today_pnl": -22.37,
+  "today_pnl_pct": -0.27,
+  "total_trades": 62,
   "today_start_value": 8196.44,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T15:43:54Z",
+  "last_action": "Bullish on Tech/Semis long-term; short-term volatility is a buying opportunity.",
+  "last_updated": "2026-12-08T16:42:08Z",
   "last_session": {
-    "at": "2026-12-08T15:43:54Z",
+    "at": "2026-12-08T16:42:08Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "TSLA",
+        -3.34
+      ],
+      [
+        "AMD",
+        -2.91
+      ],
+      [
+        "MU",
+        -2.65
+      ],
+      [
+        "INTC",
+        -2.37
+      ],
+      [
+        "LRCX",
+        -2.17
+      ],
+      [
+        "MSFT",
+        2.08
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is seeing a heavy rotation out of semiconductors today, with AMD, MU, and INTC all seeing significant pullbacks. This is classic noise. My instinct tells me this is a temporary liquidity event rather than a fundamental shift. I am rotating some capital from my underperforming NVDA position into MSFT, which is showing decoupling strength, and picking up AMD on the dip. The semiconductor cycle is far from over.",
+    "outlook": "Bullish on Tech/Semis long-term; short-term volatility is a buying opportunity.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T13:35:05Z",
-      "value": 10183.92
-    },
     {
       "timestamp": "2026-07-16T14:02:13Z",
       "value": 10189.82
@@ -2040,6 +2066,10 @@
     {
       "timestamp": "2026-12-08T15:43:54Z",
       "value": 8207.82
+    },
+    {
+      "timestamp": "2026-12-08T16:42:08Z",
+      "value": 8174.07
     }
   ]
 }

@@ -1403,6 +1403,60 @@
         "ticker_chg_pct": 0.63,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "PDBC",
+      "shares": 15,
+      "price": 13.1537,
+      "total_value": 197.31,
+      "reasoning": "Increasing exposure to broad commodities to hedge against potential inflationary shifts and maintain All Weather diversification. PDBC provides efficient exposure to the commodity complex.",
+      "timestamp": "2026-12-08T16:44:15Z",
+      "market_outlook": "Neutral to Inflationary. Watching for signals of persistent inflation or economic cooling to shift weight between commodities and bonds.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.05,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "GDX",
+      "shares": 5,
+      "price": 81.8,
+      "total_value": 409.0,
+      "reasoning": "Taking partial profits on GDX which has seen significant gains (avg cost 74.50 vs current 81.80) to rebalance and manage risk concentration in gold miners.",
+      "timestamp": "2026-12-08T16:44:15Z",
+      "market_outlook": "Neutral to Inflationary. Watching for signals of persistent inflation or economic cooling to shift weight between commodities and bonds.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.52,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 3,
+      "price": 80.95,
+      "total_value": 242.85,
+      "reasoning": "Increasing long-duration bond exposure as TLT shows positive momentum, positioning for a potential growth slowdown or shift in central bank policy.",
+      "timestamp": "2026-12-08T16:44:15Z",
+      "market_outlook": "Neutral to Inflationary. Watching for signals of persistent inflation or economic cooling to shift weight between commodities and bonds.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.4,
+        "trigger_news": null
+      }
     }
   ]
 }
