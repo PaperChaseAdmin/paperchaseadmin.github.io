@@ -1,65 +1,86 @@
 {
-  "cash": 1839.37,
-  "total_value": 9670.33,
+  "cash": 1890.1,
+  "total_value": 9659.89,
   "positions": {
     "SHY": {
       "shares": 23,
-      "current_price": 81.28,
+      "current_price": 81.26,
       "avg_cost": 81.6398
     },
     "XLU": {
-      "shares": 25,
-      "current_price": 44.02,
-      "avg_cost": 43.5242
+      "shares": 28,
+      "current_price": 43.78,
+      "avg_cost": 43.5516
     },
     "BIL": {
       "shares": 26,
-      "current_price": 91.4561,
+      "current_price": 91.455,
       "avg_cost": 91.4361
     },
     "TLT": {
       "shares": 21,
-      "current_price": 81.0,
+      "current_price": 80.835,
       "avg_cost": 80.8749
     },
     "TIP": {
       "shares": 4,
       "avg_cost": 104.71,
-      "current_price": 104.45
+      "current_price": 104.385
     },
     "IEF": {
-      "shares": 4,
+      "shares": 2,
       "avg_cost": 92.31,
-      "current_price": 91.09
+      "current_price": 91.035
     }
   },
-  "total_return_pct": -3.3,
+  "total_return_pct": -3.4,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 91,
+  "today_pnl": -10.44,
+  "today_pnl_pct": -0.11,
+  "total_trades": 93,
   "today_start_value": 9670.33,
   "today_date": "2026-12-08",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-08T15:00:12Z",
+  "last_action": "Insufficient VIX and Fear & Greed data to form strong conviction. Bond portfolio showing modest losses across duration spectrum. Banks selling off but no catalyst identified. Maintaining defensive bia",
+  "last_updated": "2026-12-08T16:01:06Z",
   "last_session": {
-    "at": "2026-12-08T15:00:12Z",
+    "at": "2026-12-08T16:01:06Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "JPM",
+        -1.0
+      ],
+      [
+        "XLU",
+        -0.84
+      ],
+      [
+        "PFF",
+        -0.46
+      ],
+      [
+        "GS",
+        -0.29
+      ],
+      [
+        "BAC",
+        -0.26
+      ],
+      [
+        "TLT",
+        0.25
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio down 3.3% YTD driven by bond duration exposure. IEF largest drag at -5.1%. XLU sole positive contributor (+6.4%). Cash reserve adequate at $1.8K. Rebalancing toward shorter duration (BIL) and defensive equity (XLU) while reducing intermediate duration (IEF) reflects patience pending hard data.",
+    "outlook": "Insufficient VIX and Fear & Greed data to form strong conviction. Bond portfolio showing modest losses across duration spectrum. Banks selling off but no catalyst identified. Maintaining defensive bias until inflation trajectory clarifies.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-15T19:55:27Z",
-      "value": 10000
-    },
     {
       "timestamp": "2026-07-16T13:38:39Z",
       "value": 10000
@@ -2055,6 +2076,10 @@
     {
       "timestamp": "2026-12-08T15:00:12Z",
       "value": 9670.33
+    },
+    {
+      "timestamp": "2026-12-08T16:01:06Z",
+      "value": 9659.89
     }
   ]
 }
