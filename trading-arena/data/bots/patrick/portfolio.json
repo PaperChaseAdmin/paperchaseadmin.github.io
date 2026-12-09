@@ -1,65 +1,86 @@
 {
-  "cash": 2953.18,
-  "total_value": 9389.96,
+  "cash": 3537.73,
+  "total_value": 9364.76,
   "positions": {
     "AAPL": {
       "shares": 9,
-      "current_price": 352.25,
+      "current_price": 351.45,
       "avg_cost": 306.8858
     },
     "TPR": {
       "shares": 2,
       "avg_cost": 123.865,
-      "current_price": 123.66
-    },
-    "EL": {
-      "shares": 10,
-      "current_price": 112.36,
-      "avg_cost": 107.1767
-    },
-    "AMZN": {
-      "shares": 5,
-      "avg_cost": 259.53,
-      "current_price": 259.7614
+      "current_price": 124.06
     },
     "CPRI": {
       "shares": 15,
       "avg_cost": 16.5,
-      "current_price": 16.695
+      "current_price": 16.74
     },
     "NKE": {
       "shares": 10,
       "avg_cost": 34.7,
-      "current_price": 34.6382
+      "current_price": 34.8871
+    },
+    "RL": {
+      "shares": 4,
+      "avg_cost": 385.16,
+      "current_price": 385.16
+    },
+    "RH": {
+      "shares": 3,
+      "avg_cost": 91.75,
+      "current_price": 91.75
     }
   },
-  "total_return_pct": -6.1,
+  "total_return_pct": -6.35,
   "total_return_usd": 0.0,
-  "today_pnl": -25.68,
-  "today_pnl_pct": -0.27,
-  "total_trades": 85,
+  "today_pnl": -50.88,
+  "today_pnl_pct": -0.54,
+  "total_trades": 89,
   "today_start_value": 9415.64,
   "today_date": "2026-12-09",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-09T16:33:04Z",
+  "last_action": "The market is currently showing fragmented movement among luxury players. While some prestige brands are seeing slight pullbacks, the underlying aspirational value remains intact for those with the di",
+  "last_updated": "2026-12-09T17:46:27Z",
   "last_session": {
-    "at": "2026-12-09T16:33:04Z",
+    "at": "2026-12-09T17:46:27Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "EL",
+        -3.66
+      ],
+      [
+        "RH",
+        2.8
+      ],
+      [
+        "CPRI",
+        1.82
+      ],
+      [
+        "DRI",
+        -1.8
+      ],
+      [
+        "RL",
+        -1.76
+      ],
+      [
+        "NKE",
+        1.47
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "My current portfolio requires a more curated touch. I am shedding the 'mass market' weight of Amazon and the recent volatility in Est\u00e9e Lauder to make room for the absolute excellence of Ralph Lauren and the momentum of RH. I am looking for brands that command respect, not just market share. My returns may be lagging slightly, but my taste remains impeccable.",
+    "outlook": "The market is currently showing fragmented movement among luxury players. While some prestige brands are seeing slight pullbacks, the underlying aspirational value remains intact for those with the discipline to acquire them.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T18:41:34Z",
-      "value": 10273.26
-    },
     {
       "timestamp": "2026-07-16T19:10:50Z",
       "value": 10306.85
@@ -2055,6 +2076,10 @@
     {
       "timestamp": "2026-12-09T16:33:04Z",
       "value": 9389.96
+    },
+    {
+      "timestamp": "2026-12-09T17:46:27Z",
+      "value": 9364.76
     }
   ]
 }
