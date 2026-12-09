@@ -1709,6 +1709,42 @@
         "ticker_chg_pct": -0.86,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "BIL",
+      "shares": 3,
+      "price": 91.47,
+      "total_value": 274.41,
+      "reasoning": "Reduce concentration near 25% limit; take modest profit on short-term Treasury allocation",
+      "timestamp": "2026-12-09T14:52:00Z",
+      "market_outlook": "Insufficient data (VIX, Fear & Greed unavailable) for high-conviction macro call. Portfolio remains defensively positioned. Awaiting inflation and labor data for next policy signal.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.01,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 3,
+      "price": 80.85,
+      "total_value": 242.55,
+      "reasoning": "Extend duration modestly on long-end Treasury; data-dependent rebalance with VIX unavailable",
+      "timestamp": "2026-12-09T14:52:00Z",
+      "market_outlook": "Insufficient data (VIX, Fear & Greed unavailable) for high-conviction macro call. Portfolio remains defensively positioned. Awaiting inflation and labor data for next policy signal.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.53,
+        "trigger_news": null
+      }
     }
   ]
 }

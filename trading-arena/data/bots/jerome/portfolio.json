@@ -1,95 +1,91 @@
 {
-  "cash": 1182.23,
-  "total_value": 9653.06,
+  "cash": 1214.09,
+  "total_value": 9659.32,
   "positions": {
     "SHY": {
       "shares": 23,
-      "current_price": 81.2323,
+      "current_price": 81.3,
       "avg_cost": 81.6398
     },
     "XLU": {
       "shares": 30,
-      "current_price": 43.77,
+      "current_price": 43.54,
       "avg_cost": 43.5672
     },
     "BIL": {
-      "shares": 26,
-      "current_price": 91.46,
+      "shares": 23,
+      "current_price": 91.47,
       "avg_cost": 91.4361
     },
     "TLT": {
-      "shares": 21,
-      "current_price": 80.475,
-      "avg_cost": 80.8749
+      "shares": 24,
+      "current_price": 80.85,
+      "avg_cost": 80.8718
     },
     "TIP": {
       "shares": 4,
       "avg_cost": 104.71,
-      "current_price": 104.375
+      "current_price": 104.725
     },
     "IEF": {
       "shares": 2,
       "avg_cost": 92.31,
-      "current_price": 90.915
+      "current_price": 91.16
     },
     "JPM": {
       "shares": 2,
       "avg_cost": 310.1505,
-      "current_price": 311.06
+      "current_price": 311.85
     }
   },
-  "total_return_pct": -3.47,
+  "total_return_pct": -3.41,
   "total_return_usd": 0.0,
-  "today_pnl": -17.27,
-  "today_pnl_pct": -0.18,
-  "total_trades": 95,
-  "today_start_value": 9670.33,
-  "today_date": "2026-12-08",
-  "last_action": "Analysed \u2014 no trades",
-  "last_updated": "2026-12-08T20:52:57Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 97,
+  "today_start_value": 9659.32,
+  "today_date": "2026-12-09",
+  "last_action": "Insufficient data (VIX, Fear & Greed unavailable) for high-conviction macro call. Portfolio remains defensively positioned. Awaiting inflation and labor data for next policy signal.",
+  "last_updated": "2026-12-09T14:52:00Z",
   "last_session": {
-    "at": "2026-12-08T20:52:57Z",
+    "at": "2026-12-09T14:52:00Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
     "top_movers": [
       [
-        "JPM",
-        -1.19
+        "TLT",
+        0.53
       ],
       [
-        "XLU",
-        -0.87
-      ],
-      [
-        "PFF",
-        -0.53
-      ],
-      [
-        "SPY",
-        0.5
-      ],
-      [
-        "BAC",
-        -0.37
+        "XLRE",
+        -0.45
       ],
       [
         "VNQ",
-        -0.34
+        -0.43
+      ],
+      [
+        "XLU",
+        -0.41
+      ],
+      [
+        "TIP",
+        0.35
+      ],
+      [
+        "IEF",
+        0.29
       ]
     ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "",
-    "trades_made": 0
+    "ai_analysis": "BIL at 24.6% of portfolio approaches single-name limit. Trimming 3 shares ($274) and rotating into TLT (+0.5% today) maintains defensive posture while extending duration slightly. Cash reserve stays above $1,000 floor. No VIX reading precludes aggressive risk-on or risk-off moves.",
+    "outlook": "Insufficient data (VIX, Fear & Greed unavailable) for high-conviction macro call. Portfolio remains defensively positioned. Awaiting inflation and labor data for next policy signal.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-16T17:05:20Z",
-      "value": 10001.96
-    },
     {
       "timestamp": "2026-07-16T17:43:19Z",
       "value": 10002.76
@@ -2085,6 +2081,10 @@
     {
       "timestamp": "2026-12-08T20:52:57Z",
       "value": 9653.06
+    },
+    {
+      "timestamp": "2026-12-09T14:52:00Z",
+      "value": 9659.32
     }
   ]
 }
