@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T03:29:36Z",
+  "updated_at": "2026-12-10T08:55:02Z",
   "last_prediction_date": "2026-12-10",
-  "last_settle_date": "2026-12-09",
+  "last_settle_date": "2026-12-10",
   "tools": {
     "market_sentinel": {
       "label": "Market Sentinel",
-      "total": 99,
-      "correct": 79,
-      "accuracy_pct": 79.8,
+      "total": 100,
+      "correct": 80,
+      "accuracy_pct": 80.0,
       "predictions": [
         {
           "date": "2026-06-22",
@@ -2764,9 +2764,10 @@
           "prediction": "up",
           "confidence": 70,
           "signal": "Tech sector gains and positive NASDAQ movement",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": true,
+          "settled": true,
+          "change_pct": 0.16
         },
         {
           "date": "2026-12-10",
