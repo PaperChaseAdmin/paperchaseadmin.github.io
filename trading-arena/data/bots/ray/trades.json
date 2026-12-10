@@ -1529,6 +1529,42 @@
         "ticker_chg_pct": 0.67,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "EEM",
+      "shares": 2,
+      "price": 57.62,
+      "total_value": 115.24,
+      "reasoning": "Emerging markets are under pressure today. I am deploying some cash to increase my exposure to VWO/EEM to maintain my global diversification, as the current dip offers a better entry point for the growth cycle component of my portfolio.",
+      "timestamp": "2026-12-10T15:46:16Z",
+      "market_outlook": "Cautious/Defensive. The broad sell-off in equities (SPY), gold (GLD), and emerging markets (EEM) suggests a period of heightened volatility or a shift in macro regime. The strength in Treasuries (TLT/IEF) indicates a growing demand for safety.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -2.31,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "VWO",
+      "shares": 5,
+      "price": 53.125,
+      "total_value": 265.62,
+      "reasoning": "Trimming a portion of VWO to manage risk and prevent over-concentration in a single emerging market basket while I rebalance into other asset classes.",
+      "timestamp": "2026-12-10T15:46:16Z",
+      "market_outlook": "Cautious/Defensive. The broad sell-off in equities (SPY), gold (GLD), and emerging markets (EEM) suggests a period of heightened volatility or a shift in macro regime. The strength in Treasuries (TLT/IEF) indicates a growing demand for safety.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.92,
+        "trigger_news": null
+      }
     }
   ]
 }
