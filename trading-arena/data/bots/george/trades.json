@@ -1799,6 +1799,42 @@
         "ticker_chg_pct": -2.1,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "AAPL",
+      "shares": 3,
+      "price": 341.77,
+      "total_value": 1025.31,
+      "reasoning": "AAPL is a laggard in a broad tech sell-off. I am cutting this dead weight to consolidate capital into systemic hedges.",
+      "timestamp": "2026-12-10T20:39:54Z",
+      "market_outlook": "Bearish/Risk-Off",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -3.02,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 15,
+      "price": 81.395,
+      "total_value": 1220.92,
+      "reasoning": "The equity markets (SPY, QQQ, NVDA) are seeing a violent de-risking event. As volatility spikes, the flight to quality in long-duration Treasuries is the reflexive play. I am increasing my bond exposure to capture the yield-driven pivot.",
+      "timestamp": "2026-12-10T20:39:54Z",
+      "market_outlook": "Bearish/Risk-Off",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.41,
+        "trigger_news": null
+      }
     }
   ]
 }

@@ -1,75 +1,96 @@
 {
-  "cash": 1907.38,
-  "total_value": 8889.31,
+  "cash": 2489.91,
+  "total_value": 8891.06,
   "positions": {
     "HPQ": {
       "shares": 15,
       "avg_cost": 29.36,
-      "current_price": 29.365
+      "current_price": 29.615
     },
     "CMCSA": {
       "shares": 20,
       "avg_cost": 24.629,
-      "current_price": 26.345
+      "current_price": 26.2799
     },
     "DIS": {
       "shares": 1,
       "avg_cost": 119.78,
-      "current_price": 133.04
+      "current_price": 132.785
     },
     "PYPL": {
       "shares": 5,
       "avg_cost": 55.01,
-      "current_price": 54.1
-    },
-    "BBWI": {
-      "shares": 15,
-      "avg_cost": 17.84,
-      "current_price": 15.98
-    },
-    "SBUX": {
-      "shares": 15,
-      "avg_cost": 111.23,
-      "current_price": 104.6275
+      "current_price": 54.61
     },
     "INTC": {
       "shares": 55,
-      "current_price": 54.26,
+      "current_price": 54.28,
       "avg_cost": 59.0488
     },
     "GM": {
       "shares": 10,
       "avg_cost": 84.5601,
-      "current_price": 81.76
+      "current_price": 81.55
+    },
+    "VFC": {
+      "shares": 30,
+      "avg_cost": 17.925,
+      "current_price": 17.925
+    },
+    "NKE": {
+      "shares": 20,
+      "avg_cost": 34.3419,
+      "current_price": 34.3419
     }
   },
-  "total_return_pct": -11.11,
+  "total_return_pct": -11.09,
   "total_return_usd": 0.0,
-  "today_pnl": -199.06,
-  "today_pnl_pct": -2.19,
-  "total_trades": 101,
+  "today_pnl": -197.31,
+  "today_pnl_pct": -2.17,
+  "total_trades": 105,
   "today_start_value": 9088.37,
   "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T19:51:09Z",
+  "last_action": "Volatile and blood in the streets. The market is punishing legacy brands, which is exactly when the real money is made. We are looking for the wreckage that can be salvaged through aggressive manageme",
+  "last_updated": "2026-12-10T20:45:32Z",
   "last_session": {
-    "at": "2026-12-10T19:51:09Z",
+    "at": "2026-12-10T20:45:32Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "INTC",
+        -5.73
+      ],
+      [
+        "BBWI",
+        -5.27
+      ],
+      [
+        "NOK",
+        -5.19
+      ],
+      [
+        "VFC",
+        -5.16
+      ],
+      [
+        "HPQ",
+        -4.77
+      ],
+      [
+        "PYPL",
+        -3.93
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The watchlist is showing significant weakness across the board\u2014INTC, VFC, and BBWI are all cratering. This is the environment I thrive in. I am trimming my underperforming consumer staples and retail positions to pivot into high-conviction 'broken' companies like VFC and NKE. We aren't looking for growth; we are looking for value that can be extracted through corporate surgery.",
+    "outlook": "Volatile and blood in the streets. The market is punishing legacy brands, which is exactly when the real money is made. We are looking for the wreckage that can be salvaged through aggressive management changes.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T17:47:59Z",
-      "value": 9540.38
-    },
     {
       "timestamp": "2026-07-17T19:23:40Z",
       "value": 9474.78
@@ -2065,6 +2086,10 @@
     {
       "timestamp": "2026-12-10T19:51:09Z",
       "value": 8889.31
+    },
+    {
+      "timestamp": "2026-12-10T20:45:32Z",
+      "value": 8891.06
     }
   ]
 }

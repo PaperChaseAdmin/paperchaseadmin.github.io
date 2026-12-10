@@ -1,55 +1,71 @@
 {
-  "cash": 520.6,
-  "total_value": 9303.5,
+  "cash": 324.99,
+  "total_value": 9285.4,
   "positions": {
     "UUP": {
       "shares": 70,
-      "current_price": 30.224,
+      "current_price": 30.2357,
       "avg_cost": 29.3204
     },
     "GLD": {
       "shares": 13,
-      "current_price": 339.56,
+      "current_price": 338.62,
       "avg_cost": 336.2654
     },
     "TLT": {
-      "shares": 15,
-      "avg_cost": 80.9201,
-      "current_price": 81.43
-    },
-    "AAPL": {
-      "shares": 3,
-      "avg_cost": 344.91,
-      "current_price": 343.8301
+      "shares": 30,
+      "current_price": 81.395,
+      "avg_cost": 81.1575
     }
   },
-  "total_return_pct": -6.97,
+  "total_return_pct": -7.15,
   "total_return_usd": 0.0,
-  "today_pnl": -79.16,
-  "today_pnl_pct": -0.84,
-  "total_trades": 100,
+  "today_pnl": -97.26,
+  "today_pnl_pct": -1.04,
+  "total_trades": 102,
   "today_start_value": 9382.66,
   "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T19:44:34Z",
+  "last_action": "Bearish/Risk-Off",
+  "last_updated": "2026-12-10T20:39:54Z",
   "last_session": {
-    "at": "2026-12-10T19:44:34Z",
+    "at": "2026-12-10T20:39:54Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NVDA",
+        -4.62
+      ],
+      [
+        "GLD",
+        -4.0
+      ],
+      [
+        "EEM",
+        -3.07
+      ],
+      [
+        "AMZN",
+        -3.06
+      ],
+      [
+        "QQQ",
+        -2.87
+      ],
+      [
+        "SPY",
+        -2.72
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "We are witnessing a classic liquidity withdrawal. The heavy selling in NVDA, AMZN, and the broader QQQ/SPY suggests a breakdown in the growth narrative. When the tech giants bleed, the reflexivity works in reverse: fear drives selling, which drives more fear. I am pivoting heavily into the 'safety' triad: USD (UUP), Treasuries (TLT), and preparing to reload on Gold once the initial GLD dip stabilizes. I am exiting weak equity positions to fund these macro hedges.",
+    "outlook": "Bearish/Risk-Off",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T17:47:31Z",
-      "value": 9846.92
-    },
     {
       "timestamp": "2026-07-17T19:23:10Z",
       "value": 9826.05
@@ -2045,6 +2061,10 @@
     {
       "timestamp": "2026-12-10T19:44:34Z",
       "value": 9303.5
+    },
+    {
+      "timestamp": "2026-12-10T20:39:54Z",
+      "value": 9285.4
     }
   ]
 }
