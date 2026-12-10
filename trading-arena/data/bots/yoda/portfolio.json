@@ -1,60 +1,81 @@
 {
   "cash": 518.82,
-  "total_value": 9378.83,
+  "total_value": 9356.56,
   "positions": {
     "VTI": {
       "shares": 8,
       "avg_cost": 368.75,
-      "current_price": 351.03
+      "current_price": 350.27
     },
     "QQQ": {
       "shares": 4,
-      "current_price": 640.79,
+      "current_price": 638.8,
       "avg_cost": 705.1063
     },
     "SPY": {
       "shares": 4,
       "avg_cost": 750.52,
-      "current_price": 710.82
+      "current_price": 708.94
     },
     "VXUS": {
       "shares": 6,
-      "current_price": 78.825,
+      "current_price": 78.7,
       "avg_cost": 85.9021
     },
     "SCHD": {
       "shares": 5,
-      "current_price": 34.475,
+      "current_price": 34.485,
       "avg_cost": 35.0126
     }
   },
-  "total_return_pct": -6.21,
+  "total_return_pct": -6.43,
   "total_return_usd": 0.0,
-  "today_pnl": -116.39,
-  "today_pnl_pct": -1.23,
+  "today_pnl": -138.66,
+  "today_pnl_pct": -1.46,
   "total_trades": 10,
   "today_start_value": 9495.22,
   "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T17:06:03Z",
+  "last_action": "Turbulent, the waters are. Fear, I sense in others. But patience, the Jedi must have.",
+  "last_updated": "2026-12-10T18:02:08Z",
   "last_session": {
-    "at": "2026-12-10T17:06:03Z",
+    "at": "2026-12-10T18:02:08Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GLD",
+        -3.24
+      ],
+      [
+        "VXUS",
+        -2.48
+      ],
+      [
+        "VEA",
+        -2.46
+      ],
+      [
+        "VWO",
+        -2.34
+      ],
+      [
+        "QQQ",
+        -2.28
+      ],
+      [
+        "SPY",
+        -2.19
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "ai_analysis": "Falling, the indices are. SPY and QQQ, down they have gone. Panic, do not! To the broad market, return we must. Undervalued, these ETFs become. Buy the dip, we shall.",
+    "outlook": "Turbulent, the waters are. Fear, I sense in others. But patience, the Jedi must have.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T14:55:16Z",
-      "value": 9926.08
-    },
     {
       "timestamp": "2026-07-17T15:44:29Z",
       "value": 9911.14
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-10T17:06:03Z",
       "value": 9378.83
+    },
+    {
+      "timestamp": "2026-12-10T18:02:08Z",
+      "value": 9356.56
     }
   ]
 }
