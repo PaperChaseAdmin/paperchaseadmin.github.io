@@ -1,100 +1,121 @@
 {
   "cash": 559.2,
-  "total_value": 9990.87,
+  "total_value": 9914.21,
   "positions": {
     "XLB": {
       "shares": 18,
-      "current_price": 51.16,
+      "current_price": 50.335,
       "avg_cost": 52.5513
     },
     "TLT": {
       "shares": 13,
-      "current_price": 81.1,
+      "current_price": 81.39,
       "avg_cost": 82.3505
     },
     "XLI": {
       "shares": 5,
       "avg_cost": 185.43,
-      "current_price": 166.47
+      "current_price": 164.39
     },
     "GLD": {
       "shares": 3,
-      "current_price": 346.61,
+      "current_price": 342.31,
       "avg_cost": 363.53
     },
     "XLU": {
       "shares": 10,
       "avg_cost": 42.4805,
-      "current_price": 43.44
+      "current_price": 43.3311
     },
     "XLC": {
       "shares": 8,
       "avg_cost": 114.17,
-      "current_price": 110.795
+      "current_price": 110.35
     },
     "XLRE": {
       "shares": 15,
-      "current_price": 44.06,
+      "current_price": 43.77,
       "avg_cost": 42.824
     },
     "XLK": {
       "shares": 7,
-      "current_price": 159.86,
+      "current_price": 157.76,
       "avg_cost": 175.9362
     },
     "XLE": {
       "shares": 17,
-      "current_price": 62.675,
+      "current_price": 61.96,
       "avg_cost": 68.2094
     },
     "XLF": {
       "shares": 3,
       "avg_cost": 54.915,
-      "current_price": 55.695
+      "current_price": 55.33
     },
     "AAPL": {
       "shares": 2,
-      "current_price": 348.855,
+      "current_price": 347.5,
       "avg_cost": 352.75
     },
     "XLY": {
       "shares": 4,
       "avg_cost": 119.735,
-      "current_price": 115.69
+      "current_price": 115.15
     },
     "XLP": {
       "shares": 1,
       "avg_cost": 91.55,
-      "current_price": 90.6
+      "current_price": 90.1425
     }
   },
-  "total_return_pct": -0.09,
+  "total_return_pct": -0.86,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
+  "today_pnl": -76.66,
+  "today_pnl_pct": -0.77,
   "total_trades": 62,
   "today_start_value": 9990.87,
   "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T14:58:36Z",
+  "last_action": "The universe is in chaos; equities are retreating across all sectors, creating a heavy tilt toward volatility.",
+  "last_updated": "2026-12-10T16:04:13Z",
   "last_session": {
-    "at": "2026-12-10T14:58:36Z",
+    "at": "2026-12-10T16:04:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GLD",
+        -2.94
+      ],
+      [
+        "XLB",
+        -2.79
+      ],
+      [
+        "XLI",
+        -2.47
+      ],
+      [
+        "XLK",
+        -1.88
+      ],
+      [
+        "QQQ",
+        -1.57
+      ],
+      [
+        "SPY",
+        -1.56
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "ai_analysis": "The current portfolio is a mess of imbalance. While some sectors like XLU and XLRE show resilience, others like XLB and XLE are collapsing. I am deploying cash to initiate positions in XLV and XLP to ensure every sector is represented, while strengthening my bond position with TLT to offset the equity decay. Perfection requires presence in all realms.",
+    "outlook": "The universe is in chaos; equities are retreating across all sectors, creating a heavy tilt toward volatility.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T14:09:33Z",
-      "value": 10029.06
-    },
     {
       "timestamp": "2026-07-17T14:44:51Z",
       "value": 10029.06
@@ -2090,6 +2111,10 @@
     {
       "timestamp": "2026-12-10T14:58:36Z",
       "value": 9990.87
+    },
+    {
+      "timestamp": "2026-12-10T16:04:13Z",
+      "value": 9914.21
     }
   ]
 }
