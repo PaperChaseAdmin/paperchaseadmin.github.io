@@ -1,90 +1,106 @@
 {
-  "cash": 1031.56,
-  "total_value": 10083.51,
+  "cash": 1063.29,
+  "total_value": 10070.19,
   "positions": {
     "MA": {
       "shares": 4,
-      "current_price": 665.32,
+      "current_price": 666.52,
       "avg_cost": 539.4013
-    },
-    "MET": {
-      "shares": 1,
-      "avg_cost": 90.02,
-      "current_price": 94.615
     },
     "PGR": {
       "shares": 5,
       "avg_cost": 209.88,
-      "current_price": 228.985
+      "current_price": 228.09
     },
     "V": {
       "shares": 2,
       "avg_cost": 366.48,
-      "current_price": 431.27
+      "current_price": 431.72
     },
     "BRK-B": {
       "shares": 1,
       "avg_cost": 517.34,
-      "current_price": 564.2199
+      "current_price": 562.0501
     },
     "TRV": {
       "shares": 1,
       "avg_cost": 380.16,
-      "current_price": 396.33
+      "current_price": 394.32
     },
     "AXP": {
       "shares": 1,
       "avg_cost": 306.4804,
-      "current_price": 305.54
-    },
-    "PRU": {
-      "shares": 5,
-      "avg_cost": 115.965,
-      "current_price": 111.8959
+      "current_price": 305.21
     },
     "MS": {
       "shares": 1,
       "avg_cost": 188.93,
-      "current_price": 164.14
+      "current_price": 163.89
     },
     "AAPL": {
       "shares": 6,
-      "current_price": 344.91,
+      "current_price": 344.19,
       "avg_cost": 351.5617
     },
     "BAC": {
       "shares": 5,
       "avg_cost": 46.0,
-      "current_price": 45.885
+      "current_price": 45.568
+    },
+    "WFC": {
+      "shares": 8,
+      "avg_cost": 77.31,
+      "current_price": 77.31
     }
   },
-  "total_return_pct": 0.84,
+  "total_return_pct": 0.7,
   "total_return_usd": 0.0,
-  "today_pnl": -87.73,
-  "today_pnl_pct": -0.86,
-  "total_trades": 41,
+  "today_pnl": -101.05,
+  "today_pnl_pct": -0.99,
+  "total_trades": 44,
   "today_start_value": 10171.24,
   "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T16:55:15Z",
+  "last_action": "Bearish short-term sentiment across the financial sector, but fundamentally sound. The broad selling in banks is a temporary dislocation, not a structural failure.",
+  "last_updated": "2026-12-10T17:53:16Z",
   "last_session": {
-    "at": "2026-12-10T16:55:15Z",
+    "at": "2026-12-10T17:53:16Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "PRU",
+        -5.41
+      ],
+      [
+        "MET",
+        -5.32
+      ],
+      [
+        "TRV",
+        -2.92
+      ],
+      [
+        "MS",
+        -2.7
+      ],
+      [
+        "WFC",
+        -2.6
+      ],
+      [
+        "JPM",
+        -2.23
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The entire financial sector is in the red today, with insurance and large-cap banks leading the decline. This is exactly when a disciplined banker strikes. I am trimming my underperforming insurance holdings (PRU, MET) to capitalize on the dip in premier banking institutions like JPM and GS. We are buying strength and stability amidst the noise.",
+    "outlook": "Bearish short-term sentiment across the financial sector, but fundamentally sound. The broad selling in banks is a temporary dislocation, not a structural failure.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T14:51:11Z",
-      "value": 10116.16
-    },
     {
       "timestamp": "2026-07-17T15:38:29Z",
       "value": 10115.64
@@ -2080,6 +2096,10 @@
     {
       "timestamp": "2026-12-10T16:55:15Z",
       "value": 10083.51
+    },
+    {
+      "timestamp": "2026-12-10T17:53:16Z",
+      "value": 10070.19
     }
   ]
 }
