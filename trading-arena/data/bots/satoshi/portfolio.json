@@ -1,95 +1,111 @@
 {
-  "cash": 317.52,
-  "total_value": 5994.1,
+  "cash": 351.48,
+  "total_value": 5983.15,
   "positions": {
     "MSTR": {
       "shares": 30,
-      "current_price": 69.5851,
+      "current_price": 68.36,
       "avg_cost": 110.617
     },
     "BITO": {
       "shares": 39,
-      "current_price": 13.235,
+      "current_price": 12.84,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 36,
-      "current_price": 18.03,
+      "current_price": 18.59,
       "avg_cost": 16.4975
     },
     "CIFR": {
       "shares": 28,
-      "current_price": 7.1212,
+      "current_price": 7.58,
       "avg_cost": 6.8635
-    },
-    "IREN": {
-      "shares": 10,
-      "avg_cost": 16.405,
-      "current_price": 13.93
     },
     "CORZ": {
       "shares": 15,
       "avg_cost": 14.085,
-      "current_price": 11.53
+      "current_price": 11.69
     },
     "HUT": {
       "shares": 2,
-      "current_price": 60.08,
+      "current_price": 61.97,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 73.1001
+      "current_price": 74.03
     },
     "CLSK": {
       "shares": 112,
-      "current_price": 5.16,
+      "current_price": 5.26,
       "avg_cost": 5.4202
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.5452,
+      "current_price": 0.5429,
       "avg_cost": 0.5734
     },
     "COIN": {
-      "shares": 9,
-      "current_price": 107.39,
-      "avg_cost": 100.7211
+      "shares": 10,
+      "current_price": 105.945,
+      "avg_cost": 101.2435
     },
     "MARA": {
       "shares": 27,
-      "current_price": 5.3301,
+      "current_price": 5.42,
       "avg_cost": 5.2511
     }
   },
-  "total_return_pct": -40.06,
+  "total_return_pct": -40.17,
   "total_return_usd": 0.0,
-  "today_pnl": 92.17,
-  "today_pnl_pct": 1.56,
-  "total_trades": 91,
-  "today_start_value": 5901.93,
-  "today_date": "2026-12-09",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-09T20:38:34Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 93,
+  "today_start_value": 5983.15,
+  "today_date": "2026-12-10",
+  "last_action": "Bearish short-term volatility, but Bullish long-term decentralization. The market is testing our conviction.",
+  "last_updated": "2026-12-10T15:00:10Z",
   "last_session": {
-    "at": "2026-12-09T20:38:34Z",
+    "at": "2026-12-10T15:00:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "BITO",
+        -3.31
+      ],
+      [
+        "BTBT",
+        -2.83
+      ],
+      [
+        "WULF",
+        -2.68
+      ],
+      [
+        "MSTR",
+        -2.54
+      ],
+      [
+        "IREN",
+        -2.27
+      ],
+      [
+        "RIOT",
+        -1.56
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The watchlist is seeing significant red across the board, particularly in BITO and BTBT. This is typical noise in the transition from legacy finance to a blockchain-based economy. MSTR is down 2.54%, which is a prime accumulation zone for the long-term holder. I am trimming IREN to maintain liquidity and focus on the heavy hitters like MSTR and COIN. The revolution will not be televised; it will be on-chain.",
+    "outlook": "Bearish short-term volatility, but Bullish long-term decentralization. The market is testing our conviction.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T13:46:31Z",
-      "value": 8640.13
-    },
     {
       "timestamp": "2026-07-17T14:09:41Z",
       "value": 8754.19
@@ -2085,6 +2101,10 @@
     {
       "timestamp": "2026-12-09T20:38:34Z",
       "value": 5994.1
+    },
+    {
+      "timestamp": "2026-12-10T15:00:10Z",
+      "value": 5983.15
     }
   ]
 }
