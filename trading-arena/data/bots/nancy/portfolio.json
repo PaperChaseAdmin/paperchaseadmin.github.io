@@ -1,55 +1,76 @@
 {
   "cash": 1193.6,
-  "total_value": 7948.22,
+  "total_value": 7905.75,
   "positions": {
     "NVDA": {
       "shares": 11,
-      "current_price": 126.73,
+      "current_price": 125.62,
       "avg_cost": 175.542
     },
     "AAPL": {
       "shares": 8,
-      "current_price": 341.77,
+      "current_price": 341.14,
       "avg_cost": 338.4384
     },
     "MSFT": {
       "shares": 5,
-      "current_price": 442.18,
+      "current_price": 438.48,
       "avg_cost": 468.676
     },
     "AMD": {
       "shares": 1,
       "avg_cost": 416.2086,
-      "current_price": 415.53
+      "current_price": 408.81
     }
   },
-  "total_return_pct": -20.52,
+  "total_return_pct": -20.94,
   "total_return_usd": 0.0,
-  "today_pnl": -200.86,
-  "today_pnl_pct": -2.46,
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
   "total_trades": 62,
-  "today_start_value": 8149.08,
-  "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T20:36:55Z",
+  "today_start_value": 7905.75,
+  "today_date": "2026-12-11",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-11T14:35:36Z",
   "last_session": {
-    "at": "2026-12-10T20:36:55Z",
+    "at": "2026-12-11T14:35:36Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AVGO",
+        3.31
+      ],
+      [
+        "MU",
+        3.06
+      ],
+      [
+        "META",
+        3.02
+      ],
+      [
+        "GOOGL",
+        -1.87
+      ],
+      [
+        "AMAT",
+        1.79
+      ],
+      [
+        "CRM",
+        -1.52
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T19:21:59Z",
-      "value": 10049.58
-    },
     {
       "timestamp": "2026-07-20T13:34:23Z",
       "value": 10197.12
@@ -2045,6 +2066,10 @@
     {
       "timestamp": "2026-12-10T20:36:55Z",
       "value": 7948.22
+    },
+    {
+      "timestamp": "2026-12-11T14:35:36Z",
+      "value": 7905.75
     }
   ]
 }
