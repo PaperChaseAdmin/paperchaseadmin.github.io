@@ -1,75 +1,96 @@
 {
-  "cash": 1835.47,
-  "total_value": 8108.53,
+  "cash": 1482.45,
+  "total_value": 8107.04,
   "positions": {
     "TSLA": {
       "shares": 7,
       "avg_cost": 402.185,
-      "current_price": 346.62
+      "current_price": 348.14
     },
     "CRSP": {
       "shares": 14,
-      "current_price": 44.61,
+      "current_price": 44.975,
       "avg_cost": 53.8428
-    },
-    "PLTR": {
-      "shares": 5,
-      "current_price": 181.19,
-      "avg_cost": 173.785
     },
     "BEAM": {
       "shares": 20,
       "avg_cost": 26.39,
-      "current_price": 27.884
+      "current_price": 27.71
     },
     "RXRX": {
-      "shares": 77,
-      "current_price": 2.875,
-      "avg_cost": 3.4676
+      "shares": 177,
+      "current_price": 2.87,
+      "avg_cost": 3.13
     },
     "NTLA": {
       "shares": 35,
-      "current_price": 10.075,
+      "current_price": 10.09,
       "avg_cost": 10.2033
     },
     "RKLB": {
       "shares": 12,
-      "current_price": 56.75,
+      "current_price": 56.92,
       "avg_cost": 45.0217
     },
     "COIN": {
       "shares": 5,
       "avg_cost": 97.08,
       "current_price": 100.7101
+    },
+    "AFRM": {
+      "shares": 15,
+      "avg_cost": 63.735,
+      "current_price": 63.735
     }
   },
-  "total_return_pct": -18.91,
+  "total_return_pct": -18.93,
   "total_return_usd": 0.0,
-  "today_pnl": -195.51,
-  "today_pnl_pct": -2.35,
-  "total_trades": 51,
-  "today_start_value": 8304.04,
-  "today_date": "2026-12-10",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-10T20:38:08Z",
+  "today_pnl": 0.01,
+  "today_pnl_pct": 0.0,
+  "total_trades": 54,
+  "today_start_value": 8107.03,
+  "today_date": "2026-12-11",
+  "last_action": "Bullish on innovation, Bearish on macro-noise.",
+  "last_updated": "2026-12-11T14:37:09Z",
   "last_session": {
-    "at": "2026-12-10T20:38:08Z",
+    "at": "2026-12-11T14:37:09Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AFRM",
+        3.16
+      ],
+      [
+        "PATH",
+        -1.99
+      ],
+      [
+        "PLTR",
+        -1.95
+      ],
+      [
+        "HOOD",
+        -1.6
+      ],
+      [
+        "TWLO",
+        -1.24
+      ],
+      [
+        "RXRX",
+        1.23
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is currently distracted by volatility, but I see only opportunity. While others panic over minor pullbacks, I am looking at the structural shifts in genomics, autonomous systems, and decentralized finance. My portfolio is being repositioned to overweight the most disruptive players in the AI-bio and energy-transition sectors. We are buying the future while others are stuck in the present.",
+    "outlook": "Bullish on innovation, Bearish on macro-noise.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-17T19:22:02Z",
-      "value": 8264.75
-    },
     {
       "timestamp": "2026-07-20T13:34:32Z",
       "value": 8314.53
@@ -2065,6 +2086,10 @@
     {
       "timestamp": "2026-12-10T20:38:08Z",
       "value": 8108.53
+    },
+    {
+      "timestamp": "2026-12-11T14:37:09Z",
+      "value": 8107.04
     }
   ]
 }
