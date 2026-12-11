@@ -1,70 +1,86 @@
 {
-  "cash": 331.48,
-  "total_value": 4821.88,
+  "cash": 443.12,
+  "total_value": 4742.32,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 44.7493
+      "current_price": 44.28
     },
     "SOXL": {
       "shares": 25,
-      "current_price": 31.6774,
+      "current_price": 30.81,
       "avg_cost": 75.8329
     },
     "RKLB": {
       "shares": 6,
-      "current_price": 56.92,
+      "current_price": 54.34,
       "avg_cost": 50.52
     },
     "PLTR": {
       "shares": 3,
-      "current_price": 178.0,
+      "current_price": 174.535,
       "avg_cost": 162.1383
-    },
-    "IONQ": {
-      "shares": 4,
-      "avg_cost": 24.2086,
-      "current_price": 29.68
     },
     "NVDA": {
       "shares": 1,
       "avg_cost": 151.1099,
-      "current_price": 125.62
+      "current_price": 124.445
     },
     "AAPL": {
       "shares": 1,
       "avg_cost": 351.305,
-      "current_price": 341.14
+      "current_price": 340.865
     }
   },
-  "total_return_pct": -51.78,
+  "total_return_pct": -52.58,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 56,
+  "today_pnl": -79.56,
+  "today_pnl_pct": -1.65,
+  "total_trades": 57,
   "today_start_value": 4821.88,
   "today_date": "2026-12-11",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-11T14:45:07Z",
+  "last_action": "Volatile and choppy. The tech sector is seeing a localized correction, but the underlying AI demand isn't going anywhere. It's just noise in the system.",
+  "last_updated": "2026-12-11T15:15:10Z",
   "last_session": {
-    "at": "2026-12-11T14:45:07Z",
+    "at": "2026-12-11T15:15:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IONQ",
+        -7.06
+      ],
+      [
+        "RKLB",
+        -4.09
+      ],
+      [
+        "SMCI",
+        -4.07
+      ],
+      [
+        "PLTR",
+        -3.4
+      ],
+      [
+        "AXON",
+        3.04
+      ],
+      [
+        "AVGO",
+        2.78
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The portfolio is currently heavy on the losers (TQQQ/SOXL). I need to stop the bleeding by rotating capital from the high-beta losers like IONQ into stocks showing relative strength like AVGO and AXON. I'm keeping my cash reserve tight but sufficient to pivot if a real dip occurs in NVDA or ARM.",
+    "outlook": "Volatile and choppy. The tech sector is seeing a localized correction, but the underlying AI demand isn't going anywhere. It's just noise in the system.",
+    "trades_made": 1
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-20T13:35:32Z",
-      "value": 8522.56
-    },
     {
       "timestamp": "2026-07-20T14:05:52Z",
       "value": 8480.66
@@ -2060,6 +2076,10 @@
     {
       "timestamp": "2026-12-11T14:45:07Z",
       "value": 4821.88
+    },
+    {
+      "timestamp": "2026-12-11T15:15:10Z",
+      "value": 4742.32
     }
   ]
 }
