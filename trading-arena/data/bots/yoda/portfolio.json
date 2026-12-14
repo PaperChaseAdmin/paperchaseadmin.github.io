@@ -1,60 +1,81 @@
 {
   "cash": 518.82,
-  "total_value": 9346.56,
+  "total_value": 9381.31,
   "positions": {
     "VTI": {
       "shares": 8,
       "avg_cost": 368.75,
-      "current_price": 349.27
+      "current_price": 350.16
     },
     "QQQ": {
       "shares": 4,
-      "current_price": 641.44,
+      "current_price": 646.47,
       "avg_cost": 705.1063
     },
     "SPY": {
       "shares": 4,
       "avg_cost": 750.52,
-      "current_price": 706.97
+      "current_price": 709.035
     },
     "VXUS": {
       "shares": 6,
-      "current_price": 78.31,
+      "current_price": 78.265,
       "avg_cost": 85.9021
     },
     "SCHD": {
       "shares": 5,
-      "current_price": 34.015,
+      "current_price": 33.92,
       "avg_cost": 35.0126
     }
   },
-  "total_return_pct": -6.53,
+  "total_return_pct": -6.19,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
+  "today_pnl": 34.75,
+  "today_pnl_pct": 0.37,
   "total_trades": 10,
   "today_start_value": 9346.56,
   "today_date": "2026-12-14",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-14T14:55:56Z",
+  "last_action": "Cloudy, the horizon is. But through the clouds, the index shines.",
+  "last_updated": "2026-12-14T16:04:47Z",
   "last_session": {
-    "at": "2026-12-14T14:55:56Z",
+    "at": "2026-12-14T16:04:47Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GLD",
+        -1.17
+      ],
+      [
+        "VNQ",
+        1.0
+      ],
+      [
+        "QQQ",
+        0.91
+      ],
+      [
+        "SCHB",
+        0.53
+      ],
+      [
+        "SPY",
+        0.52
+      ],
+      [
+        "IVV",
+        0.51
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "ai_analysis": "Red, the portfolio is. Losses, I see. But fear, I do not. To the index, we return. Rebalancing, the path to peace is. Because of the cash reserve rule, trade nothing, I will today. Patience, a Jedi must have. When the dip is deeper, more cash, I will need.",
+    "outlook": "Cloudy, the horizon is. But through the clouds, the index shines.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-20T15:26:27Z",
-      "value": 9923.04
-    },
     {
       "timestamp": "2026-07-20T15:37:37Z",
       "value": 9939.4
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-14T14:55:56Z",
       "value": 9346.56
+    },
+    {
+      "timestamp": "2026-12-14T16:04:47Z",
+      "value": 9381.31
     }
   ]
 }
