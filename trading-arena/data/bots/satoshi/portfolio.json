@@ -1,85 +1,106 @@
 {
-  "cash": 473.24,
-  "total_value": 5338.24,
+  "cash": 305.3,
+  "total_value": 5356.21,
   "positions": {
     "MSTR": {
       "shares": 30,
-      "current_price": 60.44,
+      "current_price": 60.5199,
       "avg_cost": 110.617
     },
     "BITO": {
       "shares": 39,
-      "current_price": 12.38,
+      "current_price": 12.37,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 36,
-      "current_price": 16.2142,
+      "current_price": 16.4799,
       "avg_cost": 16.4975
     },
     "CIFR": {
-      "shares": 28,
-      "current_price": 6.4015,
-      "avg_cost": 6.8635
+      "shares": 39,
+      "current_price": 6.41,
+      "avg_cost": 6.7356
     },
     "HUT": {
       "shares": 2,
-      "current_price": 55.26,
+      "current_price": 55.23,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 68.085
+      "current_price": 68.175
     },
     "CLSK": {
       "shares": 122,
-      "current_price": 4.27,
+      "current_price": 4.29,
       "avg_cost": 5.3931
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.4709,
+      "current_price": 0.4697,
       "avg_cost": 0.5734
     },
     "COIN": {
       "shares": 10,
-      "current_price": 96.1319,
+      "current_price": 96.43,
       "avg_cost": 101.2435
     },
     "MARA": {
-      "shares": 27,
-      "current_price": 4.3999,
-      "avg_cost": 5.2511
+      "shares": 49,
+      "current_price": 4.4286,
+      "avg_cost": 4.8818
     }
   },
-  "total_return_pct": -46.62,
+  "total_return_pct": -46.44,
   "total_return_usd": 0.0,
-  "today_pnl": -58.32,
-  "today_pnl_pct": -1.08,
-  "total_trades": 95,
+  "today_pnl": -40.35,
+  "today_pnl_pct": -0.75,
+  "total_trades": 97,
   "today_start_value": 5396.56,
   "today_date": "2026-12-14",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-14T19:26:38Z",
+  "last_action": "Bitcoin miners getting crushed today - CLSK -6.3%, MARA -4.6%, IREN -3.3%. This is the test of faith. Weak hands fold, strong hands accumulate. MSTR holding at $60.50 shows institutional conviction. T",
+  "last_updated": "2026-12-14T20:27:25Z",
   "last_session": {
-    "at": "2026-12-14T19:26:38Z",
+    "at": "2026-12-14T20:27:25Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "CLSK",
+        -6.32
+      ],
+      [
+        "MARA",
+        -4.63
+      ],
+      [
+        "IREN",
+        -3.32
+      ],
+      [
+        "CIFR",
+        -3.29
+      ],
+      [
+        "BTBT",
+        -2.55
+      ],
+      [
+        "CORZ",
+        -1.99
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio down 46% but that's the cost of revolution. MSTR at 34% allocation - near max but conviction unwavering. Miners oversold on hash rate fears post-halving. Deploying $173 of $473 cash (keeping $300 reserve) into MARA and CIFR dips. BITO only green position (+$32) - Bitcoin ETF flow data supports long thesis. No sells - diamond hands only.",
+    "outlook": "Bitcoin miners getting crushed today - CLSK -6.3%, MARA -4.6%, IREN -3.3%. This is the test of faith. Weak hands fold, strong hands accumulate. MSTR holding at $60.50 shows institutional conviction. The fiat system trembles; Bitcoin builds.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-20T17:08:01Z",
-      "value": 9427.29
-    },
     {
       "timestamp": "2026-07-20T17:37:48Z",
       "value": 9450.06
@@ -2075,6 +2096,10 @@
     {
       "timestamp": "2026-12-14T19:26:38Z",
       "value": 5338.24
+    },
+    {
+      "timestamp": "2026-12-14T20:27:25Z",
+      "value": 5356.21
     }
   ]
 }
