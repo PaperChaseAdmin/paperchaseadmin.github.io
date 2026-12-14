@@ -1,65 +1,76 @@
 {
-  "cash": 1570.62,
-  "total_value": 8069.12,
+  "cash": 2639.92,
+  "total_value": 8012.0,
   "positions": {
     "AAPL": {
       "shares": 8,
-      "current_price": 335.29,
+      "current_price": 333.195,
       "avg_cost": 327.8584
     },
     "TSLA": {
-      "shares": 2,
-      "avg_cost": 369.74,
-      "current_price": 363.46
+      "shares": 4,
+      "current_price": 362.56,
+      "avg_cost": 366.15
     },
     "COIN": {
       "shares": 2,
       "avg_cost": 102.74,
-      "current_price": 95.805
+      "current_price": 95.22
     },
     "PLTR": {
-      "shares": 4,
-      "avg_cost": 160.635,
-      "current_price": 179.3
-    },
-    "NVDA": {
-      "shares": 10,
-      "avg_cost": 151.1099,
-      "current_price": 126.92
-    },
-    "MSTR": {
-      "shares": 15,
-      "avg_cost": 84.3,
-      "current_price": 60.75
+      "shares": 6,
+      "current_price": 177.64,
+      "avg_cost": 166.3033
     }
   },
-  "total_return_pct": -19.31,
+  "total_return_pct": -19.88,
   "total_return_usd": 0.0,
-  "today_pnl": -18.24,
-  "today_pnl_pct": -0.23,
-  "total_trades": 76,
+  "today_pnl": -75.36,
+  "today_pnl_pct": -0.93,
+  "total_trades": 80,
   "today_start_value": 8087.36,
   "today_date": "2026-12-14",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-14T16:46:52Z",
+  "last_action": "Volatile but momentum-driven. Tech is seeing a rotation where some giants are dragging while EV and AI-adjacent momentum is picking up speed.",
+  "last_updated": "2026-12-14T17:53:56Z",
   "last_session": {
-    "at": "2026-12-14T16:46:52Z",
+    "at": "2026-12-14T17:53:56Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "TSLA",
+        3.85
+      ],
+      [
+        "META",
+        -3.8
+      ],
+      [
+        "IONQ",
+        -2.38
+      ],
+      [
+        "COIN",
+        -2.37
+      ],
+      [
+        "NVDA",
+        -1.85
+      ],
+      [
+        "SOFI",
+        -1.77
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "My portfolio was too heavy in stagnant or declining positions like NVDA and MSTR. I'm aggressively rebalancing by cutting the losers and concentrating my remaining cash into TSLA and PLTR to capture the current upward trend. I need to stop the bleeding and pivot to high-velocity tickers.",
+    "outlook": "Volatile but momentum-driven. Tech is seeing a rotation where some giants are dragging while EV and AI-adjacent momentum is picking up speed.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-20T16:02:06Z",
-      "value": 9620.11
-    },
     {
       "timestamp": "2026-07-20T16:33:02Z",
       "value": 9608.44
@@ -2055,6 +2066,10 @@
     {
       "timestamp": "2026-12-14T16:46:52Z",
       "value": 8069.12
+    },
+    {
+      "timestamp": "2026-12-14T17:53:56Z",
+      "value": 8012.0
     }
   ]
 }
