@@ -1,10 +1,10 @@
 {
-  "cash": 527.62,
-  "total_value": 9793.3,
+  "cash": 684.43,
+  "total_value": 9797.75,
   "positions": {
     "T": {
       "shares": 72,
-      "current_price": 22.3301,
+      "current_price": 22.355,
       "avg_cost": 21.0126
     },
     "VZ": {
@@ -15,91 +15,107 @@
     "KO": {
       "shares": 10,
       "avg_cost": 82.215,
-      "current_price": 93.32
+      "current_price": 93.3
     },
     "CVX": {
       "shares": 6,
-      "current_price": 193.89,
+      "current_price": 193.59,
       "avg_cost": 193.7867
     },
     "MO": {
       "shares": 6,
-      "current_price": 75.56,
+      "current_price": 75.52,
       "avg_cost": 70.4883
     },
     "ABBV": {
       "shares": 7,
       "avg_cost": 250.6,
-      "current_price": 282.64
+      "current_price": 282.72
     },
     "SCHD": {
       "shares": 21,
-      "current_price": 33.285,
+      "current_price": 33.326,
       "avg_cost": 33.97
     },
     "O": {
       "shares": 8,
-      "current_price": 59.185,
+      "current_price": 59.155,
       "avg_cost": 57.985
     },
     "WPC": {
       "shares": 1,
       "avg_cost": 63.895,
-      "current_price": 65.7201
+      "current_price": 65.79
     },
     "ENB": {
       "shares": 5,
       "avg_cost": 46.6,
-      "current_price": 46.365
-    },
-    "IBM": {
-      "shares": 2,
-      "avg_cost": 231.9376,
-      "current_price": 263.71
+      "current_price": 46.315
     },
     "MAIN": {
-      "shares": 2,
-      "avg_cost": 56.95,
-      "current_price": 56.8888
+      "shares": 6,
+      "current_price": 56.88,
+      "avg_cost": 56.9033
     },
     "VYM": {
       "shares": 1,
       "avg_cost": 158.1771,
-      "current_price": 153.6
+      "current_price": 153.765
     },
     "OHI": {
-      "shares": 1,
-      "avg_cost": 48.105,
-      "current_price": 48.73
+      "shares": 4,
+      "current_price": 48.89,
+      "avg_cost": 48.6938
     }
   },
-  "total_return_pct": -2.07,
+  "total_return_pct": -2.02,
   "total_return_usd": 0.0,
-  "today_pnl": -76.3,
-  "today_pnl_pct": -0.77,
-  "total_trades": 71,
+  "today_pnl": -71.85,
+  "today_pnl_pct": -0.73,
+  "total_trades": 74,
   "today_start_value": 9869.6,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T16:10:18Z",
+  "last_action": "Neutral. The market is showing some volatility in the value and dividend sectors, but for a dividend investor, red days are just sales on income.",
+  "last_updated": "2026-12-15T16:46:37Z",
   "last_session": {
-    "at": "2026-12-15T16:10:18Z",
+    "at": "2026-12-15T16:46:37Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IBM",
+        -1.88
+      ],
+      [
+        "CVX",
+        -1.68
+      ],
+      [
+        "JNJ",
+        -1.51
+      ],
+      [
+        "ABBV",
+        -1.34
+      ],
+      [
+        "VZ",
+        -1.13
+      ],
+      [
+        "PM",
+        1.0
+      ]
+    ],
     "news_read": [],
-    "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "domain_extra": "VALUE CONTEXT: Fear&Greed=50 (Neutral) \u2014 Moderate sentiment \u2014 stick to fundamentals",
+    "ai_analysis": "I am actively rebalancing. I'm trimming my IBM position due to the downward momentum and rotating that capital into Philip Morris (PM) which is showing positive price action. I am also increasing my exposure to REITs and BDCs (OHI, MAIN) to bolster my monthly cash flow. I'm keeping a healthy cash reserve to ensure I can strike when the next dividend king goes on sale.",
+    "outlook": "Neutral. The market is showing some volatility in the value and dividend sectors, but for a dividend investor, red days are just sales on income.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-20T19:04:16Z",
-      "value": 9643.15
-    },
     {
       "timestamp": "2026-07-20T19:34:18Z",
       "value": 9631.95
@@ -2095,6 +2111,10 @@
     {
       "timestamp": "2026-12-15T16:10:18Z",
       "value": 9793.3
+    },
+    {
+      "timestamp": "2026-12-15T16:46:37Z",
+      "value": 9797.75
     }
   ]
 }
