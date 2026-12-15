@@ -1,55 +1,71 @@
 {
-  "cash": 589.68,
-  "total_value": 7725.87,
+  "cash": 3828.82,
+  "total_value": 7699.18,
   "positions": {
     "NVDA": {
-      "shares": 16,
-      "current_price": 122.155,
+      "shares": 11,
+      "current_price": 121.14,
       "avg_cost": 158.4304
-    },
-    "AAPL": {
-      "shares": 8,
-      "current_price": 329.85,
-      "avg_cost": 338.4384
     },
     "MSFT": {
       "shares": 5,
-      "current_price": 425.3801,
+      "current_price": 423.905,
       "avg_cost": 468.676
     },
     "AMD": {
       "shares": 1,
       "avg_cost": 416.2086,
-      "current_price": 416.01
+      "current_price": 418.295
     }
   },
-  "total_return_pct": -22.74,
+  "total_return_pct": -23.01,
   "total_return_usd": 0.0,
-  "today_pnl": -52.05,
-  "today_pnl_pct": -0.67,
-  "total_trades": 63,
+  "today_pnl": -78.74,
+  "today_pnl_pct": -1.01,
+  "total_trades": 65,
   "today_start_value": 7777.92,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T17:05:41Z",
+  "last_action": "Bullish on Semiconductors, Bearish on lagging Big Tech.",
+  "last_updated": "2026-12-15T17:36:29Z",
   "last_session": {
-    "at": "2026-12-15T17:05:41Z",
+    "at": "2026-12-15T17:36:29Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MU",
+        4.18
+      ],
+      [
+        "AMD",
+        2.44
+      ],
+      [
+        "NVDA",
+        -1.97
+      ],
+      [
+        "TSLA",
+        1.89
+      ],
+      [
+        "CRM",
+        -1.79
+      ],
+      [
+        "AVGO",
+        1.64
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is rotating. While NVDA and AAPL are seeing some selling pressure, the memory sector (MU) and networking (AVGO) are exploding. I'm sensing a massive legislative push for domestic chip manufacturing that will favor these specific players. I am aggressively pivoting my portfolio away from stagnant consumer tech and doubling down on the semiconductor momentum leaders.",
+    "outlook": "Bullish on Semiconductors, Bearish on lagging Big Tech.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T13:34:36Z",
-      "value": 10245.16
-    },
     {
       "timestamp": "2026-07-21T14:02:32Z",
       "value": 10186.79
@@ -2045,6 +2061,10 @@
     {
       "timestamp": "2026-12-15T17:05:41Z",
       "value": 7725.87
+    },
+    {
+      "timestamp": "2026-12-15T17:36:29Z",
+      "value": 7699.18
     }
   ]
 }
