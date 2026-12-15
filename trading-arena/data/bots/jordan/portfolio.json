@@ -1,90 +1,61 @@
 {
   "cash": 2582.48,
-  "total_value": 8975.6,
+  "total_value": 8982.62,
   "positions": {
     "PLTR": {
       "shares": 5,
-      "current_price": 179.09,
+      "current_price": 179.525,
       "avg_cost": 172.5175
     },
     "AMC": {
       "shares": 500,
       "avg_cost": 3.05,
-      "current_price": 3.825
+      "current_price": 3.835
     },
     "MSTR": {
       "shares": 14,
       "avg_cost": 69.8865,
-      "current_price": 57.69
+      "current_price": 57.565
     },
     "HOOD": {
       "shares": 13,
       "avg_cost": 71.755,
-      "current_price": 64.4
+      "current_price": 64.52
     },
     "GME": {
       "shares": 14,
       "avg_cost": 20.9101,
-      "current_price": 20.7599
+      "current_price": 20.7283
     },
     "AAPL": {
       "shares": 5,
       "avg_cost": 329.935,
-      "current_price": 329.935
+      "current_price": 330.03
     }
   },
-  "total_return_pct": -10.24,
+  "total_return_pct": -10.17,
   "total_return_usd": 0.0,
-  "today_pnl": -140.4,
-  "today_pnl_pct": -1.54,
+  "today_pnl": -133.38,
+  "today_pnl_pct": -1.46,
   "total_trades": 136,
   "today_start_value": 9116.0,
   "today_date": "2026-12-15",
-  "last_action": "Traded",
-  "last_updated": "2026-12-15T19:47:37Z",
+  "last_action": "Analysis unavailable",
+  "last_updated": "2026-12-15T20:19:50Z",
   "last_session": {
-    "at": "2026-12-15T19:47:37Z",
+    "at": "2026-12-15T20:19:50Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [
-      [
-        "COIN",
-        -3.92
-      ],
-      [
-        "HOOD",
-        -3.79
-      ],
-      [
-        "GME",
-        3.42
-      ],
-      [
-        "UPST",
-        -3.38
-      ],
-      [
-        "RBLX",
-        2.77
-      ],
-      [
-        "AMC",
-        2.41
-      ]
-    ],
+    "top_movers": [],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "",
-    "trades_made": 1
+    "outlook": "Analysis unavailable",
+    "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T16:12:49Z",
-      "value": 9061.25
-    },
     {
       "timestamp": "2026-07-21T16:39:03Z",
       "value": 9110.76
@@ -2080,6 +2051,10 @@
     {
       "timestamp": "2026-12-15T19:47:37Z",
       "value": 8975.6
+    },
+    {
+      "timestamp": "2026-12-15T20:19:50Z",
+      "value": 8982.62
     }
   ]
 }
