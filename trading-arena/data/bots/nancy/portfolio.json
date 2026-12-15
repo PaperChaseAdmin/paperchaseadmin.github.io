@@ -1,60 +1,81 @@
 {
-  "cash": 917.52,
-  "total_value": 7690.17,
+  "cash": 556.95,
+  "total_value": 7671.62,
   "positions": {
     "NVDA": {
-      "shares": 6,
-      "current_price": 120.625,
-      "avg_cost": 158.4304
+      "shares": 9,
+      "current_price": 120.19,
+      "avg_cost": 145.6836
     },
     "MSFT": {
       "shares": 5,
-      "current_price": 425.74,
+      "current_price": 424.46,
       "avg_cost": 468.676
     },
     "AMD": {
       "shares": 4,
-      "current_price": 422.415,
+      "current_price": 422.145,
       "avg_cost": 420.9572
     },
     "MU": {
       "shares": 2,
       "avg_cost": 771.33,
-      "current_price": 759.07
+      "current_price": 754.79
     },
     "AVGO": {
       "shares": 2,
       "avg_cost": 352.725,
-      "current_price": 356.2
+      "current_price": 356.25
     }
   },
-  "total_return_pct": -23.1,
+  "total_return_pct": -23.28,
   "total_return_usd": 0.0,
-  "today_pnl": -87.75,
-  "today_pnl_pct": -1.13,
-  "total_trades": 69,
+  "today_pnl": -106.3,
+  "today_pnl_pct": -1.37,
+  "total_trades": 70,
   "today_start_value": 7777.92,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T20:06:57Z",
+  "last_action": "Semiconductors showing mixed signals but NVDA weakness is a gift. AMD and AVGO strength confirms sector rotation not deterioration. Government tech spending pipeline remains robust beneath surface noi",
+  "last_updated": "2026-12-15T20:35:25Z",
   "last_session": {
-    "at": "2026-12-15T20:06:57Z",
+    "at": "2026-12-15T20:35:25Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AMD",
+        3.32
+      ],
+      [
+        "NVDA",
+        -2.8
+      ],
+      [
+        "AVGO",
+        2.32
+      ],
+      [
+        "MU",
+        2.03
+      ],
+      [
+        "CRM",
+        -1.57
+      ],
+      [
+        "AMAT",
+        -1.54
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio heavily weighted to quality tech but MSFT drag needs monitoring. NVDA addition brings semiconductor exposure to ~35% of portfolio - exactly where it should be for upcoming catalyst cycle. Cash reserve maintained above $500 threshold.",
+    "outlook": "Semiconductors showing mixed signals but NVDA weakness is a gift. AMD and AVGO strength confirms sector rotation not deterioration. Government tech spending pipeline remains robust beneath surface noise.",
+    "trades_made": 1
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T16:36:19Z",
-      "value": 10296.78
-    },
     {
       "timestamp": "2026-07-21T17:06:33Z",
       "value": 10306.55
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-15T20:06:57Z",
       "value": 7690.17
+    },
+    {
+      "timestamp": "2026-12-15T20:35:25Z",
+      "value": 7671.62
     }
   ]
 }
