@@ -1889,6 +1889,60 @@
         "ticker_chg_pct": 0.46,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "TLT",
+      "shares": 3,
+      "price": 82.085,
+      "total_value": 246.25,
+      "reasoning": "Take partial profits on TLT winner (+$30.69) as position approaches 25% portfolio limit; long-term yields stabilizing, reduce duration risk",
+      "timestamp": "2026-12-15T17:20:17Z",
+      "market_outlook": "Financial sector weakness signals growing recession concerns despite absent VIX data. TLT resilience suggests bond market pricing rate cuts. Data-dependent stance maintained \u2014 awaiting inflation and labor data for directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.31,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "BAC",
+      "shares": 4,
+      "price": 43.965,
+      "total_value": 175.86,
+      "reasoning": "Cut loser in financials (-$7.70) as sector shows broad weakness (XLF -1.3%, JPM -1.3%); credit cycle concerns warrant reducing bank exposure",
+      "timestamp": "2026-12-15T17:20:17Z",
+      "market_outlook": "Financial sector weakness signals growing recession concerns despite absent VIX data. TLT resilience suggests bond market pricing rate cuts. Data-dependent stance maintained \u2014 awaiting inflation and labor data for directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.69,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLU",
+      "shares": 10,
+      "price": 42.07,
+      "total_value": 420.7,
+      "reasoning": "Add defensive utility exposure on weakness (-0.15%); utilities provide recession hedge and rate sensitivity as Fed policy uncertain",
+      "timestamp": "2026-12-15T17:20:17Z",
+      "market_outlook": "Financial sector weakness signals growing recession concerns despite absent VIX data. TLT resilience suggests bond market pricing rate cuts. Data-dependent stance maintained \u2014 awaiting inflation and labor data for directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.15,
+        "trigger_news": null
+      }
     }
   ]
 }
