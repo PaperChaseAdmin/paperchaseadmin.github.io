@@ -1871,6 +1871,60 @@
         "ticker_chg_pct": -0.17,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "AAPL",
+      "shares": 5,
+      "price": 329.85,
+      "total_value": 1649.25,
+      "reasoning": "Cut the loser immediately. AAPL down 2.4% while market shows risk-off dynamics. No place for tech longs in a capital flight environment.",
+      "timestamp": "2026-12-15T17:08:13Z",
+      "market_outlook": "Emerging market capitulation (EEM -2.3%, FXI -2.2%, BABA -1.7%) signals global risk-off. Capital fleeing to gold (+1.12%) and eventually Treasuries. Dollar should follow but lagging. This is a classic reflexive loop - EM selling begets more selling, driving flows into GLD/TLT. Tech strength (META/TSLA) is divergent and unsustainable in this regime.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.85,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GLD",
+      "shares": 4,
+      "price": 339.09,
+      "total_value": 1356.36,
+      "reasoning": "Gold up 1.12% on EM collapse. This is the reflexive safe-haven bid. Adding to winner - gold is the only asset acting correctly here.",
+      "timestamp": "2026-12-15T17:08:13Z",
+      "market_outlook": "Emerging market capitulation (EEM -2.3%, FXI -2.2%, BABA -1.7%) signals global risk-off. Capital fleeing to gold (+1.12%) and eventually Treasuries. Dollar should follow but lagging. This is a classic reflexive loop - EM selling begets more selling, driving flows into GLD/TLT. Tech strength (META/TSLA) is divergent and unsustainable in this regime.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 1.12,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 3,
+      "price": 82.085,
+      "total_value": 246.25,
+      "reasoning": "Flight to quality will drive bonds. TLT slightly down but that's the entry. Dollar flat, gold rising, EM crashing - bonds next leg up.",
+      "timestamp": "2026-12-15T17:08:13Z",
+      "market_outlook": "Emerging market capitulation (EEM -2.3%, FXI -2.2%, BABA -1.7%) signals global risk-off. Capital fleeing to gold (+1.12%) and eventually Treasuries. Dollar should follow but lagging. This is a classic reflexive loop - EM selling begets more selling, driving flows into GLD/TLT. Tech strength (META/TSLA) is divergent and unsustainable in this regime.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.31,
+        "trigger_news": null
+      }
     }
   ]
 }

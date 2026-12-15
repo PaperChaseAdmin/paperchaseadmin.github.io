@@ -1,55 +1,71 @@
 {
-  "cash": 326.14,
-  "total_value": 9272.5,
+  "cash": 372.78,
+  "total_value": 9270.27,
   "positions": {
     "UUP": {
       "shares": 70,
-      "current_price": 30.295,
+      "current_price": 30.2801,
       "avg_cost": 29.3204
     },
     "GLD": {
-      "shares": 8,
-      "current_price": 338.8104,
-      "avg_cost": 336.2654
+      "shares": 12,
+      "current_price": 339.09,
+      "avg_cost": 337.2069
     },
     "TLT": {
-      "shares": 30,
-      "current_price": 82.0343,
-      "avg_cost": 81.1575
-    },
-    "AAPL": {
-      "shares": 5,
-      "avg_cost": 338.1,
-      "current_price": 330.84
+      "shares": 33,
+      "current_price": 82.085,
+      "avg_cost": 81.2418
     }
   },
-  "total_return_pct": -7.27,
+  "total_return_pct": -7.3,
   "total_return_usd": 0.0,
-  "today_pnl": 3.29,
-  "today_pnl_pct": 0.04,
-  "total_trades": 104,
+  "today_pnl": 1.06,
+  "today_pnl_pct": 0.01,
+  "total_trades": 107,
   "today_start_value": 9269.21,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T16:44:06Z",
+  "last_action": "Emerging market capitulation (EEM -2.3%, FXI -2.2%, BABA -1.7%) signals global risk-off. Capital fleeing to gold (+1.12%) and eventually Treasuries. Dollar should follow but lagging. This is a classic",
+  "last_updated": "2026-12-15T17:08:13Z",
   "last_session": {
-    "at": "2026-12-15T16:44:06Z",
+    "at": "2026-12-15T17:08:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "EEM",
+        -2.3
+      ],
+      [
+        "FXI",
+        -2.21
+      ],
+      [
+        "META",
+        1.95
+      ],
+      [
+        "TSLA",
+        1.9
+      ],
+      [
+        "BABA",
+        -1.7
+      ],
+      [
+        "XLE",
+        -1.66
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio repositioning for risk-off: cutting AAPL (tech exposure wrong regime), doubling down on GLD (only asset confirming the move), adding TLT (next beneficiary of flight-to-safety). UUP held as dollar hedge. Cash reserve maintained above $300 after trades.",
+    "outlook": "Emerging market capitulation (EEM -2.3%, FXI -2.2%, BABA -1.7%) signals global risk-off. Capital fleeing to gold (+1.12%) and eventually Treasuries. Dollar should follow but lagging. This is a classic reflexive loop - EM selling begets more selling, driving flows into GLD/TLT. Tech strength (META/TSLA) is divergent and unsustainable in this regime.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-20T19:33:54Z",
-      "value": 10028.67
-    },
     {
       "timestamp": "2026-07-21T13:35:20Z",
       "value": 10015.28
@@ -2045,6 +2061,10 @@
     {
       "timestamp": "2026-12-15T16:44:06Z",
       "value": 9272.5
+    },
+    {
+      "timestamp": "2026-12-15T17:08:13Z",
+      "value": 9270.27
     }
   ]
 }
