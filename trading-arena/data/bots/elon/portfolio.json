@@ -1,50 +1,76 @@
 {
-  "cash": 4108.54,
-  "total_value": 8009.82,
+  "cash": 3024.42,
+  "total_value": 7991.8,
   "positions": {
     "TSLA": {
       "shares": 4,
-      "current_price": 366.71,
+      "current_price": 366.525,
       "avg_cost": 366.15
     },
     "PLTR": {
-      "shares": 11,
-      "current_price": 180.3901,
+      "shares": 6,
+      "current_price": 179.16,
       "avg_cost": 172.0654
     },
     "IONQ": {
-      "shares": 15,
-      "avg_cost": 29.78,
-      "current_price": 30.01
+      "shares": 25,
+      "current_price": 29.76,
+      "avg_cost": 29.772
+    },
+    "AMD": {
+      "shares": 4,
+      "avg_cost": 420.58,
+      "current_price": 420.58
     }
   },
-  "total_return_pct": -19.9,
+  "total_return_pct": -20.08,
   "total_return_usd": 0.0,
-  "today_pnl": -52.04,
-  "today_pnl_pct": -0.65,
-  "total_trades": 84,
+  "today_pnl": -70.06,
+  "today_pnl_pct": -0.87,
+  "total_trades": 87,
   "today_start_value": 8061.86,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T18:32:18Z",
+  "last_action": "Aggressive momentum play. Tech is seeing some rotation, but the AI and Quantum sectors are showing strength while crypto-proxies are cooling off. I'm hunting for the leaders.",
+  "last_updated": "2026-12-15T19:02:31Z",
   "last_session": {
-    "at": "2026-12-15T18:32:18Z",
+    "at": "2026-12-15T19:02:31Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "COIN",
+        -5.07
+      ],
+      [
+        "IONQ",
+        4.93
+      ],
+      [
+        "MSTR",
+        -3.27
+      ],
+      [
+        "AMD",
+        2.85
+      ],
+      [
+        "NVDA",
+        -2.58
+      ],
+      [
+        "SOFI",
+        -2.37
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio is currently underwater due to previous entries, but I'm pivoting toward high-velocity movers. AMD and IONQ are the clear winners in today's session. I'm trimming PLTR to manage risk and ensure I don't exceed my 35% concentration limit while maintaining a healthy cash reserve for volatility.",
+    "outlook": "Aggressive momentum play. Tech is seeing some rotation, but the AI and Quantum sectors are showing strength while crypto-proxies are cooling off. I'm hunting for the leaders.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T15:09:20Z",
-      "value": 9674.07
-    },
     {
       "timestamp": "2026-07-21T15:31:46Z",
       "value": 9702.23
@@ -2040,6 +2066,10 @@
     {
       "timestamp": "2026-12-15T18:32:18Z",
       "value": 8009.82
+    },
+    {
+      "timestamp": "2026-12-15T19:02:31Z",
+      "value": 7991.8
     }
   ]
 }
