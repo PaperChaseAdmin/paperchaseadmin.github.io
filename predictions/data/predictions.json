@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-15T10:15:53Z",
+  "updated_at": "2026-12-15T15:00:20Z",
   "last_prediction_date": "2026-12-15",
-  "last_settle_date": "2026-12-12",
+  "last_settle_date": "2026-12-15",
   "tools": {
     "market_sentinel": {
       "label": "Market Sentinel",
-      "total": 103,
-      "correct": 83,
-      "accuracy_pct": 80.6,
+      "total": 106,
+      "correct": 84,
+      "accuracy_pct": 79.2,
       "predictions": [
         {
           "date": "2026-06-22",
@@ -2818,9 +2818,10 @@
           "prediction": "down",
           "confidence": 75,
           "signal": "Negative sentiment and declining indices",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": false,
+          "settled": true,
+          "change_pct": 0.2
         },
         {
           "date": "2026-12-15",
@@ -2828,9 +2829,10 @@
           "prediction": "down",
           "confidence": 78,
           "signal": "Tech sector weakness and overall market decline",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": false,
+          "settled": true,
+          "change_pct": 0.55
         },
         {
           "date": "2026-12-15",
@@ -2838,9 +2840,10 @@
           "prediction": "down",
           "confidence": 72,
           "signal": "Broad market selloff and negative macro indicators",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "down",
+          "correct": true,
+          "settled": true,
+          "change_pct": -0.12
         }
       ]
     },
