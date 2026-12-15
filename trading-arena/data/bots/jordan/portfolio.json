@@ -1,65 +1,81 @@
 {
-  "cash": 306.88,
+  "cash": 4232.15,
   "total_value": 8989.81,
   "positions": {
     "PLTR": {
-      "shares": 4,
-      "avg_cost": 170.5493,
-      "current_price": 181.675
+      "shares": 5,
+      "current_price": 180.3901,
+      "avg_cost": 172.5175
     },
     "AMC": {
       "shares": 500,
       "avg_cost": 3.05,
-      "current_price": 3.905
-    },
-    "MARA": {
-      "shares": 578,
-      "current_price": 4.285,
-      "avg_cost": 5.3693
-    },
-    "COIN": {
-      "shares": 21,
-      "current_price": 89.6899,
-      "avg_cost": 106.4486
+      "current_price": 3.8309
     },
     "MSTR": {
       "shares": 14,
       "avg_cost": 69.8865,
-      "current_price": 57.4635
+      "current_price": 57.62
     },
     "HOOD": {
       "shares": 13,
       "avg_cost": 71.755,
-      "current_price": 64.54
+      "current_price": 64.68
+    },
+    "GME": {
+      "shares": 14,
+      "avg_cost": 20.9101,
+      "current_price": 20.9101
     }
   },
   "total_return_pct": -10.1,
   "total_return_usd": 0.0,
   "today_pnl": -126.19,
   "today_pnl_pct": -1.38,
-  "total_trades": 131,
+  "total_trades": 135,
   "today_start_value": 9116.0,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T18:19:54Z",
+  "last_action": "Aggressive and opportunistic. We are hunting for volatility and momentum. I don't care about the macro; I care about the candles!",
+  "last_updated": "2026-12-15T18:45:30Z",
   "last_session": {
-    "at": "2026-12-15T18:19:54Z",
+    "at": "2026-12-15T18:45:30Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "COIN",
+        -4.76
+      ],
+      [
+        "GME",
+        3.67
+      ],
+      [
+        "HOOD",
+        -3.45
+      ],
+      [
+        "PLTR",
+        2.59
+      ],
+      [
+        "AMC",
+        2.54
+      ],
+      [
+        "UPST",
+        -2.45
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is choppy, but I see life in GME and PLTR. I'm purging the losers like MARA and COIN to free up liquidity. We need to be liquid to strike when the next meme stock goes parabolic. We are playing offense, not defense!",
+    "outlook": "Aggressive and opportunistic. We are hunting for volatility and momentum. I don't care about the macro; I care about the candles!",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T14:35:36Z",
-      "value": 8929.42
-    },
     {
       "timestamp": "2026-07-21T15:12:12Z",
       "value": 8996.94
@@ -2054,6 +2070,10 @@
     },
     {
       "timestamp": "2026-12-15T18:19:54Z",
+      "value": 8989.81
+    },
+    {
+      "timestamp": "2026-12-15T18:45:30Z",
       "value": 8989.81
     }
   ]
