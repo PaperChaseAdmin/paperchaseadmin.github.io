@@ -1,75 +1,96 @@
 {
-  "cash": 1465.18,
-  "total_value": 9651.58,
+  "cash": 1094.84,
+  "total_value": 9651.13,
   "positions": {
     "SHY": {
       "shares": 13,
-      "current_price": 81.4975,
+      "current_price": 81.4966,
       "avg_cost": 81.6398
     },
     "XLU": {
-      "shares": 25,
-      "current_price": 42.255,
-      "avg_cost": 43.1394
+      "shares": 30,
+      "current_price": 42.19,
+      "avg_cost": 42.9812
     },
     "BIL": {
       "shares": 26,
-      "current_price": 91.525,
+      "current_price": 91.5299,
       "avg_cost": 91.4412
     },
     "TLT": {
       "shares": 24,
-      "current_price": 82.241,
+      "current_price": 82.225,
       "avg_cost": 80.9483
     },
     "TIP": {
       "shares": 4,
       "avg_cost": 104.71,
-      "current_price": 105.045
+      "current_price": 105.035
     },
     "IEF": {
       "shares": 2,
       "avg_cost": 92.31,
-      "current_price": 92.125
+      "current_price": 92.11
     },
     "XLF": {
-      "shares": 12,
-      "current_price": 53.045,
-      "avg_cost": 52.9925
+      "shares": 15,
+      "current_price": 53.13,
+      "avg_cost": 53.02
     },
     "VNQ": {
       "shares": 5,
       "avg_cost": 95.2599,
-      "current_price": 95.23
+      "current_price": 95.33
     }
   },
-  "total_return_pct": -3.48,
+  "total_return_pct": -3.49,
   "total_return_usd": 0.0,
-  "today_pnl": 4.95,
+  "today_pnl": 4.5,
   "today_pnl_pct": 0.05,
-  "total_trades": 110,
+  "total_trades": 112,
   "today_start_value": 9646.63,
   "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T19:53:08Z",
+  "last_action": "Mixed signals persist. S&P 500 modestly lower, financials lagging, real estate resilient. VIX data unavailable \u2014 policy remains data-dependent. No clear directional conviction.",
+  "last_updated": "2026-12-15T20:24:55Z",
   "last_session": {
-    "at": "2026-12-15T19:53:08Z",
+    "at": "2026-12-15T20:24:55Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "XLF",
+        -1.0
+      ],
+      [
+        "BAC",
+        0.68
+      ],
+      [
+        "XLRE",
+        0.65
+      ],
+      [
+        "VNQ",
+        0.54
+      ],
+      [
+        "SPY",
+        -0.53
+      ],
+      [
+        "JPM",
+        -0.46
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "TLT continues to outperform (+$30.64), reflecting bond market pricing of rate cuts. XLU drawdown (-$23.74) presents value in rate-sensitive defensive sector. XLF weakness offers entry. Cash reserve of $1,465 adequate; deploying ~$360 maintains $1,100 buffer. No recession signals yet, but financial sector stress warrants monitoring.",
+    "outlook": "Mixed signals persist. S&P 500 modestly lower, financials lagging, real estate resilient. VIX data unavailable \u2014 policy remains data-dependent. No clear directional conviction.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T16:13:22Z",
-      "value": 9990.14
-    },
     {
       "timestamp": "2026-07-21T16:39:52Z",
       "value": 9989.42
@@ -2065,6 +2086,10 @@
     {
       "timestamp": "2026-12-15T19:53:08Z",
       "value": 9651.58
+    },
+    {
+      "timestamp": "2026-12-15T20:24:55Z",
+      "value": 9651.13
     }
   ]
 }

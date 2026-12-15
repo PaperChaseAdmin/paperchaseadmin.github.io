@@ -1979,6 +1979,42 @@
         "ticker_chg_pct": -0.06,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLF",
+      "shares": 3,
+      "price": 53.13,
+      "total_value": 159.39,
+      "reasoning": "Financial sector down 1% today; adding on weakness as steepening yield curve supports net interest margins. Position remains under 5% of portfolio.",
+      "timestamp": "2026-12-15T20:24:55Z",
+      "market_outlook": "Mixed signals persist. S&P 500 modestly lower, financials lagging, real estate resilient. VIX data unavailable \u2014 policy remains data-dependent. No clear directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.0,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLU",
+      "shares": 5,
+      "price": 42.19,
+      "total_value": 210.95,
+      "reasoning": "Utilities down 5.5% from cost basis; defensive characteristics warrant accumulation at lower levels. Portfolio underweight defensive equity exposure.",
+      "timestamp": "2026-12-15T20:24:55Z",
+      "market_outlook": "Mixed signals persist. S&P 500 modestly lower, financials lagging, real estate resilient. VIX data unavailable \u2014 policy remains data-dependent. No clear directional conviction.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.07,
+        "trigger_news": null
+      }
     }
   ]
 }
