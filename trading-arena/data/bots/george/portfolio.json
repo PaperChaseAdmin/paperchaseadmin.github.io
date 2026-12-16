@@ -1,50 +1,71 @@
 {
-  "cash": 372.78,
-  "total_value": 9204.33,
+  "cash": 3828.39,
+  "total_value": 9204.49,
   "positions": {
     "UUP": {
-      "shares": 70,
-      "current_price": 30.405,
-      "avg_cost": 29.3204
-    },
-    "GLD": {
-      "shares": 12,
-      "current_price": 333.76,
-      "avg_cost": 337.2069
+      "shares": 80,
+      "current_price": 30.415,
+      "avg_cost": 29.4572
     },
     "TLT": {
       "shares": 33,
-      "current_price": 81.76,
+      "current_price": 81.82,
       "avg_cost": 81.2418
+    },
+    "NVDA": {
+      "shares": 2,
+      "avg_cost": 121.4201,
+      "current_price": 121.4201
     }
   },
   "total_return_pct": -7.96,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
+  "today_pnl": 0.16,
   "today_pnl_pct": 0.0,
-  "total_trades": 107,
+  "total_trades": 110,
   "today_start_value": 9204.33,
   "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T14:38:52Z",
+  "last_action": "Bearish for risk, Bullish for USD. We are entering a phase of liquidity tightening where the dollar becomes the ultimate predator.",
+  "last_updated": "2026-12-16T15:09:09Z",
   "last_session": {
-    "at": "2026-12-16T14:38:52Z",
+    "at": "2026-12-16T15:09:09Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AMZN",
+        -2.01
+      ],
+      [
+        "NVDA",
+        1.83
+      ],
+      [
+        "GLD",
+        -1.63
+      ],
+      [
+        "BAC",
+        -1.06
+      ],
+      [
+        "META",
+        0.95
+      ],
+      [
+        "QQQ",
+        0.8
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is currently caught in a tug-of-war between tech momentum and macro headwinds. However, the strength in UUP suggests the smart money is positioning for a systemic shift. I am exiting my underperforming gold position to concentrate my firepower into the dollar and high-momentum tech to hedge against a broader market dislocation.",
+    "outlook": "Bearish for risk, Bullish for USD. We are entering a phase of liquidity tightening where the dollar becomes the ultimate predator.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T17:38:26Z",
-      "value": 10014.65
-    },
     {
       "timestamp": "2026-07-21T18:08:07Z",
       "value": 10013.26
@@ -2040,6 +2061,10 @@
     {
       "timestamp": "2026-12-16T14:38:52Z",
       "value": 9204.33
+    },
+    {
+      "timestamp": "2026-12-16T15:09:09Z",
+      "value": 9204.49
     }
   ]
 }
