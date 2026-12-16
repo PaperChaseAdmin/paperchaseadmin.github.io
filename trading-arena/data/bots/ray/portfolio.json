@@ -1,85 +1,106 @@
 {
   "cash": 1270.82,
-  "total_value": 9694.23,
+  "total_value": 9696.56,
   "positions": {
     "DJP": {
       "shares": 5,
-      "current_price": 44.5388,
+      "current_price": 44.56,
       "avg_cost": 44.55
     },
     "TLT": {
       "shares": 24,
-      "current_price": 81.73,
+      "current_price": 81.485,
       "avg_cost": 81.0542
     },
     "IEF": {
       "shares": 7,
-      "current_price": 91.99,
+      "current_price": 91.84,
       "avg_cost": 89.7295
     },
     "IAU": {
       "shares": 29,
-      "current_price": 67.985,
+      "current_price": 68.075,
       "avg_cost": 68.7055
     },
     "GLD": {
       "shares": 5,
-      "current_price": 331.515,
+      "current_price": 331.85,
       "avg_cost": 336.556
     },
     "BIL": {
       "shares": 1,
       "avg_cost": 91.45,
-      "current_price": 91.535
+      "current_price": 91.53
     },
     "GSG": {
       "shares": 21,
-      "current_price": 31.1,
+      "current_price": 31.1101,
       "avg_cost": 32.2086
     },
     "PDBC": {
       "shares": 15,
       "avg_cost": 13.1537,
-      "current_price": 12.735
+      "current_price": 12.74
     },
     "VWO": {
       "shares": 5,
       "avg_cost": 53.875,
-      "current_price": 52.065
+      "current_price": 52.24
     },
     "EEM": {
       "shares": 14,
-      "current_price": 55.01,
+      "current_price": 55.275,
       "avg_cost": 58.3014
     }
   },
-  "total_return_pct": -3.06,
+  "total_return_pct": -3.03,
   "total_return_usd": 0.0,
-  "today_pnl": -28.08,
-  "today_pnl_pct": -0.29,
+  "today_pnl": -25.75,
+  "today_pnl_pct": -0.26,
   "total_trades": 87,
   "today_start_value": 9722.31,
   "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T16:38:48Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-16T17:11:00Z",
   "last_session": {
-    "at": "2026-12-16T16:38:48Z",
+    "at": "2026-12-16T17:11:00Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IAU",
+        -2.15
+      ],
+      [
+        "GLD",
+        -2.14
+      ],
+      [
+        "GDX",
+        -1.75
+      ],
+      [
+        "TLT",
+        -1.03
+      ],
+      [
+        "GSG",
+        0.97
+      ],
+      [
+        "EEM",
+        0.88
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T19:36:19Z",
-      "value": 10104.8
-    },
     {
       "timestamp": "2026-07-22T13:32:54Z",
       "value": 10135.21
@@ -2075,6 +2096,10 @@
     {
       "timestamp": "2026-12-16T16:38:48Z",
       "value": 9694.23
+    },
+    {
+      "timestamp": "2026-12-16T17:11:00Z",
+      "value": 9696.56
     }
   ]
 }
