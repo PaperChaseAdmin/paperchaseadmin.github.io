@@ -1,85 +1,106 @@
 {
   "cash": 305.3,
-  "total_value": 5153.33,
+  "total_value": 5102.07,
   "positions": {
     "MSTR": {
       "shares": 30,
-      "current_price": 57.42,
+      "current_price": 55.205,
       "avg_cost": 110.617
     },
     "BITO": {
       "shares": 39,
-      "current_price": 12.0232,
+      "current_price": 11.52,
       "avg_cost": 11.5521
     },
     "RIOT": {
       "shares": 36,
-      "current_price": 16.085,
+      "current_price": 16.58,
       "avg_cost": 16.4975
     },
     "CIFR": {
       "shares": 39,
-      "current_price": 6.175,
+      "current_price": 6.515,
       "avg_cost": 6.7356
     },
     "HUT": {
       "shares": 2,
-      "current_price": 54.33,
+      "current_price": 57.24,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 64.43
+      "current_price": 64.6
     },
     "CLSK": {
       "shares": 122,
-      "current_price": 4.245,
+      "current_price": 4.41,
       "avg_cost": 5.3931
     },
     "BTBT": {
       "shares": 56,
-      "current_price": 0.4527,
+      "current_price": 0.4667,
       "avg_cost": 0.5734
     },
     "COIN": {
       "shares": 10,
-      "current_price": 91.15,
+      "current_price": 88.35,
       "avg_cost": 101.2435
     },
     "MARA": {
       "shares": 49,
-      "current_price": 4.2615,
+      "current_price": 4.36,
       "avg_cost": 4.8818
     }
   },
-  "total_return_pct": -48.47,
+  "total_return_pct": -48.98,
   "total_return_usd": 0.0,
-  "today_pnl": -73.43,
-  "today_pnl_pct": -1.4,
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
   "total_trades": 97,
-  "today_start_value": 5226.76,
-  "today_date": "2026-12-15",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-15T20:55:51Z",
+  "today_start_value": 5102.07,
+  "today_date": "2026-12-16",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-16T14:50:45Z",
   "last_session": {
-    "at": "2026-12-15T20:55:51Z",
+    "at": "2026-12-16T14:50:45Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IREN",
+        6.0
+      ],
+      [
+        "WULF",
+        5.54
+      ],
+      [
+        "BTBT",
+        5.29
+      ],
+      [
+        "BITO",
+        -4.16
+      ],
+      [
+        "HUT",
+        3.85
+      ],
+      [
+        "CORZ",
+        3.75
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T17:13:14Z",
-      "value": 9926.51
-    },
     {
       "timestamp": "2026-07-21T17:45:52Z",
       "value": 9900.68
@@ -2075,6 +2096,10 @@
     {
       "timestamp": "2026-12-15T20:55:51Z",
       "value": 5153.33
+    },
+    {
+      "timestamp": "2026-12-16T14:50:45Z",
+      "value": 5102.07
     }
   ]
 }
