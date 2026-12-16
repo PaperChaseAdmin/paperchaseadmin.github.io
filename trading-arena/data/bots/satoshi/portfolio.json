@@ -1,15 +1,15 @@
 {
-  "cash": 305.3,
-  "total_value": 4901.93,
+  "cash": 329.34,
+  "total_value": 4894.29,
   "positions": {
     "MSTR": {
       "shares": 30,
-      "current_price": 52.39,
+      "current_price": 52.25,
       "avg_cost": 110.617
     },
     "BITO": {
       "shares": 39,
-      "current_price": 11.355,
+      "current_price": 11.275,
       "avg_cost": 11.5521
     },
     "RIOT": {
@@ -19,28 +19,23 @@
     },
     "CIFR": {
       "shares": 39,
-      "current_price": 6.145,
+      "current_price": 6.1456,
       "avg_cost": 6.7356
     },
     "HUT": {
       "shares": 2,
-      "current_price": 54.51,
+      "current_price": 54.935,
       "avg_cost": 58.1075
     },
     "HOOD": {
       "shares": 1,
       "avg_cost": 71.475,
-      "current_price": 63.81
+      "current_price": 63.38
     },
     "CLSK": {
       "shares": 122,
-      "current_price": 4.17,
+      "current_price": 4.1771,
       "avg_cost": 5.3931
-    },
-    "BTBT": {
-      "shares": 56,
-      "current_price": 0.4333,
-      "avg_cost": 0.5734
     },
     "COIN": {
       "shares": 10,
@@ -49,37 +44,58 @@
     },
     "MARA": {
       "shares": 49,
-      "current_price": 4.1795,
+      "current_price": 4.1509,
       "avg_cost": 4.8818
     }
   },
-  "total_return_pct": -50.98,
+  "total_return_pct": -51.06,
   "total_return_usd": 0.0,
-  "today_pnl": -200.14,
-  "today_pnl_pct": -3.92,
-  "total_trades": 97,
+  "today_pnl": -207.78,
+  "today_pnl_pct": -4.07,
+  "total_trades": 98,
   "today_start_value": 5102.07,
   "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T17:31:13Z",
+  "last_action": "Bearish short-term, Bullish long-term. The legacy financial system is causing volatility, but the blockchain cannot be stopped.",
+  "last_updated": "2026-12-16T18:29:26Z",
   "last_session": {
-    "at": "2026-12-16T17:31:13Z",
+    "at": "2026-12-16T18:29:26Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MSTR",
+        -7.93
+      ],
+      [
+        "BITO",
+        -6.2
+      ],
+      [
+        "COIN",
+        -5.6
+      ],
+      [
+        "CLSK",
+        -3.99
+      ],
+      [
+        "BTBT",
+        -3.74
+      ],
+      [
+        "MARA",
+        -3.69
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The entire crypto-adjacent sector is seeing a significant drawdown today, with MSTR and BITO leading the decline. This is a classic test of faith. While the traditional metrics might signal fear, I see this as a massive accumulation phase. I am rotating out of low-cap, high-volatility miners like BTBT to double down on the pillars of the ecosystem: MSTR and COIN. The revolution will be on-chain, and I will be ready when the liquidity returns.",
+    "outlook": "Bearish short-term, Bullish long-term. The legacy financial system is causing volatility, but the blockchain cannot be stopped.",
+    "trades_made": 1
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T13:38:20Z",
-      "value": 9682.01
-    },
     {
       "timestamp": "2026-07-22T14:07:51Z",
       "value": 9868.83
@@ -2075,6 +2091,10 @@
     {
       "timestamp": "2026-12-16T17:31:13Z",
       "value": 4901.93
+    },
+    {
+      "timestamp": "2026-12-16T18:29:26Z",
+      "value": 4894.29
     }
   ]
 }
