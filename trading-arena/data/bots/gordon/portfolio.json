@@ -1,75 +1,96 @@
 {
-  "cash": 2489.91,
-  "total_value": 8689.28,
+  "cash": 2367.54,
+  "total_value": 8662.44,
   "positions": {
     "HPQ": {
       "shares": 15,
       "avg_cost": 29.36,
-      "current_price": 27.73
+      "current_price": 27.835
     },
     "CMCSA": {
       "shares": 20,
       "avg_cost": 24.629,
-      "current_price": 25.08
+      "current_price": 25.135
     },
     "DIS": {
       "shares": 1,
       "avg_cost": 119.78,
-      "current_price": 125.745
+      "current_price": 126.105
     },
     "PYPL": {
       "shares": 5,
       "avg_cost": 55.01,
-      "current_price": 53.76
-    },
-    "INTC": {
-      "shares": 55,
-      "current_price": 52.015,
-      "avg_cost": 59.0488
+      "current_price": 53.72
     },
     "GM": {
       "shares": 10,
       "avg_cost": 84.5601,
-      "current_price": 81.92
-    },
-    "VFC": {
-      "shares": 30,
-      "avg_cost": 17.925,
-      "current_price": 17.655
+      "current_price": 81.835
     },
     "NKE": {
       "shares": 20,
       "avg_cost": 34.3419,
-      "current_price": 33.88
+      "current_price": 33.6
+    },
+    "CVS": {
+      "shares": 26,
+      "avg_cost": 75.82,
+      "current_price": 75.82
+    },
+    "SBUX": {
+      "shares": 15,
+      "avg_cost": 101.22,
+      "current_price": 101.22
     }
   },
-  "total_return_pct": -13.11,
+  "total_return_pct": -13.38,
   "total_return_usd": 0.0,
-  "today_pnl": -91.94,
-  "today_pnl_pct": -1.05,
-  "total_trades": 105,
+  "today_pnl": -118.78,
+  "today_pnl_pct": -1.35,
+  "total_trades": 109,
   "today_start_value": 8781.22,
   "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T16:14:58Z",
+  "last_action": "Volatile and ripe for exploitation. The market is punishing legacy brands, which is exactly when we strike. I'm looking for the blood in the water.",
+  "last_updated": "2026-12-16T16:47:10Z",
   "last_session": {
-    "at": "2026-12-16T16:14:58Z",
+    "at": "2026-12-16T16:47:10Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "DIS",
+        -2.69
+      ],
+      [
+        "CVS",
+        -2.65
+      ],
+      [
+        "CMCSA",
+        -2.53
+      ],
+      [
+        "HPQ",
+        1.85
+      ],
+      [
+        "SBUX",
+        -1.6
+      ],
+      [
+        "PYPL",
+        1.35
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "outlook": "Volatile and ripe for exploitation. The market is punishing legacy brands, which is exactly when we strike. I'm looking for the blood in the water.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-21T19:11:17Z",
-      "value": 9724.71
-    },
     {
       "timestamp": "2026-07-21T19:38:27Z",
       "value": 9727.36
@@ -2065,6 +2086,10 @@
     {
       "timestamp": "2026-12-16T16:14:58Z",
       "value": 8689.28
+    },
+    {
+      "timestamp": "2026-12-16T16:47:10Z",
+      "value": 8662.44
     }
   ]
 }
