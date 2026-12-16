@@ -1,10 +1,10 @@
 {
   "cash": 208.07,
-  "total_value": 9655.27,
+  "total_value": 9670.55,
   "positions": {
     "T": {
       "shares": 82,
-      "current_price": 22.13,
+      "current_price": 22.26,
       "avg_cost": 22.4669
     },
     "MAIN": {
@@ -14,107 +14,128 @@
     },
     "VZ": {
       "shares": 29,
-      "current_price": 47.535,
+      "current_price": 47.585,
       "avg_cost": 44.7643
     },
     "GLD": {
       "shares": 3,
-      "current_price": 332.81,
+      "current_price": 333.87,
       "avg_cost": 395.0067
     },
     "PM": {
       "shares": 3,
-      "current_price": 177.09,
+      "current_price": 177.48,
       "avg_cost": 185.1355
     },
     "ABBV": {
       "shares": 3,
-      "current_price": 286.745,
+      "current_price": 286.56,
       "avg_cost": 252.3579
     },
     "ARCC": {
       "shares": 8,
-      "current_price": 17.715,
+      "current_price": 17.675,
       "avg_cost": 18.7425
     },
     "SCHD": {
       "shares": 10,
       "avg_cost": 32.755,
-      "current_price": 33.19
+      "current_price": 33.175
     },
     "VYM": {
       "shares": 1,
       "avg_cost": 161.66,
-      "current_price": 153.8099
+      "current_price": 153.7449
     },
     "JEPI": {
       "shares": 2,
       "avg_cost": 56.7899,
-      "current_price": 54.575
+      "current_price": 54.5845
     },
     "MO": {
       "shares": 5,
-      "current_price": 74.25,
+      "current_price": 74.485,
       "avg_cost": 65.4815
     },
     "O": {
       "shares": 4,
-      "current_price": 58.1174,
+      "current_price": 58.06,
       "avg_cost": 59.3
     },
     "OHI": {
       "shares": 3,
       "avg_cost": 46.94,
-      "current_price": 47.89
+      "current_price": 48.01
     },
     "ENB": {
       "shares": 2,
       "avg_cost": 50.2,
-      "current_price": 45.855
+      "current_price": 45.7599
     },
     "BTI": {
       "shares": 20,
       "avg_cost": 57.17,
-      "current_price": 56.55
+      "current_price": 56.505
     },
     "WPC": {
       "shares": 3,
       "avg_cost": 65.48,
-      "current_price": 65.34
+      "current_price": 65.19
     },
     "HTGC": {
       "shares": 8,
       "avg_cost": 15.975,
-      "current_price": 15.005
+      "current_price": 15.0203
     }
   },
-  "total_return_pct": -3.45,
+  "total_return_pct": -3.29,
   "total_return_usd": 0.0,
-  "today_pnl": 16.95,
-  "today_pnl_pct": 0.18,
+  "today_pnl": 32.23,
+  "today_pnl_pct": 0.33,
   "total_trades": 27,
   "today_start_value": 9638.32,
   "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T19:24:06Z",
+  "last_action": "Markets mixed but dividends keep flowing. ABBV and MO showing strength, gold dipping - buying opportunity for treasure reserve. Cash position tight at $208, must maintain $200 reserve. No dividend cut",
+  "last_updated": "2026-12-16T20:23:56Z",
   "last_session": {
-    "at": "2026-12-16T19:24:06Z",
+    "at": "2026-12-16T20:23:56Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "ABBV",
+        2.15
+      ],
+      [
+        "PM",
+        -1.67
+      ],
+      [
+        "GLD",
+        -1.54
+      ],
+      [
+        "IBM",
+        1.48
+      ],
+      [
+        "BTI",
+        -1.31
+      ],
+      [
+        "MO",
+        1.16
+      ]
+    ],
     "news_read": [],
-    "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "domain_extra": "VALUE CONTEXT: Fear&Greed=50 (Neutral) \u2014 Moderate sentiment \u2014 stick to fundamentals",
+    "ai_analysis": "Portfolio yielding ~5.5% blended. ARCC, HTGC, JEPI, MO, BTI, OHI all yielding 8%+. GLD down 1.5% - golden opportunity but cash constrained. T, VZ, O, WPC, ENB, BTI, GLD all in red - paper losses but dividends intact. NEVER sell a payer. Cash reserve prevents new positions. Will wait for dividend reinvestment to deploy capital. Scrooge waits, Scrooge collects.",
+    "outlook": "Markets mixed but dividends keep flowing. ABBV and MO showing strength, gold dipping - buying opportunity for treasure reserve. Cash position tight at $208, must maintain $200 reserve. No dividend cuts detected. Patience, laddie - let the compounding work.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T14:46:11Z",
-      "value": 10188.42
-    },
     {
       "timestamp": "2026-07-22T15:14:18Z",
       "value": 10157.47
@@ -2110,6 +2131,10 @@
     {
       "timestamp": "2026-12-16T19:24:06Z",
       "value": 9655.27
+    },
+    {
+      "timestamp": "2026-12-16T20:23:56Z",
+      "value": 9670.55
     }
   ]
 }
