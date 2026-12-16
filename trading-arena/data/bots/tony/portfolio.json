@@ -1,65 +1,86 @@
 {
   "cash": 443.12,
-  "total_value": 4799.0,
+  "total_value": 4927.98,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 44.3252
+      "current_price": 45.53
     },
     "SOXL": {
       "shares": 25,
-      "current_price": 33.965,
+      "current_price": 35.71,
       "avg_cost": 75.8329
     },
     "RKLB": {
       "shares": 6,
-      "current_price": 50.61,
+      "current_price": 53.28,
       "avg_cost": 50.52
     },
     "PLTR": {
       "shares": 3,
-      "current_price": 180.135,
+      "current_price": 182.2,
       "avg_cost": 162.1383
     },
     "NVDA": {
       "shares": 1,
       "avg_cost": 151.1099,
-      "current_price": 119.95
+      "current_price": 121.98
     },
     "AAPL": {
       "shares": 1,
       "avg_cost": 351.305,
-      "current_price": 326.48
+      "current_price": 327.3538
     }
   },
-  "total_return_pct": -52.01,
+  "total_return_pct": -50.72,
   "total_return_usd": 0.0,
-  "today_pnl": -75.04,
-  "today_pnl_pct": -1.54,
+  "today_pnl": 53.94,
+  "today_pnl_pct": 1.11,
   "total_trades": 57,
   "today_start_value": 4874.04,
   "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T18:19:30Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-16T19:18:16Z",
   "last_session": {
-    "at": "2026-12-16T18:19:30Z",
+    "at": "2026-12-16T19:18:16Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "SOXL",
+        18.31
+      ],
+      [
+        "ARM",
+        9.65
+      ],
+      [
+        "AMD",
+        9.02
+      ],
+      [
+        "SMCI",
+        8.3
+      ],
+      [
+        "RKLB",
+        -6.59
+      ],
+      [
+        "ANET",
+        6.53
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T14:05:11Z",
-      "value": 8969.08
-    },
     {
       "timestamp": "2026-07-22T14:43:14Z",
       "value": 8954.06
@@ -2055,6 +2076,10 @@
     {
       "timestamp": "2026-12-16T18:19:30Z",
       "value": 4799.0
+    },
+    {
+      "timestamp": "2026-12-16T19:18:16Z",
+      "value": 4927.98
     }
   ]
 }
