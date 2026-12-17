@@ -2087,6 +2087,42 @@
         "ticker_chg_pct": -0.14,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLF",
+      "shares": 10,
+      "price": 53.38,
+      "total_value": 533.8,
+      "reasoning": "Financial sector benefiting from steepening yield curve and strong bank earnings momentum. XLF up 0.36% today with JPM/BAC/GS all >1%. Adding to position within 25% limit.",
+      "timestamp": "2026-12-17T14:58:41Z",
+      "market_outlook": "Equities firm with financials leading, suggesting risk-on bias. However, VIX and Fear & Greed data unavailable \u2014 maintaining cautious posture. Rising yields pressuring duration (TLT -0.9%) but supporting bank net interest margins. Will monitor incoming inflation and labor data for policy guidance.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.36,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "TLT",
+      "shares": 3,
+      "price": 80.915,
+      "total_value": 242.75,
+      "reasoning": "Long duration down 0.89% today, offering modest entry point for portfolio duration hedge. Data-dependent approach favors accumulating on weakness when yields rise.",
+      "timestamp": "2026-12-17T14:58:41Z",
+      "market_outlook": "Equities firm with financials leading, suggesting risk-on bias. However, VIX and Fear & Greed data unavailable \u2014 maintaining cautious posture. Rising yields pressuring duration (TLT -0.9%) but supporting bank net interest margins. Will monitor incoming inflation and labor data for policy guidance.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.89,
+        "trigger_news": null
+      }
     }
   ]
 }

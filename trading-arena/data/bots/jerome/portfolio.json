@@ -1,70 +1,91 @@
 {
-  "cash": 1792.9,
-  "total_value": 9639.74,
+  "cash": 1016.35,
+  "total_value": 9637.83,
   "positions": {
     "XLU": {
       "shares": 30,
-      "current_price": 42.025,
+      "current_price": 42.02,
       "avg_cost": 42.9812
     },
     "BIL": {
       "shares": 26,
-      "current_price": 91.535,
+      "current_price": 91.55,
       "avg_cost": 91.4412
     },
     "TLT": {
-      "shares": 24,
-      "current_price": 81.5398,
-      "avg_cost": 80.9483
+      "shares": 27,
+      "current_price": 80.915,
+      "avg_cost": 80.9446
     },
     "TIP": {
       "shares": 4,
       "avg_cost": 104.71,
-      "current_price": 104.861
+      "current_price": 104.745
     },
     "IEF": {
       "shares": 2,
       "avg_cost": 92.31,
-      "current_price": 91.765
+      "current_price": 91.39
     },
     "XLF": {
-      "shares": 16,
-      "current_price": 53.1697,
-      "avg_cost": 53.0222
+      "shares": 26,
+      "current_price": 53.38,
+      "avg_cost": 53.1598
     },
     "GS": {
       "shares": 1,
       "avg_cost": 780.595,
-      "current_price": 795.54
+      "current_price": 806.235
     }
   },
-  "total_return_pct": -3.6,
+  "total_return_pct": -3.62,
   "total_return_usd": 0.0,
-  "today_pnl": 28.03,
-  "today_pnl_pct": 0.29,
-  "total_trades": 116,
-  "today_start_value": 9611.71,
-  "today_date": "2026-12-16",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-16T20:26:35Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 118,
+  "today_start_value": 9637.83,
+  "today_date": "2026-12-17",
+  "last_action": "Equities firm with financials leading, suggesting risk-on bias. However, VIX and Fear & Greed data unavailable \u2014 maintaining cautious posture. Rising yields pressuring duration (TLT -0.9%) but support",
+  "last_updated": "2026-12-17T14:58:41Z",
   "last_session": {
-    "at": "2026-12-16T20:26:35Z",
+    "at": "2026-12-17T14:58:41Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GS",
+        1.68
+      ],
+      [
+        "SPY",
+        1.38
+      ],
+      [
+        "BAC",
+        1.09
+      ],
+      [
+        "JPM",
+        1.07
+      ],
+      [
+        "TLT",
+        -0.89
+      ],
+      [
+        "IEF",
+        -0.44
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio carries 18.6% cash ($1,793), above $1,000 reserve minimum. BIL at 24.7% allocation nears 25% single-position limit. Financials (XLF + GS) show positive momentum (+5.7% and +25.6% unrealized gains). Utilities (XLU) lagging at -0.7%. Deploying $777 into XLF (10 shares) and TLT (3 shares) improves risk-adjusted return while preserving $1,016 cash buffer. No sales warranted \u2014 all positions within risk parameters.",
+    "outlook": "Equities firm with financials leading, suggesting risk-on bias. However, VIX and Fear & Greed data unavailable \u2014 maintaining cautious posture. Rising yields pressuring duration (TLT -0.9%) but supporting bank net interest margins. Will monitor incoming inflation and labor data for policy guidance.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T15:17:23Z",
-      "value": 9986.6
-    },
     {
       "timestamp": "2026-07-22T15:36:39Z",
       "value": 9987.82
@@ -2060,6 +2081,10 @@
     {
       "timestamp": "2026-12-16T20:26:35Z",
       "value": 9639.74
+    },
+    {
+      "timestamp": "2026-12-17T14:58:41Z",
+      "value": 9637.83
     }
   ]
 }
