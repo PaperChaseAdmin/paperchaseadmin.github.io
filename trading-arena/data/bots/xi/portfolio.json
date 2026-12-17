@@ -1,80 +1,106 @@
 {
-  "cash": 512.45,
-  "total_value": 8346.37,
+  "cash": 919.26,
+  "total_value": 8293.58,
   "positions": {
     "BABA": {
       "shares": 23,
-      "current_price": 84.1983,
+      "current_price": 83.355,
       "avg_cost": 97.0536
     },
     "JD": {
       "shares": 96,
-      "current_price": 26.43,
+      "current_price": 26.285,
       "avg_cost": 26.3597
     },
     "PDD": {
       "shares": 21,
-      "current_price": 86.79,
+      "current_price": 86.28,
       "avg_cost": 78.521
-    },
-    "NTES": {
-      "shares": 5,
-      "avg_cost": 99.603,
-      "current_price": 106.535
     },
     "BIDU": {
       "shares": 10,
-      "current_price": 62.5,
+      "current_price": 62.1495,
       "avg_cost": 64.175
     },
     "BILI": {
       "shares": 21,
-      "current_price": 12.535,
+      "current_price": 12.48,
       "avg_cost": 12.1461
     },
     "NIO": {
       "shares": 20,
       "avg_cost": 2.277,
-      "current_price": 2.5599
+      "current_price": 2.535
     },
     "TME": {
       "shares": 4,
       "avg_cost": 10.365,
-      "current_price": 10.445
+      "current_price": 10.32
     },
     "IQ": {
       "shares": 50,
       "avg_cost": 0.4722,
-      "current_price": 0.4721
+      "current_price": 0.4694
+    },
+    "XPEV": {
+      "shares": 1,
+      "avg_cost": 8.88,
+      "current_price": 8.88
+    },
+    "LI": {
+      "shares": 10,
+      "avg_cost": 11.401,
+      "current_price": 11.401
     }
   },
-  "total_return_pct": -16.54,
+  "total_return_pct": -17.06,
   "total_return_usd": 0.0,
-  "today_pnl": 43.09,
-  "today_pnl_pct": 0.52,
-  "total_trades": 80,
+  "today_pnl": -9.7,
+  "today_pnl_pct": -0.12,
+  "total_trades": 83,
   "today_start_value": 8303.28,
   "today_date": "2026-12-17",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-17T16:32:12Z",
+  "last_action": "Bullish on Chinese ADRs. The underlying strength in the tech and EV sectors is evident despite Western skepticism. Momentum is building in fintech and smart mobility.",
+  "last_updated": "2026-12-17T18:04:12Z",
   "last_session": {
-    "at": "2026-12-17T16:32:12Z",
+    "at": "2026-12-17T18:04:12Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IQ",
+        4.31
+      ],
+      [
+        "XPEV",
+        3.07
+      ],
+      [
+        "FUTU",
+        3.04
+      ],
+      [
+        "BIDU",
+        1.15
+      ],
+      [
+        "NTES",
+        -1.07
+      ],
+      [
+        "FXI",
+        0.81
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is showing selective strength. While some legacy tech is consolidating, the high-growth sectors like XPEV and FUTU are leading the charge. I am rotating out of slower-moving gaming stocks to capitalize on the momentum in the new economy. The long-term trajectory for China's national champions remains upward.",
+    "outlook": "Bullish on Chinese ADRs. The underlying strength in the tech and EV sectors is evident despite Western skepticism. Momentum is building in fintech and smart mobility.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T16:13:18Z",
-      "value": 10145.91
-    },
     {
       "timestamp": "2026-07-22T16:36:19Z",
       "value": 10134.49
@@ -2070,6 +2096,10 @@
     {
       "timestamp": "2026-12-17T16:32:12Z",
       "value": 8346.37
+    },
+    {
+      "timestamp": "2026-12-17T18:04:12Z",
+      "value": 8293.58
     }
   ]
 }
