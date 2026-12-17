@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T18:00:25Z",
+  "updated_at": "2026-12-17T23:43:33Z",
   "last_prediction_date": "2026-12-17",
-  "last_settle_date": "2026-12-15",
+  "last_settle_date": "2026-12-17",
   "tools": {
     "market_sentinel": {
       "label": "Market Sentinel",
-      "total": 106,
-      "correct": 84,
-      "accuracy_pct": 79.2,
+      "total": 108,
+      "correct": 86,
+      "accuracy_pct": 79.6,
       "predictions": [
         {
           "date": "2026-06-22",
@@ -2881,9 +2881,10 @@
           "prediction": "up",
           "confidence": 75,
           "signal": "Bullish market mood and strong performance in tech stocks",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": true,
+          "settled": true,
+          "change_pct": 3.19
         },
         {
           "date": "2026-12-17",
@@ -2891,9 +2892,10 @@
           "prediction": "up",
           "confidence": 80,
           "signal": "Significant gains in tech sector and positive AI trade sentiment",
-          "actual": null,
-          "correct": null,
-          "settled": false
+          "actual": "up",
+          "correct": true,
+          "settled": true,
+          "change_pct": 4.14
         },
         {
           "date": "2026-12-17",
