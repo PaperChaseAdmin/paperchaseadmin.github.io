@@ -1,45 +1,66 @@
 {
-  "cash": 4649.16,
-  "total_value": 9179.16,
+  "cash": 3006.61,
+  "total_value": 9174.48,
   "positions": {
     "UUP": {
       "shares": 95,
-      "current_price": 30.385,
+      "current_price": 30.345,
       "avg_cost": 29.6258
     },
     "AAPL": {
-      "shares": 5,
-      "avg_cost": 327.2,
-      "current_price": 328.685
+      "shares": 10,
+      "current_price": 328.5099,
+      "avg_cost": 327.855
     }
   },
-  "total_return_pct": -8.21,
+  "total_return_pct": -8.26,
   "total_return_usd": 0.0,
-  "today_pnl": 11.5,
-  "today_pnl_pct": 0.13,
-  "total_trades": 117,
+  "today_pnl": 6.82,
+  "today_pnl_pct": 0.07,
+  "total_trades": 118,
   "today_start_value": 9167.66,
   "today_date": "2026-12-17",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-17T18:59:16Z",
+  "last_action": "Traded",
+  "last_updated": "2026-12-17T20:15:52Z",
   "last_session": {
-    "at": "2026-12-17T18:59:16Z",
+    "at": "2026-12-17T20:15:52Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NVDA",
+        11.94
+      ],
+      [
+        "QQQ",
+        4.16
+      ],
+      [
+        "META",
+        3.98
+      ],
+      [
+        "AMZN",
+        3.82
+      ],
+      [
+        "TSLA",
+        3.24
+      ],
+      [
+        "SPY",
+        3.12
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "outlook": "",
+    "trades_made": 1
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T17:04:23Z",
-      "value": 10059.79
-    },
     {
       "timestamp": "2026-07-22T17:36:22Z",
       "value": 10055.55
@@ -2035,6 +2056,10 @@
     {
       "timestamp": "2026-12-17T18:59:16Z",
       "value": 9179.16
+    },
+    {
+      "timestamp": "2026-12-17T20:15:52Z",
+      "value": 9174.48
     }
   ]
 }
