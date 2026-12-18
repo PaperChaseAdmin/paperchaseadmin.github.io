@@ -1,45 +1,66 @@
 {
-  "cash": 3006.61,
-  "total_value": 9201.86,
+  "cash": 3697.73,
+  "total_value": 9254.24,
   "positions": {
     "UUP": {
       "shares": 95,
-      "current_price": 30.43,
+      "current_price": 30.455,
       "avg_cost": 29.6258
     },
-    "AAPL": {
-      "shares": 10,
-      "current_price": 330.44,
-      "avg_cost": 327.855
+    "GLD": {
+      "shares": 8,
+      "avg_cost": 332.91,
+      "current_price": 332.91
     }
   },
-  "total_return_pct": -7.98,
+  "total_return_pct": -7.46,
   "total_return_usd": 0.0,
-  "today_pnl": 0.0,
-  "today_pnl_pct": 0.0,
-  "total_trades": 118,
+  "today_pnl": 52.38,
+  "today_pnl_pct": 0.57,
+  "total_trades": 120,
   "today_start_value": 9201.86,
   "today_date": "2026-12-18",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-18T14:38:10Z",
+  "last_action": "Dollar strength + gold weakness + risk-on equities = unstable equilibrium. Either dollar breaks (gold rips) or risk-off hits (dollar rips, equities crash). Positioned for gold asymmetry.",
+  "last_updated": "2026-12-18T16:03:14Z",
   "last_session": {
-    "at": "2026-12-18T14:38:10Z",
+    "at": "2026-12-18T16:03:14Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "TSLA",
+        3.47
+      ],
+      [
+        "AMZN",
+        2.09
+      ],
+      [
+        "XLE",
+        1.87
+      ],
+      [
+        "GLD",
+        -1.85
+      ],
+      [
+        "META",
+        1.42
+      ],
+      [
+        "XLF",
+        1.35
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "Portfolio -7.98% demands aggressive rebalancing. UUP working (+$78), AAPL dead money. GLD at $332 offers convexity: limited downside from here, explosive upside if fiscal/monetary credibility cracks. 8 shares = $2,663 (29% portfolio) - concentrated but within 50% limit. Cash post-trades: ~$3006 - $2663 + $3354 = $3697, well above $300 reserve.",
+    "outlook": "Dollar strength + gold weakness + risk-on equities = unstable equilibrium. Either dollar breaks (gold rips) or risk-off hits (dollar rips, equities crash). Positioned for gold asymmetry.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-22T18:05:37Z",
-      "value": 10045.59
-    },
     {
       "timestamp": "2026-07-22T18:22:02Z",
       "value": 10033.16
@@ -2035,6 +2056,10 @@
     {
       "timestamp": "2026-12-18T14:38:10Z",
       "value": 9201.86
+    },
+    {
+      "timestamp": "2026-12-18T16:03:14Z",
+      "value": 9254.24
     }
   ]
 }

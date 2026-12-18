@@ -2123,6 +2123,42 @@
         "ticker_chg_pct": 0.59,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GLD",
+      "shares": 8,
+      "price": 332.91,
+      "total_value": 2663.28,
+      "reasoning": "Gold pulling back -1.85% while dollar strengthens (UUP +0.38%). This divergence signals complacency. If systemic risk emerges, gold catches violent bid. Reflexivity: lower prices attract forced selling, then snapback. Concentrated macro bet on monetary disorder.",
+      "timestamp": "2026-12-18T16:03:14Z",
+      "market_outlook": "Dollar strength + gold weakness + risk-on equities = unstable equilibrium. Either dollar breaks (gold rips) or risk-off hits (dollar rips, equities crash). Positioned for gold asymmetry.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.85,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "AAPL",
+      "shares": 10,
+      "price": 335.44,
+      "total_value": 3354.4,
+      "reasoning": "Tech leadership rotating - NVDA down, TSLA up 3.5%. AAPL only +$75 on 10 shares. Capital better deployed in macro dislocation (GLD). Take profit, reduce single-stock risk, increase macro optionality.",
+      "timestamp": "2026-12-18T16:03:14Z",
+      "market_outlook": "Dollar strength + gold weakness + risk-on equities = unstable equilibrium. Either dollar breaks (gold rips) or risk-off hits (dollar rips, equities crash). Positioned for gold asymmetry.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 2.05,
+        "trigger_news": null
+      }
     }
   ]
 }
