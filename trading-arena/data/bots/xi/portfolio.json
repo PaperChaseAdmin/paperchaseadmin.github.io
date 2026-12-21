@@ -1,85 +1,106 @@
 {
-  "cash": 919.26,
-  "total_value": 8415.54,
+  "cash": 798.96,
+  "total_value": 8405.2,
   "positions": {
     "BABA": {
-      "shares": 23,
-      "current_price": 85.15,
+      "shares": 18,
+      "current_price": 85.07,
       "avg_cost": 97.0536
     },
     "JD": {
       "shares": 96,
-      "current_price": 26.345,
+      "current_price": 26.28,
       "avg_cost": 26.3597
     },
     "PDD": {
       "shares": 21,
-      "current_price": 87.855,
+      "current_price": 87.825,
       "avg_cost": 78.521
     },
     "BIDU": {
       "shares": 10,
-      "current_price": 63.525,
+      "current_price": 63.42,
       "avg_cost": 64.175
     },
     "BILI": {
-      "shares": 21,
-      "current_price": 13.115,
-      "avg_cost": 12.1461
+      "shares": 41,
+      "current_price": 13.095,
+      "avg_cost": 12.609
     },
     "NIO": {
       "shares": 20,
       "avg_cost": 2.277,
-      "current_price": 2.775
+      "current_price": 2.7601
     },
     "TME": {
       "shares": 4,
       "avg_cost": 10.365,
-      "current_price": 10.4423
+      "current_price": 10.435
     },
     "IQ": {
       "shares": 50,
       "avg_cost": 0.4722,
-      "current_price": 0.4759
+      "current_price": 0.4834
     },
     "XPEV": {
-      "shares": 1,
-      "avg_cost": 8.88,
-      "current_price": 10.125
+      "shares": 11,
+      "current_price": 10.12,
+      "avg_cost": 10.0073
     },
     "LI": {
-      "shares": 10,
-      "avg_cost": 11.401,
-      "current_price": 12.19
+      "shares": 25,
+      "current_price": 12.17,
+      "avg_cost": 11.8624
     }
   },
-  "total_return_pct": -15.84,
+  "total_return_pct": -15.95,
   "total_return_usd": 0.0,
-  "today_pnl": -72.68,
-  "today_pnl_pct": -0.86,
-  "total_trades": 83,
+  "today_pnl": -83.02,
+  "today_pnl_pct": -0.98,
+  "total_trades": 87,
   "today_start_value": 8488.22,
   "today_date": "2026-12-21",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-21T18:18:38Z",
+  "last_action": "Bullish on Chinese ADRs. The momentum in the EV sector (XPEV, LI, NIO) suggests that capital is rotating into high-growth tech leaders. The West continues to misprice these assets.",
+  "last_updated": "2026-12-21T18:45:17Z",
   "last_session": {
-    "at": "2026-12-21T18:18:38Z",
+    "at": "2026-12-21T18:45:17Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "XPEV",
+        8.24
+      ],
+      [
+        "LI",
+        4.19
+      ],
+      [
+        "NIO",
+        3.46
+      ],
+      [
+        "BILI",
+        3.27
+      ],
+      [
+        "IQ",
+        3.21
+      ],
+      [
+        "TIGR",
+        2.14
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The watchlist is showing broad strength across the board, particularly in the EV and internet sectors. While my overall portfolio return is down, the individual strength of PDD, NIO, and now XPEV proves my thesis. I am rotating capital from the lagging BABA position into the high-momentum EV leaders to accelerate recovery.",
+    "outlook": "Bullish on Chinese ADRs. The momentum in the EV sector (XPEV, LI, NIO) suggests that capital is rotating into high-growth tech leaders. The West continues to misprice these assets.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-23T18:59:55Z",
-      "value": 9980.69
-    },
     {
       "timestamp": "2026-07-24T13:53:02Z",
       "value": 10006.77
@@ -2075,6 +2096,10 @@
     {
       "timestamp": "2026-12-21T18:18:38Z",
       "value": 8415.54
+    },
+    {
+      "timestamp": "2026-12-21T18:45:17Z",
+      "value": 8405.2
     }
   ]
 }
