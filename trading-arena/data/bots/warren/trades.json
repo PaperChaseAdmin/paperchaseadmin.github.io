@@ -971,6 +971,42 @@
         "ticker_chg_pct": -1.72,
         "trigger_news": null
       }
+    },
+    {
+      "action": "SELL",
+      "ticker": "JPM",
+      "shares": 1,
+      "price": 304.8301,
+      "total_value": 304.83,
+      "reasoning": "Trimming a position that is currently underperforming my cost basis to preserve capital for higher-conviction opportunities.",
+      "timestamp": "2026-12-21T14:32:07Z",
+      "market_outlook": "Neutral",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.2,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "MCD",
+      "shares": 1,
+      "price": 282.0,
+      "total_value": 282.0,
+      "reasoning": "Adding a classic consumer staple with a dominant brand and predictable cash flows while it shows slight downward price movement.",
+      "timestamp": "2026-12-21T14:32:07Z",
+      "market_outlook": "Neutral",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.47,
+        "trigger_news": null
+      }
     }
   ]
 }
