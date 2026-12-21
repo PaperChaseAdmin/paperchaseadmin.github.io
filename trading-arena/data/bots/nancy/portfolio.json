@@ -1,55 +1,71 @@
 {
-  "cash": 713.46,
-  "total_value": 8520.88,
+  "cash": 4976.31,
+  "total_value": 8458.43,
   "positions": {
     "NVDA": {
       "shares": 17,
-      "current_price": 142.58,
+      "current_price": 141.525,
       "avg_cost": 139.5007
-    },
-    "AMD": {
-      "shares": 6,
-      "current_price": 500.14,
-      "avg_cost": 439.4434
-    },
-    "MU": {
-      "shares": 2,
-      "avg_cost": 771.33,
-      "current_price": 798.265
     },
     "AVGO": {
       "shares": 2,
       "avg_cost": 352.725,
-      "current_price": 393.095
+      "current_price": 392.36
+    },
+    "GOOGL": {
+      "shares": 1,
+      "avg_cost": 291.47,
+      "current_price": 291.47
     }
   },
-  "total_return_pct": -14.79,
+  "total_return_pct": -15.42,
   "total_return_usd": 0.0,
-  "today_pnl": -113.77,
-  "today_pnl_pct": -1.32,
-  "total_trades": 73,
+  "today_pnl": -176.22,
+  "today_pnl_pct": -2.04,
+  "total_trades": 76,
   "today_start_value": 8634.65,
   "today_date": "2026-12-21",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-21T16:04:53Z",
+  "last_action": "Bullish on Big Tech and AI infrastructure; Bearish on lagging semiconductor equipment stocks.",
+  "last_updated": "2026-12-21T16:33:13Z",
   "last_session": {
-    "at": "2026-12-21T16:04:53Z",
+    "at": "2026-12-21T16:33:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AMAT",
+        -5.06
+      ],
+      [
+        "LRCX",
+        -4.87
+      ],
+      [
+        "QCOM",
+        -3.73
+      ],
+      [
+        "AMD",
+        -3.53
+      ],
+      [
+        "GOOGL",
+        3.19
+      ],
+      [
+        "MSFT",
+        2.78
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is bifurcating. While the equipment makers like AMAT and LRCX are seeing a sharp sell-off, the software and platform giants (MSFT, GOOGL) are ripping higher. This tells me the money is flowing directly into the AI application layer. I am rotating out of my underperforming AMD and MU positions to double down on the momentum leaders. My instincts tell me the semiconductor dip in equipment is a temporary shakeout before the next massive wave of government-backed tech spending.",
+    "outlook": "Bullish on Big Tech and AI infrastructure; Bearish on lagging semiconductor equipment stocks.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-07-23T13:36:51Z",
-      "value": 10284.48
-    },
     {
       "timestamp": "2026-07-23T14:05:51Z",
       "value": 10303.95
@@ -2045,6 +2061,10 @@
     {
       "timestamp": "2026-12-21T16:04:53Z",
       "value": 8520.88
+    },
+    {
+      "timestamp": "2026-12-21T16:33:13Z",
+      "value": 8458.43
     }
   ]
 }
