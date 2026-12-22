@@ -1,55 +1,76 @@
 {
   "cash": 358.24,
-  "total_value": 9139.53,
+  "total_value": 9145.47,
   "positions": {
     "UUP": {
       "shares": 95,
-      "current_price": 29.685,
+      "current_price": 29.68,
       "avg_cost": 29.6258
     },
     "GLD": {
       "shares": 13,
-      "current_price": 328.46,
+      "current_price": 328.84,
       "avg_cost": 331.5361
     },
     "XLE": {
       "shares": 22,
       "avg_cost": 61.445,
-      "current_price": 61.365
+      "current_price": 61.405
     },
     "AAPL": {
       "shares": 1,
       "avg_cost": 341.01,
-      "current_price": 341.21
+      "current_price": 341.8
     }
   },
-  "total_return_pct": -8.6,
+  "total_return_pct": -8.55,
   "total_return_usd": 0.0,
-  "today_pnl": -11.65,
-  "today_pnl_pct": -0.13,
+  "today_pnl": -5.71,
+  "today_pnl_pct": -0.06,
   "total_trades": 123,
   "today_start_value": 9151.18,
   "today_date": "2026-12-22",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-22T18:09:56Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-22T18:38:34Z",
   "last_session": {
-    "at": "2026-12-22T18:09:56Z",
+    "at": "2026-12-22T18:38:34Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "NVDA",
+        -4.51
+      ],
+      [
+        "EEM",
+        -1.84
+      ],
+      [
+        "QQQ",
+        -1.64
+      ],
+      [
+        "META",
+        1.52
+      ],
+      [
+        "XLE",
+        1.41
+      ],
+      [
+        "BAC",
+        -1.11
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-10T18:10:38Z",
-      "value": 10181.56
-    },
     {
       "timestamp": "2026-08-11T13:42:36Z",
       "value": 10183.31
@@ -2045,6 +2066,10 @@
     {
       "timestamp": "2026-12-22T18:09:56Z",
       "value": 9139.53
+    },
+    {
+      "timestamp": "2026-12-22T18:38:34Z",
+      "value": 9145.47
     }
   ]
 }
