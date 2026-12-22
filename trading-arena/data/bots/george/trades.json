@@ -2159,6 +2159,42 @@
         "ticker_chg_pct": 2.05,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "GLD",
+      "shares": 5,
+      "price": 329.3378,
+      "total_value": 1646.69,
+      "reasoning": "Gold holding relatively flat (-0.58%) while Nasdaq crashes -4.4% on NVDA. Classic risk-off divergence. Institutions rotating into real assets as tech bubble deflates. Adding to core macro hedge at $329.",
+      "timestamp": "2026-12-22T17:09:07Z",
+      "market_outlook": "Tech leadership cracking. NVDA -4.4% is the canary. Mag7 reflexivity reversing - passive flows that inflated the bubble now accelerate the unwind. Gold and energy are the only sectors with institutional sponsorship. Dollar rangebound. Positioning for risk-off rotation into hard assets.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.58,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "XLE",
+      "shares": 22,
+      "price": 61.445,
+      "total_value": 1351.79,
+      "reasoning": "Energy sector showing true relative strength (+1.47%) while broad market sells off. XLE at $61.45 breaking out. Reflexivity: energy underinvestment + strategic reserve refill + geopolitical risk = structural bid. Concentrated bet on commodity supercycle.",
+      "timestamp": "2026-12-22T17:09:07Z",
+      "market_outlook": "Tech leadership cracking. NVDA -4.4% is the canary. Mag7 reflexivity reversing - passive flows that inflated the bubble now accelerate the unwind. Gold and energy are the only sectors with institutional sponsorship. Dollar rangebound. Positioning for risk-off rotation into hard assets.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 1.47,
+        "trigger_news": null
+      }
     }
   ]
 }
