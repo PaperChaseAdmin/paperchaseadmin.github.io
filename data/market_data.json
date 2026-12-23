@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:59:56Z",
+  "updated_at": "2026-12-23T11:59:57Z",
   "crypto": {
     "fear_greed": {
       "value": 10,
@@ -11,139 +11,165 @@
       {
         "symbol": "BTC",
         "name": "Bitcoin",
-        "price_usd": 47213,
-        "change_24h": 3.61,
-        "market_cap": 950130568221,
-        "volume_24h": 35236126681
+        "price_usd": 47201,
+        "change_24h": 4.37,
+        "market_cap": 949887573359,
+        "volume_24h": 33507536619
       },
       {
         "symbol": "ETH",
         "name": "Ethereum",
-        "price_usd": 1522.86,
-        "change_24h": 2.26,
-        "market_cap": 186290492526,
-        "volume_24h": 12675390573
+        "price_usd": 1518.24,
+        "change_24h": 3.53,
+        "market_cap": 185724802524,
+        "volume_24h": 11659410210
       },
       {
         "symbol": "BNB",
         "name": "BNB",
-        "price_usd": 451.05,
-        "change_24h": 1.58,
-        "market_cap": 59316196243,
-        "volume_24h": 557267468
+        "price_usd": 450.6,
+        "change_24h": 1.94,
+        "market_cap": 59257736230,
+        "volume_24h": 552727018
       },
       {
         "symbol": "XRP",
         "name": "XRP",
-        "price_usd": 0.766745,
-        "change_24h": 1.69,
-        "market_cap": 48877405385,
-        "volume_24h": 1636723629
+        "price_usd": 0.765116,
+        "change_24h": 2.88,
+        "market_cap": 48773575666,
+        "volume_24h": 1622943525
       },
       {
         "symbol": "SOL",
         "name": "Solana",
-        "price_usd": 58.63,
-        "change_24h": 1.46,
-        "market_cap": 34972011654,
-        "volume_24h": 3434969877
+        "price_usd": 59.03,
+        "change_24h": 2.96,
+        "market_cap": 35211514779,
+        "volume_24h": 3956952069
       },
       {
         "symbol": "DOGE",
         "name": "Dogecoin",
-        "price_usd": 0.04952814,
-        "change_24h": 3.4,
-        "market_cap": 7786049732,
-        "volume_24h": 497698230
+        "price_usd": 0.04939613,
+        "change_24h": 3.89,
+        "market_cap": 7765298061,
+        "volume_24h": 483313059
       },
       {
         "symbol": "LINK",
         "name": "Chainlink",
-        "price_usd": 7.68,
-        "change_24h": 0.41,
-        "market_cap": 5976691784,
-        "volume_24h": 170940461
+        "price_usd": 7.67,
+        "change_24h": 1.14,
+        "market_cap": 5964621108,
+        "volume_24h": 163034999
       },
       {
         "symbol": "ADA",
         "name": "Cardano",
-        "price_usd": 0.126556,
-        "change_24h": 0.61,
-        "market_cap": 4760453672,
-        "volume_24h": 348457816
+        "price_usd": 0.126848,
+        "change_24h": 1.9,
+        "market_cap": 4771443054,
+        "volume_24h": 365673255
       },
       {
         "symbol": "AVAX",
         "name": "Avalanche",
-        "price_usd": 5.69,
-        "change_24h": -0.29,
-        "market_cap": 2543410985,
-        "volume_24h": 164978660
+        "price_usd": 5.68,
+        "change_24h": 0.21,
+        "market_cap": 2538321327,
+        "volume_24h": 168608433
       }
     ],
     "top_mentioned": [],
     "news": [
       {
-        "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+        "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
         "source": "CoinDesk",
-        "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-        "published": "Tue, 22 Dec 2026 22:04:29 +0000",
+        "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+        "published": "Wed, 23 Dec 2026 11:05:30 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+        "published": "Wed, 23 Dec 2026 06:43:02 +0000",
+        "assets": [
+          "BTC"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+        "source": "CoinDesk",
+        "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+        "published": "Wed, 23 Dec 2026 06:02:31 +0000",
+        "assets": [
+          "ETH"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 23 Dec 2026 11:46:08 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "How to survive a merry little crypto interrogation this Christmas",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 23 Dec 2026 11:00:00 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+        "source": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 23 Dec 2026 10:44:56 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+        "published": "Wed, 23 Dec 2026 11:38:12 +0000",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+        "source": "Decrypt",
+        "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+        "published": "Wed, 23 Dec 2026 10:43:50 +0000",
         "assets": [
           "BTC"
         ],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
-      },
-      {
-        "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-        "published": "Tue, 22 Dec 2026 16:39:20 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-        "source": "CoinDesk",
-        "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-        "published": "Tue, 22 Dec 2026 16:28:39 +0000",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Governments take services offline as AI hackers threaten Christmas",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Wed, 23 Dec 2026 04:07:23 +0000",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Wed, 23 Dec 2026 00:55:18 +0000",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 22 Dec 2026 23:02:28 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
       },
       {
         "title": "Five of the Best-Performing Crypto Stocks of 2026",
@@ -156,53 +182,34 @@
         "color": "yellow"
       },
       {
-        "title": "Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI",
-        "source": "Decrypt",
-        "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
-        "published": "Tue, 22 Dec 2026 17:01:03 +0000",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-        "source": "Decrypt",
-        "url": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
-        "published": "Tue, 22 Dec 2026 16:01:02 +0000",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "Hong Kong crypto users could face a 24-hour wait to withdraw funds to new wallets",
+        "title": "Circle’s $300 million bet on derivatives trading faces a $200 million liquidity test",
         "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/hong-kong-crypto-users-could-face-a-24-hour-wait-to-withdraw-funds-to-new-wallets/",
-        "published": "Wed, 23 Dec 2026 04:40:45 +0000",
+        "url": "https://cryptoslate.com/circles-300-million-bet-on-derivatives-trading-faces-a-200-million-liquidity-test/",
+        "published": "Wed, 23 Dec 2026 11:30:42 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
-        "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+        "title": "SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price",
         "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
-        "published": "Wed, 23 Dec 2026 02:30:51 +0000",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
-        "source": "CryptoSlate",
-        "url": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
-        "published": "Wed, 23 Dec 2026 01:10:05 +0000",
+        "url": "https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/",
+        "published": "Wed, 23 Dec 2026 10:10:52 +0000",
         "assets": [
-          "BTC",
-          "ETH"
+          "SOL"
+        ],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments",
+        "source": "CryptoSlate",
+        "url": "https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/",
+        "published": "Wed, 23 Dec 2026 08:55:04 +0000",
+        "assets": [
+          "SOL"
         ],
         "sentiment": "Neutral",
         "score": 0.0,
@@ -210,7 +217,7 @@
       }
     ],
     "news_sentiment": {
-      "score": -0.167,
+      "score": 0.083,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -223,26 +230,26 @@
     },
     "news_summary": {
       "outlook": "Mixed",
-      "summary": "Mixed: 9 bullish vs 6 bearish signals detected across crypto news data."
+      "summary": "Mixed: 3 bullish vs 4 bearish signals detected across crypto news data."
     },
     "fourchain": {
       "thread_count": 201,
-      "active_threads": 151,
+      "active_threads": 157,
       "mentions": {
-        "BTC": 12,
+        "BTC": 14,
         "XRP": 7,
         "ETH": 1
       },
-      "bullish_hits": 77,
+      "bullish_hits": 70,
       "bearish_hits": 44,
-      "bullish_pct": 64,
+      "bullish_pct": 61,
       "top_coin": "BTC",
       "top_posts": [
         "/smg/ - stock market general queen edition &gt;educational sites: https://www.investopedia.com &gt;financial tv streams:",
         "/gme/ - settle in for comfy (festive) weekend edition &gt;basic information &gt;gme.cac site redacted due to aids https:",
+        "/smg/ - stock market general rip van winkle edition &gt;educational sites: https://www.investopedia.com &gt;financial tv",
         "/smg/ - stock market general orca edition &gt;educational sites: https://www.investopedia.com &gt;financial tv streams: ",
-        "/smg/ - stock market general down but not out edition &gt;educational sites: https://www.investopedia.com/ https://www.k",
-        "/smg/ - stock market general field of glory 2 medieval edition &gt;educational sites: https://www.investopedia.com/ http"
+        "/smg/ - stock market general down but not out edition &gt;educational sites: https://www.investopedia.com/ https://www.k"
       ]
     },
     "cg_trending": [
@@ -251,73 +258,73 @@
         "name": "Zcash",
         "rank": 11,
         "score": 0,
-        "change_24h": 17.87
+        "change_24h": 15.76
+      },
+      {
+        "symbol": "DIA",
+        "name": "DIA",
+        "rank": 569,
+        "score": 1,
+        "change_24h": 120.26
+      },
+      {
+        "symbol": "ONDO",
+        "name": "Ondo",
+        "rank": 71,
+        "score": 2,
+        "change_24h": 0.97
       },
       {
         "symbol": "BTC",
         "name": "Bitcoin",
         "rank": 1,
-        "score": 1,
-        "change_24h": 3.49
-      },
-      {
-        "symbol": "STRK",
-        "name": "Starknet",
-        "rank": 100,
-        "score": 2,
-        "change_24h": 8.99
-      },
-      {
-        "symbol": "ONDO",
-        "name": "Ondo",
-        "rank": 72,
         "score": 3,
-        "change_24h": 0.8
+        "change_24h": 3.95
       },
       {
-        "symbol": "HYPE",
-        "name": "Hyperliquid",
-        "rank": 10,
+        "symbol": "WLFI",
+        "name": "World Liberty Financial",
+        "rank": 146,
         "score": 4,
-        "change_24h": 1.43
-      },
-      {
-        "symbol": "LIT",
-        "name": "Lighter",
-        "rank": 87,
-        "score": 5,
-        "change_24h": -6.61
+        "change_24h": 19.58
       },
       {
         "symbol": "VVV",
         "name": "Venice Token",
         "rank": 51,
+        "score": 5,
+        "change_24h": 2.83
+      },
+      {
+        "symbol": "GEN",
+        "name": "GenLayer",
+        "rank": 719,
         "score": 6,
-        "change_24h": -0.45
+        "change_24h": -7.59
       }
     ]
   },
   "stocks": {
     "indices": {
       "sp500": {
-        "value": 7318.07,
-        "change_24h": -0.42
+        "value": 7349.16,
+        "change_24h": 0.66
       },
       "nasdaq": {
-        "value": 24745.98,
-        "change_24h": -1.08
+        "value": 25017.28,
+        "change_24h": 0.52
       },
       "dow": {
         "value": 49799.83,
         "change_24h": 0.45
       },
       "vix": {
-        "value": 17.35,
-        "change_24h": 2.06
+        "value": 17.24,
+        "change_24h": 1.41
       }
     },
     "market_mood": {
-      "score": -0.234,
+      "score": 0.133,
       "label": "Neutral",
       "color": "yellow"
     },
@@ -353,9 +360,9 @@
         "change_24h": 1.98
       },
       {
-        "symbol": "META",
-        "price_usd": 722.49,
-        "change_24h": 1.41
+        "symbol": "AMD",
+        "price_usd": 504.94,
+        "change_24h": -1.54
       },
       {
         "symbol": "PLTR",
@@ -371,14 +378,24 @@
     "top_mentioned": [],
     "news": [
       {
-        "title": "India’s Company Bond Rush Sets Stage for Record December Quarter",
+        "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
         "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
-        "published": "Wed, 23 Dec 2026 04:40:10 GMT",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+        "published": "Wed, 23 Dec 2026 11:33:12 GMT",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
+      },
+      {
+        "title": "Narco Killings Quadruple in Bolivia Amid US-Backed Crackdown",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/narco-killings-quadruple-in-bolivia-amid-us-backed-crackdown",
+        "published": "Wed, 23 Dec 2026 11:30:00 GMT",
+        "assets": [],
+        "sentiment": "Bearish",
+        "score": -1.0,
+        "color": "red"
       },
       {
         "title": "Soybeans Rise on Brazil Weather During Choppy Christmas Trade",
@@ -391,11 +408,23 @@
         "color": "green"
       },
       {
-        "title": "Trump Signals Skepticism With 10 Days to Sign or Veto US Chip Bill",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-asia-trade-12-23-2026-video",
-        "published": "Wed, 23 Dec 2026 04:17:35 GMT",
+        "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "published": "Tue, 22 Dec 2026 22:38:03 GMT",
         "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+        "published": "Wed, 23 Dec 2026 08:46:15 GMT",
+        "assets": [
+          "NVDA"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
@@ -411,186 +440,171 @@
         "color": "green"
       },
       {
-        "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-        "published": "Wed, 23 Dec 2026 04:45:19 GMT",
+        "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 11:52:00 GMT",
+        "assets": [],
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "color": "yellow"
+      },
+      {
+        "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+        "source": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 11:19:00 GMT",
         "assets": [],
         "sentiment": "Bearish",
         "score": -1.0,
         "color": "red"
       },
       {
-        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-        "published": "Tue, 22 Dec 2026 23:45:21 GMT",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
         "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 01:00:00 GMT",
-        "assets": [],
+        "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+        "published": "Wed, 23 Dec 2026 11:16:00 GMT",
+        "assets": [
+          "SPY"
+        ],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 00:30:00 GMT",
-        "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
-      },
-      {
-        "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-        "source": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-        "published": "Wed, 23 Dec 2026 00:16:00 GMT",
-        "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
-      },
-      {
-        "title": "Amentum: Improving Growth Prospects, Nuclear Opportunity And An Attractive Valuation",
+        "title": "Bitmine: A Speculative Buy On An Ethereum Recovery",
         "source": "SeekingAlpha",
-        "url": "https://seekingalpha.com/article/4979853-amentum-improving-growth-prospects-nuclear-opportunity-and-an-attractive-valuation?source=feed_all_articles",
-        "published": "Tue, 22 Dec 2026 23:54:23 -0500",
+        "url": "https://seekingalpha.com/article/4979910-bitmine-a-speculative-buy-on-an-ethereum-recovery?source=feed_all_articles",
+        "published": "Wed, 23 Dec 2026 06:52:14 -0500",
+        "assets": [],
+        "sentiment": "Bullish",
+        "score": 0.6,
+        "color": "green"
+      },
+      {
+        "title": "Targa Resources: A Dividend Raise And A Gassier Permian Bode Well For Investors",
+        "source": "SeekingAlpha",
+        "url": "https://seekingalpha.com/article/4979907-targa-resources-a-dividend-raise-and-a-gassier-permian-bode-well-for-investors?source=feed_all_articles",
+        "published": "Wed, 23 Dec 2026 06:46:08 -0500",
         "assets": [],
         "sentiment": "Bullish",
         "score": 1.0,
         "color": "green"
       },
       {
-        "title": "GDPNow Validates Our 1.5% 2027 GDP Growth Forecast",
+        "title": "AKITA Drilling: Pay Attention To What Paramount Resources Did",
         "source": "SeekingAlpha",
-        "url": "https://seekingalpha.com/article/4979859-gdpnow-validates-our-1-5-percent-2027-gdp-growth-forecast?source=feed_all_articles",
-        "published": "Tue, 22 Dec 2026 23:50:00 -0500",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "Mativ Holdings: Pricing Power Beginning To Materialize",
-        "source": "SeekingAlpha",
-        "url": "https://seekingalpha.com/article/4979849-mativ-holdings-pricing-power-beginning-to-materialise?source=feed_all_articles",
-        "published": "Tue, 22 Dec 2026 23:14:04 -0500",
-        "assets": [],
-        "sentiment": "Bullish",
-        "score": 1.0,
-        "color": "green"
-      },
-      {
-        "title": "More than 50% of corporate board members say a colleague should go. Most of those colleagues will still be there in 5 years’ time",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/12/21/most-boards-want-colleague-gone-they-stay/",
-        "published": "Mon, 21 Dec 2026 14:00:00 +0000",
+        "url": "https://seekingalpha.com/article/4979906-akita-drilling-pay-attention-to-what-paramount-resources-did?source=feed_all_articles",
+        "published": "Wed, 23 Dec 2026 06:43:53 -0500",
         "assets": [],
         "sentiment": "Neutral",
         "score": 0.0,
         "color": "yellow"
       },
       {
-        "title": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth",
+        "title": "YouTuber Marina Mogilko sold 5% of 30 years of earnings for $1.7 million. She’d do it again, on new terms",
         "source": "Fortune",
-        "url": "https://fortune.com/2026/12/22/robinhood-ceo-vlad-tenev-trump-accounts-new-american-dream/",
-        "published": "Tue, 22 Dec 2026 14:00:32 +0000",
+        "url": "https://fortune.com/2026/12/23/silicon-valley-girl-youtube-marina-mogilko-slow-ventures-creator-earnings-deal/",
+        "published": "Wed, 23 Dec 2026 11:32:00 +0000",
         "assets": [],
-        "sentiment": "Neutral",
-        "score": 0.0,
-        "color": "yellow"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       },
       {
-        "title": "A 35-year-old Oklahoma cattle rancher built a community-oriented business model. Now the state is investigating potential securities law violations",
+        "title": "Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party",
         "source": "Fortune",
-        "url": "https://fortune.com/2026/12/21/oklahoma-cattle-rancher-securities-investigation-herd-share-business-model/",
-        "published": "Mon, 21 Dec 2026 21:41:24 +0000",
+        "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/",
+        "published": "Wed, 23 Dec 2026 11:03:18 +0000",
+        "assets": [
+          "NVDA",
+          "SPY"
+        ],
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
+      },
+      {
+        "title": "Siemens Digital Industries U.S. Automation chief: The reality of Santa’s workshop and the future of advanced manufacturing",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/12/23/santa-workshop-elves-manufacturing-workforce-retirements/",
+        "published": "Wed, 23 Dec 2026 11:00:00 +0000",
         "assets": [],
-        "sentiment": "Bearish",
-        "score": -1.0,
-        "color": "red"
+        "sentiment": "Bullish",
+        "score": 1.0,
+        "color": "green"
       }
     ],
     "news_sentiment": {
-      "score": 0.2,
+      "score": 0.24,
       "label": "Neutral",
       "color": "yellow"
     },
     "polymarket": [
       {
+        "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+        "volume_24h": 334008,
+        "yes_price": 0.14,
+        "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
+      },
+      {
+        "title": "US x Iran effective ceasefire continues through December 25, 2026?",
+        "volume_24h": 251880,
+        "yes_price": 0.92,
+        "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
+      },
+      {
         "title": "Will John McEntee win the 2028 US Presidential Election?",
-        "volume_24h": 296408,
+        "volume_24h": 213951,
         "yes_price": 0.04,
         "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-us-presidential-election"
       },
       {
-        "title": "US x Iran effective ceasefire continues through December 25, 2026?",
-        "volume_24h": 262833,
-        "yes_price": 0.91,
-        "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-25-20261130"
-      },
-      {
-        "title": "Will Variational launch a token by December 31, 2026?",
-        "volume_24h": 195107,
-        "yes_price": 0.36,
-        "url": "https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621"
-      },
-      {
         "title": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-        "volume_24h": 188143,
+        "volume_24h": 190609,
         "yes_price": 0.29,
         "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination"
       },
       {
-        "title": "Will Thinking Machines Lab be acquired or acquihired before 2028?",
-        "volume_24h": 168698,
-        "yes_price": 0.13,
-        "url": "https://polymarket.com/market/will-thinking-machines-lab-be-acquired-or-acquihired-before-2028"
+        "title": "Will Variational launch a token by December 31, 2026?",
+        "volume_24h": 187784,
+        "yes_price": 0.29,
+        "url": "https://polymarket.com/market/will-variational-launch-a-token-by-december-31-2026-577-621"
       },
       {
         "title": "US x Iran effective ceasefire continues through December 31, 2026?",
-        "volume_24h": 161938,
-        "yes_price": 0.76,
+        "volume_24h": 168455,
+        "yes_price": 0.74,
         "url": "https://polymarket.com/market/us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
       },
       {
-        "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-        "volume_24h": 147115,
+        "title": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
+        "volume_24h": 156948,
+        "yes_price": 0.04,
+        "url": "https://polymarket.com/market/will-abdul-el-sayed-win-the-2028-us-presidential-election"
+      },
+      {
+        "title": "Will Bitcoin dip to $42,000 December 21-27?",
+        "volume_24h": 125487,
         "yes_price": 0.13,
-        "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959"
+        "url": "https://polymarket.com/market/will-bitcoin-dip-to-42k-december-21-27-2026"
       },
       {
-        "title": "Will Bitcoin dip to $32,500 in December?",
-        "volume_24h": 139782,
-        "yes_price": 0.02,
-        "url": "https://polymarket.com/market/will-bitcoin-dip-to-32pt5k-in-december-2026"
+        "title": "Israel x Iran ceasefire continues through December 31?",
+        "volume_24h": 109176,
+        "yes_price": 0.94,
+        "url": "https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-december-31-415"
       },
       {
-        "title": "Will Cohere default before 2028?",
-        "volume_24h": 139699,
-        "yes_price": 0.09,
-        "url": "https://polymarket.com/market/will-cohere-default-before-2028"
-      },
-      {
-        "title": "Will John McEntee win the 2028 Republican presidential nomination?",
-        "volume_24h": 133561,
-        "yes_price": 0.09,
-        "url": "https://polymarket.com/market/will-john-mcentee-win-the-2028-republican-presidential-nomination"
+        "title": "Will Google have the best AI model at the end of December 2026?",
+        "volume_24h": 100055,
+        "yes_price": 0.11,
+        "url": "https://polymarket.com/market/will-google-have-the-best-ai-model-at-the-end-of-december-2026"
       }
     ],
     "polymarket_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 2 bullish vs 2 bearish signals detected across finance prediction markets data."
+      "outlook": "Bullish",
+      "summary": "Bullish: 2 bullish vs 1 bearish signals detected across finance prediction markets data."
     },
     "reddit": [],
     "reddit_summary": {
@@ -598,33 +612,33 @@
       "summary": "Mixed: 0 bullish vs 0 bearish signals detected across stock Reddit discussion data."
     },
     "news_summary": {
-      "outlook": "Mixed",
-      "summary": "Mixed: 6 bullish vs 4 bearish signals detected across stock/finance news data."
+      "outlook": "Bearish",
+      "summary": "Bearish: 5 bullish vs 8 bearish signals detected across stock/finance news data."
     },
     "macro": [
       {
         "symbol": "^TNX",
         "name": "10Y Treasury Yield",
         "value": 5.01,
-        "change_24h": 0.02
+        "change_24h": 0.62
       },
       {
         "symbol": "DX-Y.NYB",
         "name": "US Dollar Index",
-        "value": 106.3,
-        "change_24h": 0.13
+        "value": 106.33,
+        "change_24h": 0.16
       },
       {
         "symbol": "GC=F",
         "name": "Gold",
-        "value": 3600.6,
-        "change_24h": -0.97
+        "value": 3617.5,
+        "change_24h": 0.28
       },
       {
         "symbol": "CL=F",
         "name": "Crude Oil",
-        "value": 83.82,
-        "change_24h": 2.29
+        "value": 81.64,
+        "change_24h": -3.2
       }
     ],
     "most_active": [
@@ -698,15 +712,15 @@
         },
         {
           "keyword": "Ethereum",
-          "interest_score": 2
+          "interest_score": 4
         },
         {
           "keyword": "Solana",
-          "interest_score": 5
+          "interest_score": 3
         },
         {
           "keyword": "crypto",
-          "interest_score": 14
+          "interest_score": 11
         }
       ]
     }
