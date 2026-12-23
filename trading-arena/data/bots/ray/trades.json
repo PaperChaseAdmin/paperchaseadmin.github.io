@@ -1565,6 +1565,60 @@
         "ticker_chg_pct": -1.92,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "FXI",
+      "shares": 8,
+      "price": 31.275,
+      "total_value": 250.2,
+      "reasoning": "Emerging markets are showing divergence; FXI is showing strength (+1.25%) while EEM and VWO are lagging. Adding exposure to Chinese equities to balance the broader EM weakness and capture potential rotation.",
+      "timestamp": "2026-12-23T17:59:43Z",
+      "market_outlook": "Neutral to Cautious. We are seeing a divergence in emerging markets, with China showing resilience against broader EM weakness. Inflationary hedges are currently under pressure, suggesting a period of price stabilization or deflationary concern.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 1.25,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "PDBC",
+      "shares": 15,
+      "price": 10.7771,
+      "total_value": 161.66,
+      "reasoning": "Commodities are underperforming and showing downward momentum. Cutting this position to preserve capital and reduce exposure to deflationary risks.",
+      "timestamp": "2026-12-23T17:59:43Z",
+      "market_outlook": "Neutral to Cautious. We are seeing a divergence in emerging markets, with China showing resilience against broader EM weakness. Inflationary hedges are currently under pressure, suggesting a period of price stabilization or deflationary concern.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.6,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "EEM",
+      "shares": 14,
+      "price": 56.4798,
+      "total_value": 790.72,
+      "reasoning": "EEM is showing significant weakness (-1.83%). I am rotating out of the broad EM ETF into the stronger FXI to manage risk and improve portfolio efficiency.",
+      "timestamp": "2026-12-23T17:59:43Z",
+      "market_outlook": "Neutral to Cautious. We are seeing a divergence in emerging markets, with China showing resilience against broader EM weakness. Inflationary hedges are currently under pressure, suggesting a period of price stabilization or deflationary concern.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.83,
+        "trigger_news": null
+      }
     }
   ]
 }
