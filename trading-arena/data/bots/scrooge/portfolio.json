@@ -1,120 +1,141 @@
 {
   "cash": 208.07,
-  "total_value": 10009.56,
+  "total_value": 10047.82,
   "positions": {
     "T": {
       "shares": 82,
-      "current_price": 23.925,
+      "current_price": 24.1,
       "avg_cost": 22.4669
     },
     "MAIN": {
       "shares": 15,
-      "current_price": 58.99,
+      "current_price": 59.075,
       "avg_cost": 55.115
     },
     "VZ": {
       "shares": 29,
-      "current_price": 50.39,
+      "current_price": 50.57,
       "avg_cost": 44.7643
     },
     "GLD": {
       "shares": 3,
-      "current_price": 329.0,
+      "current_price": 328.0,
       "avg_cost": 395.0067
     },
     "PM": {
       "shares": 3,
-      "current_price": 182.43,
+      "current_price": 183.295,
       "avg_cost": 185.1355
     },
     "ABBV": {
       "shares": 3,
-      "current_price": 288.94,
+      "current_price": 290.24,
       "avg_cost": 252.3579
     },
     "ARCC": {
       "shares": 8,
-      "current_price": 18.13,
+      "current_price": 18.045,
       "avg_cost": 18.7425
     },
     "SCHD": {
       "shares": 10,
       "avg_cost": 32.755,
-      "current_price": 34.325
+      "current_price": 34.405
     },
     "VYM": {
       "shares": 1,
       "avg_cost": 161.66,
-      "current_price": 158.59
+      "current_price": 158.89
     },
     "JEPI": {
       "shares": 2,
       "avg_cost": 56.7899,
-      "current_price": 56.385
+      "current_price": 56.455
     },
     "MO": {
       "shares": 5,
-      "current_price": 76.44,
+      "current_price": 76.896,
       "avg_cost": 65.4815
     },
     "O": {
       "shares": 4,
-      "current_price": 58.975,
+      "current_price": 59.035,
       "avg_cost": 59.3
     },
     "OHI": {
       "shares": 3,
       "avg_cost": 46.94,
-      "current_price": 48.575
+      "current_price": 48.565
     },
     "ENB": {
       "shares": 2,
       "avg_cost": 50.2,
-      "current_price": 48.6
+      "current_price": 48.4388
     },
     "BTI": {
       "shares": 20,
       "avg_cost": 57.17,
-      "current_price": 57.42
+      "current_price": 57.95
     },
     "WPC": {
       "shares": 3,
       "avg_cost": 65.48,
-      "current_price": 65.245
+      "current_price": 65.295
     },
     "HTGC": {
       "shares": 8,
       "avg_cost": 15.975,
-      "current_price": 15.945
+      "current_price": 16.0
     }
   },
-  "total_return_pct": 0.1,
+  "total_return_pct": 0.48,
   "total_return_usd": 0.0,
-  "today_pnl": 7.01,
-  "today_pnl_pct": 0.07,
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
   "total_trades": 27,
-  "today_start_value": 10002.55,
-  "today_date": "2026-12-22",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-22T20:49:37Z",
+  "today_start_value": 10047.82,
+  "today_date": "2026-12-23",
+  "last_action": "Dividend aristocrats holding strong. T +2.2%, BTI +1.9%, MO +1.5% leading the charge. My golden hoard (GLD) dipped -0.9% but treasure endures. Cash reserves at $208 - barely above my $200 floor. No dr",
+  "last_updated": "2026-12-23T15:39:18Z",
   "last_session": {
-    "at": "2026-12-22T20:49:37Z",
+    "at": "2026-12-23T15:39:18Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "T",
+        2.23
+      ],
+      [
+        "BTI",
+        1.9
+      ],
+      [
+        "MO",
+        1.49
+      ],
+      [
+        "PM",
+        1.45
+      ],
+      [
+        "WPC",
+        1.42
+      ],
+      [
+        "O",
+        1.36
+      ]
+    ],
     "news_read": [],
-    "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "domain_extra": "VALUE CONTEXT: Fear&Greed=50 (Neutral) \u2014 Moderate sentiment \u2014 stick to fundamentals",
+    "ai_analysis": "Portfolio yielding ~6% blended. All positions paying dividends as promised - no cuts detected. GLD remains my immutable treasure reserve despite -$201 paper loss. With only $8.07 deployable cash after reserve, I must wait for dividend reinvestment (DRIP) to compound the hoard. Patience, nephew. The money bin fills one dividend at a time.",
+    "outlook": "Dividend aristocrats holding strong. T +2.2%, BTI +1.9%, MO +1.5% leading the charge. My golden hoard (GLD) dipped -0.9% but treasure endures. Cash reserves at $208 - barely above my $200 floor. No dry powder to deploy without selling, and Scrooge NEVER sells a dividend payer!",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-11T18:39:16Z",
-      "value": 10041.24
-    },
     {
       "timestamp": "2026-08-11T19:38:55Z",
       "value": 10045.62
@@ -2110,6 +2131,10 @@
     {
       "timestamp": "2026-12-22T20:49:37Z",
       "value": 10009.56
+    },
+    {
+      "timestamp": "2026-12-23T15:39:18Z",
+      "value": 10047.82
     }
   ]
 }
