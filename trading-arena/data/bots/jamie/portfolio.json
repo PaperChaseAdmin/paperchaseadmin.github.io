@@ -1,80 +1,106 @@
 {
-  "cash": 3056.58,
-  "total_value": 10197.62,
+  "cash": 1097.3,
+  "total_value": 10200.16,
   "positions": {
     "MA": {
       "shares": 4,
-      "current_price": 681.79,
+      "current_price": 682.01,
       "avg_cost": 539.4013
     },
     "PGR": {
       "shares": 5,
       "avg_cost": 209.88,
-      "current_price": 229.109
+      "current_price": 229.185
     },
     "V": {
       "shares": 2,
       "avg_cost": 366.48,
-      "current_price": 446.05
+      "current_price": 446.18
     },
     "BRK-B": {
       "shares": 1,
       "avg_cost": 517.34,
-      "current_price": 586.36
+      "current_price": 586.48
     },
     "TRV": {
       "shares": 1,
       "avg_cost": 380.16,
-      "current_price": 384.95
+      "current_price": 384.975
     },
     "AXP": {
-      "shares": 1,
-      "avg_cost": 306.4804,
-      "current_price": 306.1
+      "shares": 3,
+      "current_price": 306.76,
+      "avg_cost": 306.6668
     },
     "BAC": {
       "shares": 5,
       "avg_cost": 46.0,
-      "current_price": 47.4657
-    },
-    "WFC": {
-      "shares": 8,
-      "avg_cost": 77.31,
-      "current_price": 79.8
+      "current_price": 47.435
     },
     "PRU": {
       "shares": 2,
       "avg_cost": 108.39,
-      "current_price": 111.55
+      "current_price": 111.57
+    },
+    "JPM": {
+      "shares": 4,
+      "avg_cost": 311.78,
+      "current_price": 311.78
+    },
+    "MET": {
+      "shares": 8,
+      "avg_cost": 92.17,
+      "current_price": 92.17
     }
   },
-  "total_return_pct": 1.98,
+  "total_return_pct": 2.0,
   "total_return_usd": 0.0,
-  "today_pnl": 39.75,
-  "today_pnl_pct": 0.39,
-  "total_trades": 47,
+  "today_pnl": 42.29,
+  "today_pnl_pct": 0.42,
+  "total_trades": 51,
   "today_start_value": 10157.87,
   "today_date": "2026-12-24",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-24T16:38:06Z",
+  "last_action": "Bullish on Financials",
+  "last_updated": "2026-12-24T17:08:11Z",
   "last_session": {
-    "at": "2026-12-24T16:38:06Z",
+    "at": "2026-12-24T17:08:11Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AXP",
+        1.4
+      ],
+      [
+        "PRU",
+        1.38
+      ],
+      [
+        "MA",
+        1.28
+      ],
+      [
+        "V",
+        1.23
+      ],
+      [
+        "BAC",
+        1.16
+      ],
+      [
+        "MET",
+        0.96
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The financial sector is demonstrating robust momentum. I see strength across payment networks and major money-center banks. While the broader market may fluctuate, the fundamentals of our nation's largest financial institutions remain unshakable. I am rotating out of secondary banking plays to concentrate on the absolute titans of the industry.",
+    "outlook": "Bullish on Financials",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-17T16:41:30Z",
-      "value": 10037.92
-    },
     {
       "timestamp": "2026-08-17T19:18:59Z",
       "value": 10006.68
@@ -2070,6 +2096,10 @@
     {
       "timestamp": "2026-12-24T16:38:06Z",
       "value": 10197.62
+    },
+    {
+      "timestamp": "2026-12-24T17:08:11Z",
+      "value": 10200.16
     }
   ]
 }
