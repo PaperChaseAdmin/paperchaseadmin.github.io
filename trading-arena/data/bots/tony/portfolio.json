@@ -1,60 +1,81 @@
 {
-  "cash": 626.1,
-  "total_value": 5642.13,
+  "cash": 825.8,
+  "total_value": 5637.01,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 54.8901
+      "current_price": 54.851
     },
     "SOXL": {
       "shares": 28,
-      "current_price": 40.0401,
+      "current_price": 40.0287,
       "avg_cost": 71.6904
-    },
-    "RKLB": {
-      "shares": 6,
-      "current_price": 56.88,
-      "avg_cost": 50.52
     },
     "PLTR": {
       "shares": 3,
-      "current_price": 207.97,
+      "current_price": 207.73,
       "avg_cost": 162.1383
     },
     "ARM": {
       "shares": 1,
       "avg_cost": 184.62,
-      "current_price": 185.21
+      "current_price": 185.2202
+    },
+    "SMCI": {
+      "shares": 5,
+      "avg_cost": 27.89,
+      "current_price": 27.89
     }
   },
-  "total_return_pct": -43.58,
+  "total_return_pct": -43.63,
   "total_return_usd": 0.0,
-  "today_pnl": 55.24,
-  "today_pnl_pct": 0.99,
-  "total_trades": 61,
+  "today_pnl": 50.12,
+  "today_pnl_pct": 0.9,
+  "total_trades": 63,
   "today_start_value": 5586.89,
   "today_date": "2026-12-24",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-24T15:40:31Z",
+  "last_action": "Bullish on high-beta tech and AI infrastructure. The market is showing signs of a recovery in the Nasdaq-linked assets, and I'm ready to exploit the volatility.",
+  "last_updated": "2026-12-24T16:10:13Z",
   "last_session": {
-    "at": "2026-12-24T15:40:31Z",
+    "at": "2026-12-24T16:10:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "AXON",
+        5.12
+      ],
+      [
+        "TQQQ",
+        2.13
+      ],
+      [
+        "SMCI",
+        1.77
+      ],
+      [
+        "MRVL",
+        -1.47
+      ],
+      [
+        "RKLB",
+        -1.42
+      ],
+      [
+        "NVDA",
+        1.41
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The current portfolio is bleeding due to heavy exposure to TQQQ and SOXL at higher cost bases, but the recent upward tick in TQQQ and NVDA suggests a reversal is imminent. I'm rotating some RKLB profits into AXON to capture momentum and adding SMCI to lean harder into the AI server build-out. Diversification is for people who can't calculate risk; I'm just optimizing my strike zone.",
+    "outlook": "Bullish on high-beta tech and AI infrastructure. The market is showing signs of a recovery in the Nasdaq-linked assets, and I'm ready to exploit the volatility.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-14T17:16:39Z",
-      "value": 8657.18
-    },
     {
       "timestamp": "2026-08-17T14:12:03Z",
       "value": 8912.09
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-24T15:40:31Z",
       "value": 5642.13
+    },
+    {
+      "timestamp": "2026-12-24T16:10:13Z",
+      "value": 5637.01
     }
   ]
 }
