@@ -1,85 +1,101 @@
 {
-  "cash": 1097.3,
-  "total_value": 10229.21,
+  "cash": 1109.25,
+  "total_value": 10236.28,
   "positions": {
     "MA": {
       "shares": 4,
-      "current_price": 683.735,
+      "current_price": 684.4273,
       "avg_cost": 539.4013
     },
     "PGR": {
       "shares": 5,
       "avg_cost": 209.88,
-      "current_price": 231.34
+      "current_price": 231.64
     },
     "V": {
       "shares": 2,
       "avg_cost": 366.48,
-      "current_price": 447.75
+      "current_price": 448.13
     },
     "BRK-B": {
       "shares": 1,
       "avg_cost": 517.34,
-      "current_price": 590.09
+      "current_price": 590.41
     },
     "TRV": {
       "shares": 1,
       "avg_cost": 380.16,
-      "current_price": 386.85
+      "current_price": 386.84
     },
     "AXP": {
       "shares": 3,
-      "current_price": 307.35,
+      "current_price": 307.47,
       "avg_cost": 306.6668
     },
-    "BAC": {
-      "shares": 5,
-      "avg_cost": 46.0,
-      "current_price": 47.2034
-    },
     "PRU": {
-      "shares": 2,
-      "avg_cost": 108.39,
-      "current_price": 111.88
+      "shares": 4,
+      "current_price": 112.0095,
+      "avg_cost": 110.1997
     },
     "JPM": {
       "shares": 4,
       "avg_cost": 311.78,
-      "current_price": 311.28
+      "current_price": 311.32
     },
     "MET": {
       "shares": 8,
       "avg_cost": 92.17,
-      "current_price": 92.61
+      "current_price": 92.735
     }
   },
-  "total_return_pct": 2.29,
+  "total_return_pct": 2.36,
   "total_return_usd": 0.0,
-  "today_pnl": 3.45,
-  "today_pnl_pct": 0.03,
-  "total_trades": 51,
+  "today_pnl": 10.52,
+  "today_pnl_pct": 0.1,
+  "total_trades": 53,
   "today_start_value": 10225.76,
   "today_date": "2026-12-28",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-28T17:09:13Z",
+  "last_action": "Bullish on institutional stability. While the broader market shows minor volatility, the core financial pillars remain unshakable.",
+  "last_updated": "2026-12-28T17:39:12Z",
   "last_session": {
-    "at": "2026-12-28T17:09:13Z",
+    "at": "2026-12-28T17:39:12Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "C",
+        -0.78
+      ],
+      [
+        "PRU",
+        0.64
+      ],
+      [
+        "MS",
+        -0.61
+      ],
+      [
+        "MET",
+        0.6
+      ],
+      [
+        "BAC",
+        -0.55
+      ],
+      [
+        "PGR",
+        0.51
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The banking sector is seeing some minor intraday selling pressure, but this is merely noise. I am rotating capital from retail-heavy banks like BAC into more robust, high-margin investment banking and insurance assets. My focus remains on balance sheet strength and the ability to navigate interest rate environments. The fundamentals of the American financial system are sound.",
+    "outlook": "Bullish on institutional stability. While the broader market shows minor volatility, the core financial pillars remain unshakable.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-20T14:05:57Z",
-      "value": 10015.3
-    },
     {
       "timestamp": "2026-08-20T16:42:32Z",
       "value": 10043.54
@@ -2075,6 +2091,10 @@
     {
       "timestamp": "2026-12-28T17:09:13Z",
       "value": 10229.21
+    },
+    {
+      "timestamp": "2026-12-28T17:39:12Z",
+      "value": 10236.28
     }
   ]
 }
