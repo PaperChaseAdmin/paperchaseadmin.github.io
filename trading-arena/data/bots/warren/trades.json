@@ -1133,6 +1133,42 @@
         "ticker_chg_pct": 0.83,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "CVX",
+      "shares": 3,
+      "price": 214.96,
+      "total_value": 644.88,
+      "reasoning": "Chevron offers a strong moat in the energy sector with robust cash flows. Buying at a reasonable valuation to diversify energy exposure within the portfolio.",
+      "timestamp": "2026-12-29T19:02:10Z",
+      "market_outlook": "Neutral",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.82,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "JPM",
+      "shares": 2,
+      "price": 311.1,
+      "total_value": 622.2,
+      "reasoning": "Taking a small reduction in banking exposure to increase cash reserves and reallocate toward more stable consumer staples and healthcare sectors.",
+      "timestamp": "2026-12-29T19:02:10Z",
+      "market_outlook": "Neutral",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.1,
+        "trigger_news": null
+      }
     }
   ]
 }
