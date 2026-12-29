@@ -1,55 +1,81 @@
 {
-  "cash": 1978.38,
-  "total_value": 8471.6,
+  "cash": 1723.12,
+  "total_value": 8452.38,
   "positions": {
     "NVDA": {
-      "shares": 20,
-      "current_price": 140.615,
+      "shares": 15,
+      "current_price": 140.215,
       "avg_cost": 139.8457
     },
     "AVGO": {
       "shares": 2,
       "avg_cost": 352.725,
-      "current_price": 402.4
+      "current_price": 401.155
     },
     "MSFT": {
       "shares": 4,
       "avg_cost": 459.785,
-      "current_price": 461.495
+      "current_price": 460.24
     },
     "AAPL": {
       "shares": 3,
       "avg_cost": 341.0725,
-      "current_price": 343.38
+      "current_price": 342.145
+    },
+    "AMD": {
+      "shares": 2,
+      "avg_cost": 478.165,
+      "current_price": 478.165
     }
   },
-  "total_return_pct": -15.28,
+  "total_return_pct": -15.48,
   "total_return_usd": 0.0,
-  "today_pnl": -42.6,
-  "today_pnl_pct": -0.5,
-  "total_trades": 80,
+  "today_pnl": -61.82,
+  "today_pnl_pct": -0.73,
+  "total_trades": 82,
   "today_start_value": 8514.2,
   "today_date": "2026-12-29",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-29T17:04:30Z",
+  "last_action": "Bullish on Tech/Semis long-term; Short-term volatility is a buying opportunity.",
+  "last_updated": "2026-12-29T17:33:09Z",
   "last_session": {
-    "at": "2026-12-29T17:04:30Z",
+    "at": "2026-12-29T17:33:09Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MU",
+        -3.71
+      ],
+      [
+        "LRCX",
+        -2.43
+      ],
+      [
+        "AMAT",
+        -1.83
+      ],
+      [
+        "INTC",
+        -1.49
+      ],
+      [
+        "GOOGL",
+        -1.22
+      ],
+      [
+        "AMD",
+        -1.21
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The market is currently seeing a sector-wide rotation or a healthy pullback in semiconductors (MU, LRCX, AMAT are all down). This is exactly when I make my money. While others panic about the red numbers, I see a massive discount on high-conviction names like AMD and MU. I am rebalancing my NVDA position to keep my cash levels healthy while aggressively deploying into the dip.",
+    "outlook": "Bullish on Tech/Semis long-term; Short-term volatility is a buying opportunity.",
+    "trades_made": 2
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-26T13:42:59Z",
-      "value": 9925.82
-    },
     {
       "timestamp": "2026-08-26T15:44:03Z",
       "value": 9928.82
@@ -2045,6 +2071,10 @@
     {
       "timestamp": "2026-12-29T17:04:30Z",
       "value": 8471.6
+    },
+    {
+      "timestamp": "2026-12-29T17:33:09Z",
+      "value": 8452.38
     }
   ]
 }

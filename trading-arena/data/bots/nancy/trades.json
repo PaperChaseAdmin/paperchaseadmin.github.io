@@ -1439,6 +1439,42 @@
         "ticker_chg_pct": 0.42,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "AMD",
+      "shares": 2,
+      "price": 478.165,
+      "total_value": 956.33,
+      "reasoning": "The semiconductor sector is seeing a broad pullback today, specifically AMD down 1.2%. This is a classic accumulation opportunity. I know the demand for AI accelerators is only going to increase, and this dip is a gift before the next leg up.",
+      "timestamp": "2026-12-29T17:33:09Z",
+      "market_outlook": "Bullish on Tech/Semis long-term; Short-term volatility is a buying opportunity.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.21,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "NVDA",
+      "shares": 5,
+      "price": 140.215,
+      "total_value": 701.08,
+      "reasoning": "Taking some profits on NVDA while it's hovering near my cost basis to increase liquidity. I'll rotate this capital into higher-alpha opportunities in the semiconductor space that are currently oversold.",
+      "timestamp": "2026-12-29T17:33:09Z",
+      "market_outlook": "Bullish on Tech/Semis long-term; Short-term volatility is a buying opportunity.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.16,
+        "trigger_news": null
+      }
     }
   ]
 }

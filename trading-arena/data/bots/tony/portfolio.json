@@ -1,60 +1,86 @@
 {
-  "cash": 825.8,
-  "total_value": 5502.01,
+  "cash": 1026.39,
+  "total_value": 5483.58,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 53.575
-    },
-    "SOXL": {
-      "shares": 28,
-      "current_price": 37.72,
-      "avg_cost": 71.6904
+      "current_price": 53.33
     },
     "PLTR": {
       "shares": 3,
-      "current_price": 208.875,
+      "current_price": 208.09,
       "avg_cost": 162.1383
     },
     "ARM": {
       "shares": 1,
       "avg_cost": 184.62,
-      "current_price": 181.95
+      "current_price": 182.2275
     },
     "SMCI": {
       "shares": 5,
       "avg_cost": 27.89,
-      "current_price": 26.545
+      "current_price": 26.5642
+    },
+    "IONQ": {
+      "shares": 10,
+      "avg_cost": 32.5,
+      "current_price": 32.5
+    },
+    "CRWD": {
+      "shares": 2,
+      "avg_cost": 263.185,
+      "current_price": 263.185
     }
   },
-  "total_return_pct": -44.98,
+  "total_return_pct": -45.16,
   "total_return_usd": 0.0,
-  "today_pnl": -33.54,
-  "today_pnl_pct": -0.61,
-  "total_trades": 63,
+  "today_pnl": -51.97,
+  "today_pnl_pct": -0.94,
+  "total_trades": 66,
   "today_start_value": 5535.55,
   "today_date": "2026-12-29",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-29T17:10:26Z",
+  "last_action": "Volatile but opportunistic. The tech sector is seeing a localized pullback, but the underlying AI and quantum momentum is too strong to ignore.",
+  "last_updated": "2026-12-29T17:39:11Z",
   "last_session": {
-    "at": "2026-12-29T17:10:26Z",
+    "at": "2026-12-29T17:39:11Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IONQ",
+        9.94
+      ],
+      [
+        "SOXL",
+        -5.21
+      ],
+      [
+        "ARM",
+        -2.59
+      ],
+      [
+        "CRWD",
+        1.51
+      ],
+      [
+        "MRVL",
+        -1.41
+      ],
+      [
+        "TQQQ",
+        -1.27
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The portfolio is currently heavy on underperforming semiconductor leverage. I'm pivoting from the bleeding SOXL position into high-momentum plays like IONQ and stabilizing with CRWD. I'm treating this dip as a tactical re-entry point for TQQQ. Diversification is for people who can't calculate risk; I'm concentrating on the winners.",
+    "outlook": "Volatile but opportunistic. The tech sector is seeing a localized pullback, but the underlying AI and quantum momentum is too strong to ignore.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-26T13:58:21Z",
-      "value": 7824.38
-    },
     {
       "timestamp": "2026-08-26T16:05:54Z",
       "value": 7833.91
@@ -2050,6 +2076,10 @@
     {
       "timestamp": "2026-12-29T17:10:26Z",
       "value": 5502.01
+    },
+    {
+      "timestamp": "2026-12-29T17:39:11Z",
+      "value": 5483.58
     }
   ]
 }
