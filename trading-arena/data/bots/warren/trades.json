@@ -1097,6 +1097,42 @@
         "ticker_chg_pct": 1.51,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "JPM",
+      "shares": 2,
+      "price": 311.2501,
+      "total_value": 622.5,
+      "reasoning": "JPMorgan Chase offers a fortress balance sheet and a dominant position in the banking sector. At current levels, it provides a margin of safety for a long-term compounder.",
+      "timestamp": "2026-12-29T17:32:08Z",
+      "market_outlook": "Neutral",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.04,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "CVX",
+      "shares": 2,
+      "price": 214.98,
+      "total_value": 429.96,
+      "reasoning": "Taking partial profits on Chevron to reallocate capital into more consistent, less cyclical consumer and financial leaders.",
+      "timestamp": "2026-12-29T17:32:08Z",
+      "market_outlook": "Neutral",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.83,
+        "trigger_news": null
+      }
     }
   ]
 }
