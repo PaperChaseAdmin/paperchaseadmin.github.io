@@ -1,60 +1,81 @@
 {
-  "cash": 1829.42,
-  "total_value": 8953.66,
+  "cash": 563.34,
+  "total_value": 8879.78,
   "positions": {
     "PLTR": {
-      "shares": 5,
-      "current_price": 215.2913,
-      "avg_cost": 172.5175
+      "shares": 8,
+      "current_price": 214.2,
+      "avg_cost": 188.1484
     },
     "GME": {
       "shares": 54,
-      "current_price": 20.935,
+      "current_price": 20.88,
       "avg_cost": 20.6656
     },
     "MSTR": {
       "shares": 32,
       "avg_cost": 65.125,
-      "current_price": 64.3193
+      "current_price": 63.36
     },
     "COIN": {
       "shares": 20,
       "avg_cost": 98.2875,
-      "current_price": 95.96
+      "current_price": 95.215
     },
-    "MARA": {
-      "shares": 200,
-      "avg_cost": 4.79,
-      "current_price": 4.6994
+    "TSLA": {
+      "shares": 4,
+      "avg_cost": 385.8744,
+      "current_price": 385.8744
     }
   },
-  "total_return_pct": -10.46,
+  "total_return_pct": -11.2,
   "total_return_usd": 0.0,
-  "today_pnl": -77.11,
-  "today_pnl_pct": -0.85,
-  "total_trades": 151,
+  "today_pnl": -150.99,
+  "today_pnl_pct": -1.67,
+  "total_trades": 154,
   "today_start_value": 9030.77,
   "today_date": "2026-12-30",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-30T15:13:19Z",
+  "last_action": "Aggressive and predatory. The market is choppy, but where there is blood, there is opportunity. I'm hunting for the squeeze.",
+  "last_updated": "2026-12-30T15:43:11Z",
   "last_session": {
-    "at": "2026-12-30T15:13:19Z",
+    "at": "2026-12-30T15:43:11Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "RIOT",
+        -3.59
+      ],
+      [
+        "MARA",
+        -2.74
+      ],
+      [
+        "PLTR",
+        2.73
+      ],
+      [
+        "NVDA",
+        -1.57
+      ],
+      [
+        "META",
+        -1.29
+      ],
+      [
+        "COIN",
+        -1.26
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The crypto miners are dumping, which is garbage for my portfolio, so I'm cutting MARA immediately to free up liquidity. PLTR is showing real strength and I'm doubling down on the momentum. I'm looking for that parabolic breakout. If it's not moving fast, I don't want it. We are hunting for the next big squeeze!",
+    "outlook": "Aggressive and predatory. The market is choppy, but where there is blood, there is opportunity. I'm hunting for the squeeze.",
+    "trades_made": 3
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-28T16:44:19Z",
-      "value": 8730.67
-    },
     {
       "timestamp": "2026-08-31T14:06:32Z",
       "value": 8690.98
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-30T15:13:19Z",
       "value": 8953.66
+    },
+    {
+      "timestamp": "2026-12-30T15:43:11Z",
+      "value": 8879.78
     }
   ]
 }
