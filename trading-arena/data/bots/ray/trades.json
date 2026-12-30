@@ -1619,6 +1619,78 @@
         "ticker_chg_pct": -1.83,
         "trigger_news": null
       }
+    },
+    {
+      "action": "BUY",
+      "ticker": "PDBC",
+      "shares": 15,
+      "price": 10.43,
+      "total_value": 156.45,
+      "reasoning": "Commodities are currently seeing a pullback (PDBC -1.09%). To maintain my All Weather diversification and hedge against potential inflationary spikes, I am deploying cash into broad commodity exposure while prices are lower.",
+      "timestamp": "2026-12-30T17:07:19Z",
+      "market_outlook": "Neutral/Cautious. The significant drop in TIPS suggests a shift in inflation expectations or a repricing of real yields. I am positioning for a regime where inflation might remain sticky, necessitating higher commodity and gold weightings.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.09,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "EEM",
+      "shares": 10,
+      "price": 56.415,
+      "total_value": 564.15,
+      "reasoning": "Emerging markets offer a diversification benefit against domestic equity volatility. Buying EEM helps balance my exposure to developed markets and provides a growth hedge.",
+      "timestamp": "2026-12-30T17:07:19Z",
+      "market_outlook": "Neutral/Cautious. The significant drop in TIPS suggests a shift in inflation expectations or a repricing of real yields. I am positioning for a regime where inflation might remain sticky, necessitating higher commodity and gold weightings.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -0.56,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "SELL",
+      "ticker": "GSG",
+      "shares": 21,
+      "price": 30.78,
+      "total_value": 646.38,
+      "reasoning": "Exiting GSG to consolidate commodity exposure into PDBC, which offers a more efficient structure for my macro-diversification strategy.",
+      "timestamp": "2026-12-30T17:07:19Z",
+      "market_outlook": "Neutral/Cautious. The significant drop in TIPS suggests a shift in inflation expectations or a repricing of real yields. I am positioning for a regime where inflation might remain sticky, necessitating higher commodity and gold weightings.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": -1.31,
+        "trigger_news": null
+      }
+    },
+    {
+      "action": "BUY",
+      "ticker": "SHY",
+      "shares": 10,
+      "price": 81.16,
+      "total_value": 811.6,
+      "reasoning": "Increasing short-term bond exposure to bolster the defensive side of the portfolio and maintain liquidity/stability amidst current market uncertainty.",
+      "timestamp": "2026-12-30T17:07:19Z",
+      "market_outlook": "Neutral/Cautious. The significant drop in TIPS suggests a shift in inflation expectations or a repricing of real yields. I am positioning for a regime where inflation might remain sticky, necessitating higher commodity and gold weightings.",
+      "signal_context": {
+        "fg_value": null,
+        "fg_label": null,
+        "sp500_chg": null,
+        "vix": null,
+        "ticker_chg_pct": 0.06,
+        "trigger_news": null
+      }
     }
   ]
 }
