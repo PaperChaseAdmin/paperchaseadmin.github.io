@@ -1,60 +1,86 @@
 {
-  "cash": 1276.53,
-  "total_value": 8656.82,
+  "cash": 596.63,
+  "total_value": 8638.8,
   "positions": {
     "PLTR": {
       "shares": 6,
-      "current_price": 214.2,
+      "current_price": 214.135,
       "avg_cost": 172.0654
     },
     "AMD": {
       "shares": 6,
-      "current_price": 481.42,
+      "current_price": 478.7,
       "avg_cost": 425.9767
     },
     "META": {
       "shares": 1,
       "avg_cost": 667.84,
-      "current_price": 712.67
+      "current_price": 709.205
     },
     "TSLA": {
       "shares": 4,
       "avg_cost": 381.63,
-      "current_price": 385.8744
+      "current_price": 386.245
     },
     "MSTR": {
       "shares": 15,
       "avg_cost": 63.97,
-      "current_price": 63.36
+      "current_price": 63.405
+    },
+    "AAPL": {
+      "shares": 2,
+      "avg_cost": 339.95,
+      "current_price": 339.95
     }
   },
-  "total_return_pct": -13.43,
+  "total_return_pct": -13.61,
   "total_return_usd": 0.0,
-  "today_pnl": -36.64,
-  "today_pnl_pct": -0.42,
-  "total_trades": 95,
+  "today_pnl": -54.66,
+  "today_pnl_pct": -0.63,
+  "total_trades": 96,
   "today_start_value": 8693.46,
   "today_date": "2026-12-30",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-30T15:32:17Z",
+  "last_action": "Traded",
+  "last_updated": "2026-12-30T16:01:37Z",
   "last_session": {
-    "at": "2026-12-30T15:32:17Z",
+    "at": "2026-12-30T16:01:37Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "IONQ",
+        3.23
+      ],
+      [
+        "PLTR",
+        2.73
+      ],
+      [
+        "NVDA",
+        -1.8
+      ],
+      [
+        "META",
+        -1.77
+      ],
+      [
+        "GOOGL",
+        -1.28
+      ],
+      [
+        "MSTR",
+        1.28
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "outlook": "",
+    "trades_made": 1
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-31T13:33:17Z",
-      "value": 9868.85
-    },
     {
       "timestamp": "2026-08-31T15:33:45Z",
       "value": 9948.28
@@ -2050,6 +2076,10 @@
     {
       "timestamp": "2026-12-30T15:32:17Z",
       "value": 8656.82
+    },
+    {
+      "timestamp": "2026-12-30T16:01:37Z",
+      "value": 8638.8
     }
   ]
 }
