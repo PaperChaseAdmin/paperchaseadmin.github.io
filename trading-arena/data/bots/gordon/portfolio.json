@@ -1,70 +1,91 @@
 {
-  "cash": 1435.65,
-  "total_value": 9152.7,
+  "cash": 2990.56,
+  "total_value": 9148.17,
   "positions": {
     "CMCSA": {
       "shares": 20,
       "avg_cost": 24.629,
-      "current_price": 27.39
+      "current_price": 27.385
     },
     "DIS": {
       "shares": 1,
       "avg_cost": 119.78,
-      "current_price": 135.405
+      "current_price": 135.19
     },
     "PYPL": {
       "shares": 5,
       "avg_cost": 55.01,
-      "current_price": 56.025
+      "current_price": 56.0301
     },
     "CVS": {
       "shares": 26,
       "avg_cost": 75.82,
-      "current_price": 80.07
+      "current_price": 79.865
     },
     "SBUX": {
       "shares": 15,
       "avg_cost": 101.22,
-      "current_price": 107.96
+      "current_price": 107.955
     },
-    "INTC": {
-      "shares": 37,
-      "current_price": 56.855,
-      "avg_cost": 53.2177
+    "VFC": {
+      "shares": 40,
+      "avg_cost": 17.275,
+      "current_price": 17.275
     },
-    "NKE": {
-      "shares": 29,
-      "avg_cost": 32.395,
-      "current_price": 32.7194
+    "HPQ": {
+      "shares": 25,
+      "avg_cost": 32.31,
+      "current_price": 32.31
     }
   },
-  "total_return_pct": -8.47,
+  "total_return_pct": -8.52,
   "total_return_usd": 0.0,
-  "today_pnl": -69.81,
-  "today_pnl_pct": -0.76,
-  "total_trades": 117,
+  "today_pnl": -74.34,
+  "today_pnl_pct": -0.81,
+  "total_trades": 121,
   "today_start_value": 9222.51,
   "today_date": "2026-12-30",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-30T16:41:43Z",
+  "last_action": "The market is showing signs of weakness across the board. Good. Weakness creates opportunity. When everyone else is panicking about a 2% dip, I'm looking for the companies that are fundamentally broke",
+  "last_updated": "2026-12-30T17:12:13Z",
   "last_session": {
-    "at": "2026-12-30T16:41:43Z",
+    "at": "2026-12-30T17:12:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "VFC",
+        -2.62
+      ],
+      [
+        "NKE",
+        -2.11
+      ],
+      [
+        "BBWI",
+        -1.41
+      ],
+      [
+        "HPQ",
+        -1.13
+      ],
+      [
+        "INTC",
+        -1.02
+      ],
+      [
+        "PYPL",
+        -0.81
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "I am rotating out of my steady, slow-moving positions like INTC and NKE to hunt for more aggressive value plays. VFC and HPQ represent classic 'broken' companies where the value is in the parts, not the whole. I'm keeping my cash levels healthy to strike when the next corporate disaster turns into a restructuring windfall.",
+    "outlook": "The market is showing signs of weakness across the board. Good. Weakness creates opportunity. When everyone else is panicking about a 2% dip, I'm looking for the companies that are fundamentally broken but asset-rich.",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-31T18:08:06Z",
-      "value": 9376.92
-    },
     {
       "timestamp": "2026-08-31T20:10:13Z",
       "value": 9375.07
@@ -2060,6 +2081,10 @@
     {
       "timestamp": "2026-12-30T16:41:43Z",
       "value": 9152.7
+    },
+    {
+      "timestamp": "2026-12-30T17:12:13Z",
+      "value": 9148.17
     }
   ]
 }
