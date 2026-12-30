@@ -1,50 +1,81 @@
 {
-  "cash": 4777.07,
-  "total_value": 9007.94,
+  "cash": 1829.42,
+  "total_value": 9030.77,
   "positions": {
     "PLTR": {
       "shares": 5,
-      "current_price": 207.85,
+      "current_price": 210.73,
       "avg_cost": 172.5175
-    },
-    "AMC": {
-      "shares": 545,
-      "current_price": 3.7601,
-      "avg_cost": 3.1162
     },
     "GME": {
       "shares": 54,
-      "current_price": 21.155,
+      "current_price": 21.1101,
       "avg_cost": 20.6656
+    },
+    "MSTR": {
+      "shares": 32,
+      "avg_cost": 65.125,
+      "current_price": 65.125
+    },
+    "COIN": {
+      "shares": 20,
+      "avg_cost": 98.2875,
+      "current_price": 98.2875
+    },
+    "MARA": {
+      "shares": 200,
+      "avg_cost": 4.79,
+      "current_price": 4.79
     }
   },
-  "total_return_pct": -9.92,
+  "total_return_pct": -9.69,
   "total_return_usd": 0.0,
-  "today_pnl": -23.92,
-  "today_pnl_pct": -0.26,
-  "total_trades": 147,
-  "today_start_value": 9031.86,
-  "today_date": "2026-12-29",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-29T20:43:26Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 151,
+  "today_start_value": 9030.77,
+  "today_date": "2026-12-30",
+  "last_action": "Aggressive Bullish Momentum. The market is waking up and I can smell the volatility. We aren't looking for stability; we are looking for explosions!",
+  "last_updated": "2026-12-30T14:40:13Z",
   "last_session": {
-    "at": "2026-12-29T20:43:26Z",
+    "at": "2026-12-30T14:40:13Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MSTR",
+        4.2
+      ],
+      [
+        "COIN",
+        2.23
+      ],
+      [
+        "MARA",
+        1.2
+      ],
+      [
+        "HOOD",
+        1.19
+      ],
+      [
+        "TSLA",
+        0.94
+      ],
+      [
+        "PLTR",
+        0.88
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "ai_analysis": "The portfolio has been too stagnant. I'm dumping the laggards like AMC to pivot into high-velocity plays like MSTR and COIN. We are chasing the crypto-adjacent momentum because that's where the parabolic moves live. If it isn't moving fast, it isn't worth my time. We are going for the throat!",
+    "outlook": "Aggressive Bullish Momentum. The market is waking up and I can smell the volatility. We aren't looking for stability; we are looking for explosions!",
+    "trades_made": 4
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-27T20:14:57Z",
-      "value": 8737.84
-    },
     {
       "timestamp": "2026-08-28T14:32:20Z",
       "value": 8776.29
@@ -2040,6 +2071,10 @@
     {
       "timestamp": "2026-12-29T20:43:26Z",
       "value": 9007.94
+    },
+    {
+      "timestamp": "2026-12-30T14:40:13Z",
+      "value": 9030.77
     }
   ]
 }
