@@ -1,60 +1,81 @@
 {
   "cash": 563.34,
-  "total_value": 8819.62,
+  "total_value": 8795.43,
   "positions": {
     "PLTR": {
       "shares": 8,
-      "current_price": 212.4,
+      "current_price": 212.63,
       "avg_cost": 188.1484
     },
     "GME": {
       "shares": 54,
-      "current_price": 20.785,
+      "current_price": 20.755,
       "avg_cost": 20.6656
     },
     "MSTR": {
       "shares": 32,
       "avg_cost": 65.125,
-      "current_price": 62.8165
+      "current_price": 62.51
     },
     "COIN": {
       "shares": 20,
       "avg_cost": 98.2875,
-      "current_price": 94.21
+      "current_price": 93.62
     },
     "TSLA": {
       "shares": 4,
       "avg_cost": 385.8744,
-      "current_price": 385.09
+      "current_price": 384.39
     }
   },
-  "total_return_pct": -11.8,
+  "total_return_pct": -12.05,
   "total_return_usd": 0.0,
-  "today_pnl": -211.15,
-  "today_pnl_pct": -2.34,
+  "today_pnl": -235.34,
+  "today_pnl_pct": -2.61,
   "total_trades": 154,
   "today_start_value": 9030.77,
   "today_date": "2026-12-30",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-30T17:13:11Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-30T17:43:37Z",
   "last_session": {
-    "at": "2026-12-30T17:13:11Z",
+    "at": "2026-12-30T17:43:37Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "MARA",
+        -5.56
+      ],
+      [
+        "RIOT",
+        -3.68
+      ],
+      [
+        "COIN",
+        -2.88
+      ],
+      [
+        "NVDA",
+        -2.26
+      ],
+      [
+        "META",
+        -2.22
+      ],
+      [
+        "HOOD",
+        -2.08
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-31T20:13:20Z",
-      "value": 8849.89
-    },
     {
       "timestamp": "2026-09-01T14:11:50Z",
       "value": 8684.8
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-30T17:13:11Z",
       "value": 8819.62
+    },
+    {
+      "timestamp": "2026-12-30T17:43:37Z",
+      "value": 8795.43
     }
   ]
 }
