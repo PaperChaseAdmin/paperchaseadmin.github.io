@@ -1,65 +1,91 @@
 {
-  "cash": 1026.39,
-  "total_value": 5456.19,
+  "cash": 342.94,
+  "total_value": 5519.54,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 53.01
+      "current_price": 53.57
     },
     "PLTR": {
       "shares": 3,
-      "current_price": 207.85,
+      "current_price": 210.73,
       "avg_cost": 162.1383
     },
     "ARM": {
       "shares": 1,
       "avg_cost": 184.62,
-      "current_price": 180.19
+      "current_price": 180.82
     },
     "SMCI": {
       "shares": 5,
       "avg_cost": 27.89,
-      "current_price": 26.35
+      "current_price": 26.575
     },
     "IONQ": {
       "shares": 10,
       "avg_cost": 32.5,
-      "current_price": 31.875
+      "current_price": 32.715
     },
     "CRWD": {
       "shares": 2,
       "avg_cost": 263.185,
-      "current_price": 262.53
+      "current_price": 270.8056
+    },
+    "AAPL": {
+      "shares": 2,
+      "avg_cost": 341.725,
+      "current_price": 341.725
     }
   },
-  "total_return_pct": -45.44,
+  "total_return_pct": -44.8,
   "total_return_usd": 0.0,
-  "today_pnl": -79.36,
-  "today_pnl_pct": -1.43,
-  "total_trades": 66,
-  "today_start_value": 5535.55,
-  "today_date": "2026-12-29",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-29T20:41:34Z",
+  "today_pnl": 0.0,
+  "today_pnl_pct": 0.0,
+  "total_trades": 67,
+  "today_start_value": 5519.54,
+  "today_date": "2026-12-30",
+  "last_action": "Traded",
+  "last_updated": "2026-12-30T14:38:21Z",
   "last_session": {
-    "at": "2026-12-29T20:41:34Z",
+    "at": "2026-12-30T14:38:21Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "CRWD",
+        3.68
+      ],
+      [
+        "SOXL",
+        2.2
+      ],
+      [
+        "AMD",
+        1.66
+      ],
+      [
+        "IONQ",
+        1.45
+      ],
+      [
+        "TQQQ",
+        1.13
+      ],
+      [
+        "SMCI",
+        0.98
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
-    "trades_made": 0
+    "outlook": "",
+    "trades_made": 1
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-08-27T20:08:41Z",
-      "value": 8048.7
-    },
     {
       "timestamp": "2026-08-28T14:21:18Z",
       "value": 8014.58
@@ -2055,6 +2081,10 @@
     {
       "timestamp": "2026-12-29T20:41:34Z",
       "value": 5456.19
+    },
+    {
+      "timestamp": "2026-12-30T14:38:21Z",
+      "value": 5519.54
     }
   ]
 }
