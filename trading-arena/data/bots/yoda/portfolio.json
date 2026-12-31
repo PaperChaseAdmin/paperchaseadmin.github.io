@@ -1,60 +1,81 @@
 {
   "cash": 518.82,
-  "total_value": 9518.44,
+  "total_value": 9534.25,
   "positions": {
     "VTI": {
       "shares": 8,
       "avg_cost": 368.75,
-      "current_price": 355.2
+      "current_price": 355.76
     },
     "QQQ": {
       "shares": 4,
-      "current_price": 659.72,
+      "current_price": 661.38,
       "avg_cost": 705.1063
     },
     "SPY": {
       "shares": 4,
       "avg_cost": 750.52,
-      "current_price": 720.98
+      "current_price": 722.06
     },
     "VXUS": {
       "shares": 6,
-      "current_price": 77.155,
+      "current_price": 77.215,
       "avg_cost": 85.9021
     },
     "SCHD": {
       "shares": 5,
-      "current_price": 34.4574,
+      "current_price": 34.4601,
       "avg_cost": 35.0126
     }
   },
-  "total_return_pct": -4.82,
+  "total_return_pct": -4.66,
   "total_return_usd": 0.0,
-  "today_pnl": -99.34,
-  "today_pnl_pct": -1.03,
+  "today_pnl": -83.53,
+  "today_pnl_pct": -0.87,
   "total_trades": 10,
   "today_start_value": 9617.78,
   "today_date": "2026-12-31",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-31T19:47:17Z",
+  "last_action": "Markets dip, opportunity knocks. Patience, young trader. Cash reserves thin, they are. $518.82 only, $500 must keep. Buy more, cannot. Wait, we must.",
+  "last_updated": "2026-12-31T20:18:02Z",
   "last_session": {
-    "at": "2026-12-31T19:47:17Z",
+    "at": "2026-12-31T20:18:02Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GLD",
+        1.66
+      ],
+      [
+        "VNQ",
+        -1.47
+      ],
+      [
+        "QQQ",
+        -1.24
+      ],
+      [
+        "SCHB",
+        -1.07
+      ],
+      [
+        "VIG",
+        -1.06
+      ],
+      [
+        "VTI",
+        -1.04
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "ai_analysis": "Red across the board, the watchlist shows. SPY -1.0%, QQQ -1.2%, VTI -1.0%. GLD shines +1.7%, haven asset. VWO only green equity +0.1%. Portfolio down 4.8%, but index always recovers. 95% underperform index over decade. The index, we are. SPY position 30.3% - slightly above 30% limit. Rebalance later, when cash flows. Dollar-cost average, the way. Strong hands hold. Fear not the dip.",
+    "outlook": "Markets dip, opportunity knocks. Patience, young trader. Cash reserves thin, they are. $518.82 only, $500 must keep. Buy more, cannot. Wait, we must.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-09-08T20:33:47Z",
-      "value": 10195.11
-    },
     {
       "timestamp": "2026-09-09T14:29:08Z",
       "value": 10161.11
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-31T19:47:17Z",
       "value": 9518.44
+    },
+    {
+      "timestamp": "2026-12-31T20:18:02Z",
+      "value": 9534.25
     }
   ]
 }
