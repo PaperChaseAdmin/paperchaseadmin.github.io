@@ -1,70 +1,91 @@
 {
   "cash": 342.94,
-  "total_value": 5275.29,
+  "total_value": 5268.08,
   "positions": {
     "TQQQ": {
       "shares": 50,
       "avg_cost": 73.34,
-      "current_price": 49.4756
+      "current_price": 49.405
     },
     "PLTR": {
       "shares": 3,
-      "current_price": 208.945,
+      "current_price": 208.23,
       "avg_cost": 162.1383
     },
     "ARM": {
       "shares": 1,
       "avg_cost": 184.62,
-      "current_price": 172.125
+      "current_price": 171.24
     },
     "SMCI": {
       "shares": 5,
       "avg_cost": 27.89,
-      "current_price": 25.585
+      "current_price": 25.5051
     },
     "IONQ": {
       "shares": 10,
       "avg_cost": 32.5,
-      "current_price": 32.6595
+      "current_price": 32.575
     },
     "CRWD": {
       "shares": 2,
       "avg_cost": 263.185,
-      "current_price": 266.345
+      "current_price": 266.56
     },
     "AAPL": {
       "shares": 2,
       "avg_cost": 341.725,
-      "current_price": 336.2
+      "current_price": 336.28
     }
   },
-  "total_return_pct": -47.25,
+  "total_return_pct": -47.32,
   "total_return_usd": 0.0,
-  "today_pnl": -155.08,
-  "today_pnl_pct": -2.86,
+  "today_pnl": -162.29,
+  "today_pnl_pct": -2.99,
   "total_trades": 67,
   "today_start_value": 5430.37,
   "today_date": "2026-12-31",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-31T16:42:32Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-31T17:11:46Z",
   "last_session": {
-    "at": "2026-12-31T16:42:32Z",
+    "at": "2026-12-31T17:11:46Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "SOXL",
+        -5.7
+      ],
+      [
+        "TQQQ",
+        -4.69
+      ],
+      [
+        "IONQ",
+        -3.99
+      ],
+      [
+        "RKLB",
+        -3.36
+      ],
+      [
+        "AXON",
+        -3.1
+      ],
+      [
+        "ARM",
+        -2.37
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-09-03T20:26:26Z",
-      "value": 7737.45
-    },
     {
       "timestamp": "2026-09-04T14:01:57Z",
       "value": 7828.64
@@ -2060,6 +2081,10 @@
     {
       "timestamp": "2026-12-31T16:42:32Z",
       "value": 5275.29
+    },
+    {
+      "timestamp": "2026-12-31T17:11:46Z",
+      "value": 5268.08
     }
   ]
 }
