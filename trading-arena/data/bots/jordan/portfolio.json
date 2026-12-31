@@ -1,6 +1,6 @@
 {
   "cash": 2432.48,
-  "total_value": 8523.27,
+  "total_value": 8499.23,
   "positions": {
     "PLTR": {
       "shares": 2,
@@ -10,46 +10,67 @@
     "MSTR": {
       "shares": 44,
       "avg_cost": 66.765,
-      "current_price": 64.305
+      "current_price": 64.01
     },
     "COIN": {
       "shares": 20,
       "avg_cost": 98.0,
-      "current_price": 94.614
+      "current_price": 94.1001
     },
     "MARA": {
       "shares": 217,
       "avg_cost": 4.5901,
-      "current_price": 4.39
+      "current_price": 4.3864
     }
   },
-  "total_return_pct": -14.77,
+  "total_return_pct": -15.01,
   "total_return_usd": 0.0,
-  "today_pnl": -232.4,
-  "today_pnl_pct": -2.65,
+  "today_pnl": -256.44,
+  "today_pnl_pct": -2.93,
   "total_trades": 163,
   "today_start_value": 8755.67,
   "today_date": "2026-12-31",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-31T17:13:43Z",
+  "last_action": "Analysed \u2014 no trades",
+  "last_updated": "2026-12-31T17:43:32Z",
   "last_session": {
-    "at": "2026-12-31T17:13:43Z",
+    "at": "2026-12-31T17:43:32Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "UPST",
+        -3.49
+      ],
+      [
+        "MSTR",
+        2.55
+      ],
+      [
+        "PLTR",
+        -2.21
+      ],
+      [
+        "SOFI",
+        -1.93
+      ],
+      [
+        "RBLX",
+        -1.88
+      ],
+      [
+        "MARA",
+        -1.87
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
     "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "outlook": "",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-09-04T14:06:20Z",
-      "value": 8781.36
-    },
     {
       "timestamp": "2026-09-04T16:07:03Z",
       "value": 8680.77
@@ -2045,6 +2066,10 @@
     {
       "timestamp": "2026-12-31T17:13:43Z",
       "value": 8523.27
+    },
+    {
+      "timestamp": "2026-12-31T17:43:32Z",
+      "value": 8499.23
     }
   ]
 }
