@@ -1,60 +1,81 @@
 {
   "cash": 518.82,
-  "total_value": 9567.53,
+  "total_value": 9546.5,
   "positions": {
     "VTI": {
       "shares": 8,
       "avg_cost": 368.75,
-      "current_price": 357.1
+      "current_price": 356.29
     },
     "QQQ": {
       "shares": 4,
-      "current_price": 663.64,
+      "current_price": 661.9471,
       "avg_cost": 705.1063
     },
     "SPY": {
       "shares": 4,
       "avg_cost": 750.52,
-      "current_price": 724.8705
+      "current_price": 723.25
     },
     "VXUS": {
       "shares": 6,
-      "current_price": 77.505,
+      "current_price": 77.3282,
       "avg_cost": 85.9021
     },
     "SCHD": {
       "shares": 5,
-      "current_price": 34.5681,
+      "current_price": 34.52,
       "avg_cost": 35.0126
     }
   },
-  "total_return_pct": -4.32,
+  "total_return_pct": -4.54,
   "total_return_usd": 0.0,
-  "today_pnl": -50.25,
-  "today_pnl_pct": -0.52,
+  "today_pnl": -71.28,
+  "today_pnl_pct": -0.74,
   "total_trades": 10,
   "today_start_value": 9617.78,
   "today_date": "2026-12-31",
-  "last_action": "Analysis unavailable",
-  "last_updated": "2026-12-31T15:47:48Z",
+  "last_action": "Markets dip, opportunities rise. Fear grips weak hands, but the index endures. GLD shines while equities rest - diversification, wise it is. VWO green amidst red, emerging markets show resilience. Cas",
+  "last_updated": "2026-12-31T16:17:33Z",
   "last_session": {
-    "at": "2026-12-31T15:47:48Z",
+    "at": "2026-12-31T16:17:33Z",
     "fear_greed": null,
     "fear_greed_label": null,
     "sp500_change": null,
     "vix": null,
-    "top_movers": [],
+    "top_movers": [
+      [
+        "GLD",
+        1.37
+      ],
+      [
+        "QQQ",
+        -1.17
+      ],
+      [
+        "VNQ",
+        -1.05
+      ],
+      [
+        "SCHB",
+        -0.94
+      ],
+      [
+        "VTI",
+        -0.92
+      ],
+      [
+        "SPY",
+        -0.88
+      ]
+    ],
     "news_read": [],
     "domain_extra": "",
-    "ai_analysis": "",
-    "outlook": "Analysis unavailable",
+    "ai_analysis": "Portfolio down 4.32%, all positions in red. This is the way of markets - temporary shadows. VTI, QQQ, SPY, VXUS, SCHD all quality indexes. Rebalance not needed, allocations sound. Cash $518.82, reserve $500 kept. Only $18.82 deployable - insufficient for any share. Wait, we must. Next deposit, dollar-cost average into most undervalued. The index, we become.",
+    "outlook": "Markets dip, opportunities rise. Fear grips weak hands, but the index endures. GLD shines while equities rest - diversification, wise it is. VWO green amidst red, emerging markets show resilience. Cash reserve held, patience rewarded.",
     "trades_made": 0
   },
   "portfolio_history": [
-    {
-      "timestamp": "2026-09-03T16:27:51Z",
-      "value": 10231.7
-    },
     {
       "timestamp": "2026-09-03T18:34:41Z",
       "value": 10238.28
@@ -2050,6 +2071,10 @@
     {
       "timestamp": "2026-12-31T15:47:48Z",
       "value": 9567.53
+    },
+    {
+      "timestamp": "2026-12-31T16:17:33Z",
+      "value": 9546.5
     }
   ]
 }
