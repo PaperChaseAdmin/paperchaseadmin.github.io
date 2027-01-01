@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T01:28:47Z",
-  "last_prediction_date": "2026-12-31",
+  "updated_at": "2027-01-01T20:19:10Z",
+  "last_prediction_date": "2027-01-01",
   "last_settle_date": "2027-01-01",
   "tools": {
     "market_sentinel": {
@@ -3179,6 +3179,36 @@
           "actual": null,
           "correct": null,
           "settled": false
+        },
+        {
+          "date": "2027-01-01",
+          "market": "S&P 500",
+          "prediction": "down",
+          "confidence": 70,
+          "signal": "Bearish market mood and extreme fear sentiment",
+          "actual": null,
+          "correct": null,
+          "settled": false
+        },
+        {
+          "date": "2027-01-01",
+          "market": "NASDAQ",
+          "prediction": "down",
+          "confidence": 75,
+          "signal": "Tech stocks under pressure with negative performance",
+          "actual": null,
+          "correct": null,
+          "settled": false
+        },
+        {
+          "date": "2027-01-01",
+          "market": "DOW",
+          "prediction": "down",
+          "confidence": 68,
+          "signal": "Broad market weakness and negative macro indicators",
+          "actual": null,
+          "correct": null,
+          "settled": false
         }
       ]
     },
@@ -4346,6 +4376,16 @@
           "prediction": "down",
           "confidence": 100,
           "signal": "Will MegaETH perform an airdrop by December 31, 20 | Yes 0% / No 100% | Vol $14,161",
+          "actual": null,
+          "correct": null,
+          "settled": false
+        },
+        {
+          "date": "2027-01-01",
+          "market": "Will Trump be impeached by December 31, 2027?",
+          "prediction": "up",
+          "confidence": 62,
+          "signal": "Will Trump be impeached by December 31, 2027? | Yes 62% / No 38% | Vol $250,056",
           "actual": null,
           "correct": null,
           "settled": false
